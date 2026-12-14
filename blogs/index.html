@@ -1,520 +1,547 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <script src="/assets/consent.js" defer></script>
-  <script src="/assets/site.js" defer></script>
-  <title>Blooming Financial Blog | Insights & Tips for Small Businesses</title>
-  <meta name="description" content="Bookkeeping, tax, payroll and money-saving insights written by the Blooming Financial team to help Bay-Area entrepreneurs grow with confidence." />
-  <link rel="canonical" href="https://www.bloomingfinancials.com/blogs/" />
-  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
-  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
-  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
-  <link rel="manifest" href="/site.webmanifest" />
-
-  <!-- Styles -->
-  <link rel="stylesheet" href="/assets/tailwind.css">
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
-  <style>
-    body { font-family: 'Open Sans', sans-serif; scroll-behavior: smooth; overflow-x: hidden; }
-    .hero-gradient { background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%); }
-    .nav-link:hover { color: #3b82f6; }
-    #mobileMenu { transition: transform 300ms ease-in-out, opacity 300ms ease-in-out, visibility 0s linear 300ms; }
-    #mobileMenu:not(.invisible) { transition-delay: 0s; }
-    /* Scroll-reveal (gated on .js-reveal so content stays visible without JS;
-       disabled entirely under prefers-reduced-motion) */
-    @media (prefers-reduced-motion: no-preference) {
-        .js-reveal .reveal { opacity: 0; transform: translateY(18px); transition: opacity .55s ease-out, transform .55s ease-out; }
-        .js-reveal .reveal.revealed { opacity: 1; transform: none; }
-        .js-reveal .reveal-group > .reveal:nth-child(2) { transition-delay: .08s; }
-        .js-reveal .reveal-group > .reveal:nth-child(3) { transition-delay: .16s; }
-        .js-reveal .reveal-group > .reveal:nth-child(4) { transition-delay: .24s; }
-        .js-reveal .reveal-group > .reveal:nth-child(5) { transition-delay: .32s; }
-        .js-reveal .reveal-group > .reveal:nth-child(n+6) { transition-delay: .4s; }
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tax Guides for California Individuals and Small Businesses | Blooming Financial</title>
+<meta name="description" content="Explore California and federal tax guides on paycheck withholding, stock sales, family credits, payroll and business taxes.">
+<link rel="canonical" href="https://www.bloomingfinancials.com/blogs/">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="theme-color" content="#0f2a4a">
+<meta http-equiv="Content-Security-Policy" content="default-src &#39;self&#39;; script-src &#39;self&#39; https://*.googletagmanager.com https://*.google-analytics.com https://bzrcdn.openai.com; style-src &#39;self&#39; &#39;unsafe-inline&#39;; img-src &#39;self&#39; data: https:; font-src &#39;self&#39;; connect-src &#39;self&#39; https:; form-action &#39;self&#39; https://formspree.io; frame-src &#39;none&#39;; object-src &#39;none&#39;; base-uri &#39;self&#39;">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Tax Guides for California Individuals and Small Businesses">
+<meta property="og:description" content="Explore California and federal tax guides on paycheck withholding, stock sales, family credits, payroll and business taxes.">
+<meta property="og:url" content="https://www.bloomingfinancials.com/blogs/">
+<meta property="og:site_name" content="Blooming Financial">
+<meta property="og:image" content="https://www.bloomingfinancials.com/og-image.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:alt" content="Blooming Financial, California tax preparation, bookkeeping and payroll">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Tax Guides for California Individuals and Small Businesses">
+<meta name="twitter:description" content="Explore California and federal tax guides on paycheck withholding, stock sales, family credits, payroll and business taxes.">
+<meta name="twitter:image" content="https://www.bloomingfinancials.com/og-image.png">
+<meta name="twitter:image:alt" content="Blooming Financial, California tax preparation, bookkeeping and payroll">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/android-chrome-192x192.png">
+<link rel="icon" type="image/svg+xml" sizes="any" href="/favicon.svg">
+<link rel="mask-icon" href="/safari-pinned-tab.svg" color="#1569b5">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="Blooming Financial">
+<meta name="application-name" content="Blooming Financial">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/public-sans-latin-wght-normal.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/cormorant-garamond-latin-wght-normal.woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.9e067c0da2.css">
+<script src="/assets/site.9934acd11a.js" defer></script>
+<script src="/assets/guides.a7b8e55cd7.js" defer></script>
+<script src="/assets/intake.ecb6e99ad2.js" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://www.bloomingfinancials.com/", "name": "Home", "position": 1}, {"@type": "ListItem", "item": "https://www.bloomingfinancials.com/blogs/", "name": "Guides", "position": 2}]}</script>
 </head>
-<body class="bg-gray-50">
-  <a href="#main-content" class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-[100] focus:bg-white focus:text-blue-700 focus:px-4 focus:py-2 focus:rounded-md focus:shadow-lg">Skip to main content</a>
-  <!-- ================= NAVIGATION ================= -->
-  <!-- bf:nav -->
-  <nav class="bg-white border-0 shadow-none sticky top-0 z-50">
-    <div class="container mx-auto px-6 py-3">
-      <div class="flex items-center justify-between">
-        <div class="flex items-center">
-          <a href="/" class="text-2xl font-bold text-blue-900">
-            <span class="text-blue-600">Blooming</span> Financial
-          </a>
-        </div>
-        <div class="hidden md:flex items-center space-x-8">
-          <a href="/" class="nav-link text-gray-700 hover:text-blue-600 transition">Home</a>
-          <div class="relative" data-services-menu>
-            <a href="/services/" class="nav-link text-gray-700 hover:text-blue-600 transition inline-flex items-center gap-1" aria-haspopup="true" aria-expanded="false">
-              Services
-              <svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 8.5l8 8 8-8"/></svg>
-            </a>
-            <div data-services-panel class="absolute left-0 top-full pt-2 w-80 hidden z-50">
-                <div class="bg-white rounded-xl border border-gray-100 shadow-xl shadow-blue-900/10 ring-1 ring-black/5 p-2">
-                    <a href="/services/individual-tax-preparation/" class="block rounded-lg px-4 py-2.5 text-sm text-gray-700 hover:bg-blue-50 hover:text-blue-700">Individual Tax Preparation</a>
-                    <a href="/services/business-tax-preparation/" class="block rounded-lg px-4 py-2.5 text-sm text-gray-700 hover:bg-blue-50 hover:text-blue-700">Business Tax Preparation</a>
-                    <a href="/services/tax-planning/" class="block rounded-lg px-4 py-2.5 text-sm text-gray-700 hover:bg-blue-50 hover:text-blue-700">Tax Planning</a>
-                    <a href="/services/bookkeeping/" class="block rounded-lg px-4 py-2.5 text-sm text-gray-700 hover:bg-blue-50 hover:text-blue-700">Bookkeeping</a>
-                    <a href="/services/payroll/" class="block rounded-lg px-4 py-2.5 text-sm text-gray-700 hover:bg-blue-50 hover:text-blue-700">Payroll</a>
-                    <a href="/services/irs-ftb-notice-support/" class="block rounded-lg px-4 py-2.5 text-sm text-gray-700 hover:bg-blue-50 hover:text-blue-700">IRS &amp; FTB Notice Support</a>
-                    <a href="/services/business-consulting/" class="block rounded-lg px-4 py-2.5 text-sm text-gray-700 hover:bg-blue-50 hover:text-blue-700">Business Consulting</a>
-                </div>
+<body>
+<div class="page" data-env="live">
+<a class="skip" href="#main">Skip to main content</a>
+<header class="header" data-header>
+  <div class="wrap header__inner">
+    <a class="brand" href="/" aria-label="Blooming Financial, home"><span>Blooming Financial</span></a>
+    <nav class="nav" aria-label="Main">
+      <div class="nav__item" data-menu>
+        <button type="button" class="nav__link" aria-expanded="false" aria-controls="menu-services">Services<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></button>
+        <div class="menu menu--wide" id="menu-services">
+          <div class="menu__panel">
+            <div class="menu__cols">
+              <div>
+                <p class="menu__label">Taxes</p>
+                <ul class="menu__list">
+                  <li><a class="menu__link" href="/services/individual-tax-preparation/"><span class="menu__icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M2 21a8 8 0 0 1 13.292-6"/> <circle cx="10" cy="8" r="5"/> <path d="m16 19 2 2 4-4"/></svg></span><span><span class="menu__name">Individual Tax Preparation</span><span class="menu__desc">Federal and California personal returns</span></span></a></li>
+                  <li><a class="menu__link" href="/services/business-tax-preparation/"><span class="menu__icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 12h.01"/> <path d="M16 6V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/> <path d="M22 13a18.15 18.15 0 0 1-20 0"/> <rect width="20" height="14" x="2" y="6" rx="2"/></svg></span><span><span class="menu__name">Business Tax Preparation</span><span class="menu__desc">Schedule C, LLC, partnership and S corp returns</span></span></a></li>
+                  <li><a class="menu__link" href="/services/tax-planning/"><span class="menu__icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 3v16a2 2 0 0 0 2 2h16"/> <path d="m19 9-5 5-4-4-3 3"/></svg></span><span><span class="menu__name">Tax Planning</span><span class="menu__desc">Estimated taxes and withholding reviews</span></span></a></li>
+                  <li><a class="menu__link" href="/services/irs-ftb-notice-support/"><span class="menu__icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/> <path d="M12 9v4"/> <path d="M12 17h.01"/></svg></span><span><span class="menu__name">IRS &amp; FTB Notice Support</span><span class="menu__desc">Letters, balances due and payment plans</span></span></a></li>
+                </ul>
+              </div>
+              <div>
+                <p class="menu__label">Books, payroll and advice</p>
+                <ul class="menu__list">
+                  <li><a class="menu__link" href="/services/bookkeeping/"><span class="menu__icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="16" height="20" x="4" y="2" rx="2"/> <line x1="8" x2="16" y1="6" y2="6"/> <line x1="16" x2="16" y1="14" y2="18"/> <path d="M16 10h.01"/> <path d="M12 10h.01"/> <path d="M8 10h.01"/> <path d="M12 14h.01"/> <path d="M8 14h.01"/> <path d="M12 18h.01"/> <path d="M8 18h.01"/></svg></span><span><span class="menu__name">Bookkeeping</span><span class="menu__desc">Monthly, catch-up and clean-up</span></span></a></li>
+                  <li><a class="menu__link" href="/services/payroll/"><span class="menu__icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="20" height="12" x="2" y="6" rx="2"/> <circle cx="12" cy="12" r="2"/> <path d="M6 12h.01M18 12h.01"/></svg></span><span><span class="menu__name">Payroll</span><span class="menu__desc">Setup, recurring support and year-end forms</span></span></a></li>
+                  <li><a class="menu__link" href="/services/business-consulting/"><span class="menu__icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M16 7h6v6"/> <path d="m22 7-8.5 8.5-5-5L2 17"/></svg></span><span><span class="menu__name">Business Consulting</span><span class="menu__desc">Entity choice, cash flow and growth</span></span></a></li>
+                </ul>
+              </div>
+            </div>
+            <div class="menu__foot">
+              <a class="link-arrow" href="/services/">View all services</a>
+              <span>Not sure what you need? <a href="#consultation">Start with a free consultation</a></span>
             </div>
           </div>
-          <a href="/#about" class="nav-link text-gray-700 hover:text-blue-600 transition">About</a>
-          <a href="/#testimonials" class="nav-link text-gray-700 hover:text-blue-600 transition">Testimonials</a>
-          <a href="/#contact" class="nav-link text-gray-700 hover:text-blue-600 transition">Contact</a>
-          <a href="/blogs/" class="nav-link text-blue-600 font-semibold">Blogs</a>
-          <a href="https://portal.bloomingfinancials.com" class="nav-link text-gray-700 hover:text-blue-600 transition" target="_blank" rel="noopener noreferrer">Client Portal</a>
-          <a href="/#consultation" class="bg-blue-600 text-white px-4 py-2 rounded-md hover:bg-blue-700 transition">Free Consultation</a>
-        </div>
-        <div class="md:hidden">
-          <button id="mobileToggle" type="button" class="-my-1.5 -mr-2 flex items-center justify-center w-11 h-11 rounded-md text-gray-700 hover:text-blue-600 hover:bg-gray-100 transition focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-500" aria-label="Open menu" aria-controls="mobileMenu" aria-expanded="false">
-            <svg data-menu-icon="open" class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
-            <svg data-menu-icon="close" class="w-7 h-7 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18"/></svg>
-          </button>
         </div>
       </div>
-    </div>
-  </nav>
-  <!-- /bf:nav -->
-  <!-- Mobile Panel -->
-  <!-- bf:mobile-menu -->
-  <div id="mobileMenu" class="fixed inset-x-0 top-14 w-full bg-white transform -translate-y-full opacity-0 invisible pointer-events-none transition-all duration-300 ease-in-out z-40 md:hidden" aria-hidden="true">
-    <div class="flex flex-col space-y-4 p-6">
-      <a href="/" class="nav-link text-gray-700 hover:text-blue-600 transition">Home</a>
-      <div data-mobile-services>
-        <div class="flex items-center justify-between">
-          <a href="/services/" class="nav-link text-gray-700 hover:text-blue-600 transition">Services</a>
-          <button type="button" data-mobile-services-toggle aria-expanded="false" aria-controls="mobileServicesPanel" aria-label="Toggle services menu" class="-mr-1 inline-flex items-center justify-center w-10 h-10 rounded-md text-gray-500 hover:text-blue-600 hover:bg-gray-100 focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-500">
-            <svg class="w-4 h-4 transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 8.5l8 8 8-8"/></svg>
-          </button>
-        </div>
-        <div id="mobileServicesPanel" data-mobile-services-panel class="hidden flex-col space-y-2 pl-4 mt-2">
-          <a href="/services/individual-tax-preparation/" class="text-gray-600 hover:text-blue-600 transition py-1 block">Individual Tax Preparation</a>
-          <a href="/services/business-tax-preparation/" class="text-gray-600 hover:text-blue-600 transition py-1 block">Business Tax Preparation</a>
-          <a href="/services/tax-planning/" class="text-gray-600 hover:text-blue-600 transition py-1 block">Tax Planning</a>
-          <a href="/services/bookkeeping/" class="text-gray-600 hover:text-blue-600 transition py-1 block">Bookkeeping</a>
-          <a href="/services/payroll/" class="text-gray-600 hover:text-blue-600 transition py-1 block">Payroll</a>
-          <a href="/services/irs-ftb-notice-support/" class="text-gray-600 hover:text-blue-600 transition py-1 block">IRS &amp; FTB Notice Support</a>
-          <a href="/services/business-consulting/" class="text-gray-600 hover:text-blue-600 transition py-1 block">Business Consulting</a>
+      <div class="nav__item" data-menu>
+        <button type="button" class="nav__link" aria-expanded="false" aria-controls="menu-who">Who we help<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></button>
+        <div class="menu" id="menu-who">
+          <div class="menu__panel">
+            <ul class="menu__list">
+              <li><a class="menu__link" href="/who-we-help/tech-employees-rsus/"><span class="menu__icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 16v5"/> <path d="M16 14.639V21"/> <path d="M20 10.656V21"/> <path d="m22 3-8.646 8.646a.5.5 0 0 1-.708 0L9.354 8.354a.5.5 0 0 0-.707 0L2 15"/> <path d="M4 18.463V21"/> <path d="M8 14.656V21"/></svg></span><span><span class="menu__name">Tech employees with RSUs</span></span></a></li>
+              <li><a class="menu__link" href="/who-we-help/self-employed/"><span class="menu__icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 5a2 2 0 0 1 2 2v8.526a2 2 0 0 0 .212.897l1.068 2.127a1 1 0 0 1-.9 1.45H3.62a1 1 0 0 1-.9-1.45l1.068-2.127A2 2 0 0 0 4 15.526V7a2 2 0 0 1 2-2z"/> <path d="M20.054 15.987H3.946"/></svg></span><span><span class="menu__name">Self-employed and freelancers</span></span></a></li>
+              <li><a class="menu__link" href="/who-we-help/small-business-owners/"><span class="menu__icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M15 21v-5a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v5"/> <path d="M17.774 10.31a1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.451 0 1.12 1.12 0 0 0-1.548 0 2.5 2.5 0 0 1-3.452 0 1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.77-3.248l2.889-4.184A2 2 0 0 1 7 2h10a2 2 0 0 1 1.653.873l2.895 4.192a2.5 2.5 0 0 1-3.774 3.244"/> <path d="M4 10.95V19a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8.05"/></svg></span><span><span class="menu__name">Small business owners</span></span></a></li>
+              <li><a class="menu__link" href="/who-we-help/new-businesses/"><span class="menu__icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 9.536V7a4 4 0 0 1 4-4h1.5a.5.5 0 0 1 .5.5V5a4 4 0 0 1-4 4 4 4 0 0 0-4 4c0 2 1 3 1 5a5 5 0 0 1-1 3"/> <path d="M4 9a5 5 0 0 1 8 4 5 5 0 0 1-8-4"/> <path d="M5 21h14"/></svg></span><span><span class="menu__name">New businesses</span></span></a></li>
+              <li><a class="menu__link" href="/who-we-help/behind-on-taxes/"><span class="menu__icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/> <path d="m4.93 4.93 4.24 4.24"/> <path d="m14.83 9.17 4.24-4.24"/> <path d="m14.83 14.83 4.24 4.24"/> <path d="m9.17 14.83-4.24 4.24"/> <circle cx="12" cy="12" r="4"/></svg></span><span><span class="menu__name">Behind on taxes or got a notice</span></span></a></li>
+            </ul>
+            <div class="menu__foot"><a class="link-arrow" href="/who-we-help/">See everyone we help</a></div>
+          </div>
         </div>
       </div>
-      <a href="/#about" class="nav-link text-gray-700 hover:text-blue-600 transition">About</a>
-      <a href="/#testimonials" class="nav-link text-gray-700 hover:text-blue-600 transition">Testimonials</a>
-      <a href="/#contact" class="nav-link text-gray-700 hover:text-blue-600 transition">Contact</a>
-      <a href="/blogs/" class="nav-link text-blue-600 font-semibold">Blogs</a>
-      <a href="https://portal.bloomingfinancials.com" class="nav-link text-gray-700 hover:text-blue-600 transition" target="_blank" rel="noopener noreferrer">Client Portal</a>
-      <a href="/#consultation" class="bg-blue-600 text-white px-4 py-2 rounded-md hover:bg-blue-700 transition text-center">Free Consultation</a>
+      <a class="nav__link" href="/pricing/">Pricing</a>
+      <div class="nav__item" data-menu>
+        <button type="button" class="nav__link is-current" aria-expanded="false" aria-controls="menu-resources">Resources<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></button>
+        <div class="menu" id="menu-resources">
+          <div class="menu__panel">
+            <ul class="menu__list">
+              <li><a class="menu__link" href="/blogs/"><span class="menu__icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 5v16"/> <path d="M20.001 19A2 2 0 0022 17V5a2 2 0 00-1.999-2L16 3.002A5 5 0 0012 5a5 5 0 00-4-2H4a2 2 0 00-2 2v12a2 2 0 001.999 2H8a5 5 0 014 2 5 5 0 014-2z"/></svg></span><span><span class="menu__name">Tax guides</span><span class="menu__desc">Federal and California taxes</span></span></a></li>
+              <li><a class="menu__link" href="/tools/tax-calendar/"><span class="menu__icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 2v3"/> <path d="M16 2v3"/> <rect x="3" y="3" width="18" height="18" rx="2"/> <path d="M3 9h18"/> <path d="M8 13h.01"/> <path d="M12 13h.01"/> <path d="M16 13h.01"/> <path d="M8 17h.01"/> <path d="M12 17h.01"/> <path d="M16 17h.01"/></svg></span><span><span class="menu__name">Tax calendar</span><span class="menu__desc">Federal and California dates</span></span></a></li>
+              <li><a class="menu__link" href="/tools/document-checklist/"><span class="menu__icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M13 5h8"/> <path d="M13 12h8"/> <path d="M13 19h8"/> <path d="m3 17 2 2 4-4"/> <path d="m3 7 2 2 4-4"/></svg></span><span><span class="menu__name">Document checklist</span><span class="menu__desc">What to gather for your return</span></span></a></li>
+            </ul>
+            <div class="menu__foot"><a class="link-arrow" href="/tools/">All free tax tools</a></div>
+          </div>
+        </div>
+      </div>
+      <div class="nav__item" data-menu>
+        <button type="button" class="nav__link" aria-expanded="false" aria-controls="menu-about">About<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></button>
+        <div class="menu menu--end" id="menu-about">
+          <div class="menu__panel">
+            <ul class="menu__list">
+              <li><a class="menu__link" href="/about/"><span class="menu__icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10 18v-7"/> <path d="M11.119 2.205a2 2 0 0 1 1.762 0l7.84 3.846A.5.5 0 0 1 20.5 7h-17a.5.5 0 0 1-.22-.949z"/> <path d="M14 18v-7"/> <path d="M18 18v-7"/> <path d="M3 22h18"/> <path d="M6 18v-7"/></svg></span><span><span class="menu__name">About us</span></span></a></li>
+              <li><a class="menu__link" href="/reviews/"><span class="menu__icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg></span><span><span class="menu__name">Client reviews</span></span></a></li>
+              <li><a class="menu__link" href="/contact/"><span class="menu__icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/> <rect x="2" y="4" width="20" height="16" rx="2"/></svg></span><span><span class="menu__name">Contact</span></span></a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </nav>
+    <div class="header__actions">
+      <a class="header__portal" href="https://portal.bloomingfinancials.com" target="_blank" rel="noopener noreferrer" aria-label="Client portal, opens in a new tab"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="16" r="1"/> <rect x="3" y="10" width="18" height="12" rx="2"/> <path d="M7 10V7a5 5 0 0 1 10 0v3"/></svg><span><span class="portal-long">Client </span>Portal</span></a>
+      <a class="btn btn--primary btn--sm header__cta" href="#consultation">Free consultation</a>
+      <a class="nav-fallback" href="#footer-links">Menu</a>
+      <button type="button" class="header__toggle" aria-expanded="false" aria-controls="sheet" aria-label="Open menu" data-sheet-toggle><svg class="icon header__toggle-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 5h16"/> <path d="M4 12h16"/> <path d="M4 19h16"/></svg><svg class="icon header__toggle-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 6 6 18"/> <path d="m6 6 12 12"/></svg></button>
     </div>
   </div>
-  <div id="mobileMenuBackdrop" class="fixed inset-0 z-30 bg-gray-900/30 opacity-0 pointer-events-none transition-opacity duration-300 cursor-pointer md:hidden" aria-hidden="true"></div>
-  <!-- /bf:mobile-menu -->
-
-  <!-- ================= HERO ================= -->
-  <header id="main-content" tabindex="-1" class="hero-gradient text-white py-20">
-    <div class="container mx-auto px-6 text-center max-w-3xl">
-      <h1 class="text-4xl md:text-5xl font-bold mb-6">Blooming Financial Blogs</h1>
-      <p class="text-xl">Actionable financial insights, tax tips, and growth strategies.</p>
+</header>
+<div class="sheet" id="sheet" hidden>
+  <nav class="sheet__inner" aria-label="Menu">
+    <details class="sheet__group">
+      <summary>Services<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary>
+      <ul>
+        <li><a href="/services/individual-tax-preparation/">Individual Tax Preparation</a></li>
+        <li><a href="/services/business-tax-preparation/">Business Tax Preparation</a></li>
+        <li><a href="/services/tax-planning/">Tax Planning</a></li>
+        <li><a href="/services/irs-ftb-notice-support/">IRS &amp; FTB Notice Support</a></li>
+        <li><a href="/services/bookkeeping/">Bookkeeping</a></li>
+        <li><a href="/services/payroll/">Payroll</a></li>
+        <li><a href="/services/business-consulting/">Business Consulting</a></li>
+        <li><a class="sheet__all" href="/services/">View all services</a></li>
+      </ul>
+    </details>
+    <details class="sheet__group">
+      <summary>Who we help<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary>
+      <ul>
+        <li><a href="/who-we-help/tech-employees-rsus/">Tech employees with RSUs</a></li>
+        <li><a href="/who-we-help/self-employed/">Self-employed and freelancers</a></li>
+        <li><a href="/who-we-help/small-business-owners/">Small business owners</a></li>
+        <li><a href="/who-we-help/new-businesses/">New businesses</a></li>
+        <li><a href="/who-we-help/behind-on-taxes/">Behind on taxes or got a notice</a></li>
+        <li><a class="sheet__all" href="/who-we-help/">See everyone we help</a></li>
+      </ul>
+    </details>
+    <a class="sheet__link" href="/pricing/">Pricing</a>
+    <details class="sheet__group">
+      <summary>Resources<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary>
+      <ul>
+        <li><a href="/blogs/">Tax guides</a></li>
+        <li><a href="/tools/">All tax tools</a></li>
+        <li><a href="/tools/tax-calendar/">Tax calendar</a></li>
+        <li><a href="/tools/document-checklist/">Document checklist</a></li>
+      </ul>
+    </details>
+    <details class="sheet__group">
+      <summary>About<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary>
+      <ul>
+        <li><a href="/about/">About us</a></li>
+        <li><a href="/reviews/">Client reviews</a></li>
+        <li><a href="/contact/">Contact</a></li>
+      </ul>
+    </details>
+    <a class="sheet__link" href="/contact/">Contact us</a>
+    <div class="sheet__foot">
+      <a class="btn btn--primary btn--block" href="#consultation">Request a free consultation</a>
+      <a class="btn btn--outline btn--block" href="tel:+14083654671"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/></svg>Call (408) 365-4671</a>
+      <a class="sheet__portal" href="https://portal.bloomingfinancials.com" target="_blank" rel="noopener noreferrer">Client Portal</a>
+      <p>Mon–Fri 8am–7pm · Sat 8am–4pm PT</p>
     </div>
-  </header>
-
-  <!-- ================= POST LIST ================= -->
-  <main class="py-16 bg-white">
-    <div class="container mx-auto px-6">
-      <!-- (optional) search/filter bar -->
-      <div class="mb-12 max-w-xl mx-auto">
-        <form id="blogSearchForm" class="relative" role="search">
-          <input id="blogSearch" type="search" placeholder="Search articles…" autocomplete="off"
-                 class="w-full px-5 py-3 border rounded-md pl-10 focus:outline-none focus:ring-2 focus:ring-blue-500" />
-          <i class="fas fa-search absolute left-3 top-3 text-gray-400"></i>
-        </form>
-        <p id="blogSearchCount" aria-live="polite" class="text-sm text-gray-500 mt-2 text-center hidden"></p>
-      </div>
-
-      <!-- Category filters -->
-      <div class="mb-6 flex items-center justify-center gap-2" id="blogFilters" role="tablist" aria-label="Filter posts">
-        <button type="button" class="filter-btn px-4 py-2 rounded-md border text-sm font-medium bg-blue-600 text-white"
-                data-cat="all" aria-selected="true" role="tab">All</button>
-        <button type="button" class="filter-btn px-4 py-2 rounded-md border text-sm font-medium hover:bg-blue-50"
-                data-cat="business" aria-selected="false" role="tab">Business</button>
-        <button type="button" class="filter-btn px-4 py-2 rounded-md border text-sm font-medium hover:bg-blue-50"
-                data-cat="individual" aria-selected="false" role="tab">Individuals</button>
-      </div>
-
-      <!-- Grid of posts -->
-      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-10" id="postGrid">
-
-        <article class="bg-gray-50 rounded-lg shadow-md overflow-hidden flex flex-col group reveal" data-cat="business">
-          <div class="relative w-full overflow-hidden aspect-[1536/1024] bg-slate-100">
-            <a href="/blogs/startup-tax-deductions.html" class="absolute inset-0 z-10" aria-label="Read: 5 Tax Deductions Every Startup Should Know"></a>
-            <img
-              src="images/startup-deductions.svg"
-              alt="Startup Tax Deductions"
-              class="absolute inset-0 h-full w-full object-cover object-center transition-transform duration-300 group-hover:scale-105"
-              width="1536" height="1024" loading="lazy" decoding="async"
-            />
-          </div>
-          <div class="p-6 flex flex-col flex-grow">
-            <p class="text-sm text-blue-600 font-semibold mb-2">Tax • Nov 10 2024</p>
-            <h2 class="text-2xl font-bold text-blue-900 mb-3">5 Tax Deductions Every Startup Should Know</h2>
-            <p class="text-gray-600 mb-4 flex-grow">Reduce your tax bill with these commonly overlooked write-offs and keep more cash in the business.</p>
-            <a href="/blogs/startup-tax-deductions.html" class="text-blue-600 font-medium hover:text-blue-700 transition self-start">Read more →</a>
-          </div>
-        </article>
-
-        <article class="bg-gray-50 rounded-lg shadow-md overflow-hidden flex flex-col group reveal" data-cat="business">
-          <div class="relative w-full overflow-hidden aspect-[1536/1024] bg-slate-100">
-            <a href="/blogs/payroll-compliance-checklist-california.html" class="absolute inset-0 z-10" aria-label="Read: Payroll Compliance Checklist for California Employers"></a>
-            <img src="images/payroll-compliance-vector.svg" alt="Payroll compliance"
-                 class="absolute inset-0 h-full w-full object-cover object-center transition-transform duration-300 group-hover:scale-105"
-                 width="1536" height="1024" loading="lazy" decoding="async" />
-          </div>
-          <div class="p-6 flex flex-col flex-grow">
-            <p class="text-sm text-blue-600 font-semibold mb-2">Payroll • Jan 15 2025</p>
-            <h2 class="text-2xl font-bold text-blue-900 mb-3">Payroll Compliance Checklist for California Employers</h2>
-            <p class="text-gray-600 mb-4 flex-grow">Review employee withholding, employer taxes, worker classification, and federal and California payroll deadlines.</p>
-            <a href="/blogs/payroll-compliance-checklist-california.html" class="text-blue-600 font-medium hover:text-blue-700 transition self-start">Read more →</a>
-          </div>
-        </article>
-
-        <article class="bg-gray-50 rounded-lg shadow-md overflow-hidden flex flex-col group reveal" data-cat="individual">
-          <div class="relative w-full overflow-hidden aspect-[1536/1024] bg-slate-100">
-            <a href="/blogs/top-tax-credits-california-families.html" class="absolute inset-0 z-10" aria-label="Read: Top Tax Credits California Families Shouldn't Miss"></a>
-            <img
-              src="images/ca-family-tax-credits.svg"
-              alt="California family tax credits"
-              class="absolute inset-0 h-full w-full object-cover object-center transition-transform duration-300 group-hover:scale-105"
-              width="1536" height="1024" loading="lazy" decoding="async"
-            />
-          </div>
-          <div class="p-6 flex flex-col flex-grow">
-            <p class="text-sm text-blue-600 font-semibold mb-2">Individuals • Feb 4 2025</p>
-            <h2 class="text-2xl font-bold text-blue-900 mb-3">Top Tax Credits California Families Shouldn't Miss</h2>
-            <p class="text-gray-600 mb-4 flex-grow">
-              A simple guide to California and federal credits that can lower your tax bill or boost your refund.
-            </p>
-            <a href="/blogs/top-tax-credits-california-families.html" class="text-blue-600 font-medium hover:text-blue-700 transition self-start">Read more →</a>
-          </div>
-        </article>
-
-        <article class="bg-gray-50 rounded-lg shadow-md overflow-hidden flex flex-col group reveal" data-cat="business">
-          <div class="relative w-full overflow-hidden aspect-[1536/1024] bg-slate-100">
-            <a href="/blogs/llc-s-corp-c-corp-california.html" class="absolute inset-0 z-10" aria-label="Read: LLC vs. S Corp vs. C Corp in California"></a>
-            <img src="images/entity-choice-vector.svg" alt="LLC vs S Corp vs C Corp in California"
-                 class="absolute inset-0 h-full w-full object-cover object-center transition-transform duration-300 group-hover:scale-105"
-                 width="1536" height="1024" loading="lazy" decoding="async" />
-          </div>
-          <div class="p-6 flex flex-col flex-grow">
-            <p class="text-sm text-blue-600 font-semibold mb-2">Entity Choice • Jul&nbsp;27&nbsp;2025</p>
-            <h2 class="text-2xl font-bold text-blue-900 mb-3">LLC vs. S&nbsp;Corp vs. C&nbsp;Corp in California</h2>
-            <p class="text-gray-600 mb-4 flex-grow">
-              California LLC vs S Corp vs C Corp: a clear guide to taxes, liability, and growth, including the $800 minimum, LLC fee based on California-attributable total income, and the general 1.5% S-corp tax.
-            </p>
-            <a href="/blogs/llc-s-corp-c-corp-california.html"
-               class="text-blue-600 font-medium hover:text-blue-700 transition self-start">Read more →</a>
-          </div>
-        </article>
-
-        <article class="bg-gray-50 rounded-lg shadow-md overflow-hidden flex flex-col group reveal" data-cat="individual">
-          <div class="relative w-full overflow-hidden aspect-[1536/1024] bg-slate-100">
-            <a href="/blogs/w4-de4-withholding-guide-california.html" class="absolute inset-0 z-10" aria-label="Read: How to Adjust Your W-4 in 2026 (Plus California DE 4)"></a>
-            <img
-              src="images/w4-de4.svg"
-              alt="W-4 and California DE 4 withholding guide"
-              class="absolute inset-0 h-full w-full object-cover object-center transition-transform duration-300 group-hover:scale-105"
-              width="1536" height="1024" loading="lazy" decoding="async"
-            />
-          </div>
-          <div class="p-6 flex flex-col flex-grow">
-            <p class="text-sm text-blue-600 font-semibold mb-2">Individuals • Jan 23 2026</p>
-            <h2 class="text-2xl font-bold text-blue-900 mb-3">How to Adjust Your W-4 in 2026 (Plus California DE 4)</h2>
-            <p class="text-gray-600 mb-4 flex-grow">
-              A practical, step-by-step guide to setting your withholding on purpose so you avoid owing at tax time without overwithholding all year.
-            </p>
-            <a href="/blogs/w4-de4-withholding-guide-california.html" class="text-blue-600 font-medium hover:text-blue-700 transition self-start">Read more →</a>
-          </div>
-        </article>
-
-        <article class="bg-gray-50 rounded-lg shadow-md overflow-hidden flex flex-col group reveal" data-cat="individual">
-          <div class="relative w-full overflow-hidden aspect-[1536/1024] bg-slate-100">
-            <a href="/blogs/rsus-stock-sales-explained.html" class="absolute inset-0 z-10" aria-label="Read: RSUs and Stock Sales Explained"></a>
-            <img
-              src="images/rsus-stock-sales.svg"
-              alt="RSUs and stock sales explained"
-              class="absolute inset-0 h-full w-full object-cover object-center transition-transform duration-300 group-hover:scale-105"
-              width="1536" height="1024" loading="lazy" decoding="async"
-            />
-          </div>
-          <div class="p-6 flex flex-col flex-grow">
-            <p class="text-sm text-blue-600 font-semibold mb-2">Individuals • Jan 24 2026</p>
-            <h2 class="text-2xl font-bold text-blue-900 mb-3">RSUs and Stock Sales Explained: How You're Taxed and How to Avoid Overpaying</h2>
-            <p class="text-gray-600 mb-4 flex-grow">
-              Vesting vs selling, paycheck withholding, 1099-B cost basis, and the common mistakes that lead to paying too much.
-            </p>
-            <a href="/blogs/rsus-stock-sales-explained.html" class="text-blue-600 font-medium hover:text-blue-700 transition self-start">Read more →</a>
-          </div>
-        </article>
-
-        <article class="bg-gray-50 rounded-lg shadow-md overflow-hidden flex flex-col group reveal" data-cat="individual">
-          <div class="relative w-full overflow-hidden aspect-[1536/1024] bg-slate-100">
-            <a href="/blogs/2025-tax-law-changes.html" class="absolute inset-0 z-10" aria-label="Read: Navigating Your 2025 Taxes: Key Changes You Need to Know"></a>
-            <img
-              src="images/2025-tax-law-changes.svg"
-              alt="2025 tax law changes overview"
-              class="absolute inset-0 h-full w-full object-cover object-center transition-transform duration-300 group-hover:scale-105"
-              width="1536" height="1024" loading="lazy" decoding="async"
-            />
-          </div>
-          <div class="p-6 flex flex-col flex-grow">
-            <p class="text-sm text-blue-600 font-semibold mb-2">Individuals • Feb 22 2026</p>
-            <h2 class="text-2xl font-bold text-blue-900 mb-3">Navigating Your 2025 Taxes: Key Changes You Need to Know</h2>
-            <p class="text-gray-600 mb-4 flex-grow">
-              A clear overview of major 2025 changes: higher standard deduction, bigger SALT cap, tips and overtime deductions, car loan interest, seniors deduction, and Trump Accounts.
-            </p>
-            <a href="/blogs/2025-tax-law-changes.html" class="text-blue-600 font-medium hover:text-blue-700 transition self-start">Read more →</a>
-          </div>
-        </article>
-
-      </div>
-
-      <div id="noResults" class="hidden text-center text-gray-600 py-8">
-        No articles found. Try a different keyword.
-      </div>
-
-      <!-- Pagination placeholder -->
-      <!-- div class="mt-16 flex justify-center space-x-2" id="pagination">
-        <!-- Example static pagination, replace/augment as needed -->
-        <!--button class="px-3 py-1 border rounded-md bg-blue-600 text-white">1</button>
-        <!--button class="px-3 py-1 border rounded-md hover:bg-blue-100">2</button>
-        <!--button class="px-3 py-1 border rounded-md hover:bg-blue-100">3</button>
-      <!--/div-->
+  </nav>
+</div><aside class="usage-choice" aria-label="Optional analytics" data-usage-choice hidden>
+  <div class="wrap usage-choice__row">
+    <p>May we use Google Analytics to understand how visitors use this site? You can change your choice anytime.</p>
+    <div class="usage-choice__buttons">
+      <button class="btn btn--outline btn--sm" type="button" data-measure="allow">Allow analytics</button>
+      <button class="btn btn--outline btn--sm" type="button" data-measure="decline">Decline</button>
+      <button type="button" class="usage-choice__more" data-privacy-choices>Options</button>
     </div>
-  </main>
-
-  <!-- ================= NEWSLETTER CTA ================= -->
-  <section class="py-16 hero-gradient text-white">
-    <div class="container mx-auto px-6 text-center max-w-2xl">
-      <h2 class="text-3xl font-bold mb-4">Never Miss a Post</h2>
-      <p class="text-lg mb-6">Get new articles and financial tips delivered straight to your inbox every month.</p>
-      <form class="flex flex-col sm:flex-row max-w-md mx-auto">
-        <input type="email" placeholder="Your email address" class="flex-grow px-4 py-3 rounded-md sm:rounded-r-none focus:outline-none text-gray-900" required />
-        <button type="submit" class="mt-3 sm:mt-0 bg-blue-600 hover:bg-blue-700 px-6 py-3 rounded-md sm:rounded-l-none font-medium transition">Subscribe</button>
+  </div>
+</aside>
+<main id="main" tabindex="-1">
+<span id="main-content" tabindex="-1" style="display:block"></span>
+<header class="phero phero--art phero--compact">
+  <div class="wrap phero__layout">
+    <div class="phero__inner">
+    <nav class="crumbs" aria-label="Breadcrumb">
+  <ol>
+    <li><a href="/">Home</a></li>
+    <li aria-current="page">Guides</li>
+  </ol>
+</nav>
+    <p class="eyebrow">Resources</p>
+    <h1>California tax guides for individuals and small businesses</h1>
+    <p class="lead">See how federal and California rules affect your paycheck, stock sales and business expenses. Each guide links to official sources.</p>
+    </div>
+  </div>
+</header>
+<section class="section" aria-labelledby="list-title">
+  <div class="wrap">
+    <h2 id="list-title" class="sr-only">All guides</h2>
+    <div class="guides-bar">
+      <form id="blogSearchForm" class="search" role="search">
+        <label for="blogSearch" class="sr-only">Search guides</label>
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m21 21-4.34-4.34"/> <circle cx="11" cy="11" r="8"/></svg>
+        <input id="blogSearch" type="search" placeholder="Search guides" autocomplete="off">
       </form>
-      <p class="text-sm mt-4 text-blue-200">We respect your privacy. Unsubscribe any time.</p>
+      <div class="filters" id="blogFilters" role="group" aria-label="Filter guides">
+        <button type="button" class="filter is-on" aria-pressed="true" data-cat="all">All</button>
+        <button type="button" class="filter" aria-pressed="false" data-cat="individual">Individuals</button>
+        <button type="button" class="filter" aria-pressed="false" data-cat="business">Business</button>
+      </div>
     </div>
-  </section>
-
-  <!-- ================= FOOTER ================= -->
-  <!-- bf:footer -->
-  <footer class="bg-blue-950 text-white py-12">
-    <div class="container mx-auto px-6">
-      <div class="grid md:grid-cols-4 gap-8">
+    <p id="blogSearchCount" class="guides-count" aria-live="polite" hidden></p>
+    <div class="grid-3 guides-grid" id="postGrid">
+      <article class="guide-card" data-cat="individual" data-topics="RSU restricted stock units equity compensation wash sales capital gains stock losses sell to cover same day sales vesting W-2 1099-B Form 8949 Schedule D estimated tax payments">
+  <a class="guide-card__media" href="/blogs/rsus-stock-sales-explained.html" tabindex="-1" aria-hidden="true">
+    <img src="/assets/img/guides/rsus-stock-sales.svg" alt="" width="1536" height="1024" loading="lazy" decoding="async">
+  </a>
+  <div class="guide-card__body">
+    <p class="guide-card__meta"><span>Stock compensation</span><span aria-hidden="true">·</span><time datetime="2026-01-24">January 24, 2026</time></p>
+    <h3 class="guide-card__title"><a href="/blogs/rsus-stock-sales-explained.html">RSUs and Stock Sales Explained: How You&#39;re Taxed and How to Avoid Overpaying</a></h3>
+    <p class="guide-card__text">Vesting vs selling, paycheck withholding, 1099-B cost basis, and the common mistakes that lead to paying too much.</p>
+    <p class="guide-card__foot">12 min read</p>
+  </div>
+</article>
+      <article class="guide-card" data-cat="both" data-topics="filing season tax documents what to bring what to gather records paperwork 2027 checklist 2026 MyFTB estimated payments IP PIN W-2 tips overtime RSUs shares income stock sales Covered California 1095-A 1099-B 1099-NEC 1099-K self-employed freelancer business expenses mileage digital assets cryptocurrency crypto 1099-DA vehicle car loan interest 1098-VLI secure portal">
+  <a class="guide-card__media" href="/blogs/2026-tax-documents-to-gather-before-filing-in-2027.html" tabindex="-1" aria-hidden="true">
+    <img src="/assets/img/guides/2026-tax-documents.svg" alt="" width="1536" height="1024" loading="lazy" decoding="async">
+  </a>
+  <div class="guide-card__body">
+    <p class="guide-card__meta"><span>Filing checklist</span><span aria-hidden="true">·</span><time datetime="2026-12-14">December 14, 2026</time></p>
+    <h3 class="guide-card__title"><a href="/blogs/2026-tax-documents-to-gather-before-filing-in-2027.html">2026 tax documents to gather before filing in 2027</a></h3>
+    <p class="guide-card__text">Find the records you need for wages, stock sales, business expenses, health coverage and tax payments.</p>
+    <p class="guide-card__foot">3 min read</p>
+  </div>
+</article>
+      <article class="guide-card" data-cat="individual" data-topics="state and local taxes Schedule A itemized deductions child tax credit CTC qualified tips overtime pay senior deduction auto loan interest Schedule 1-A Trump Account eligibility contribution limits">
+  <a class="guide-card__media" href="/blogs/2025-tax-law-changes.html" tabindex="-1" aria-hidden="true">
+    <img src="/assets/img/guides/2025-tax-law-changes.svg" alt="" width="1536" height="1024" loading="lazy" decoding="async">
+  </a>
+  <div class="guide-card__body">
+    <p class="guide-card__meta"><span>Federal tax</span><span aria-hidden="true">·</span><time datetime="2026-02-22">February 22, 2026</time></p>
+    <h3 class="guide-card__title"><a href="/blogs/2025-tax-law-changes.html">Navigating Your 2025 Taxes: Key Changes You Need to Know</a></h3>
+    <p class="guide-card__text">A clear overview of major 2025 changes: higher standard deduction, bigger SALT cap, tips and overtime deductions, car loan interest, seniors deduction, and Trump Accounts.</p>
+    <p class="guide-card__foot">12 min read</p>
+  </div>
+</article>
+      <article class="guide-card" data-cat="individual" data-topics="Form W-4 DE 4 W-2 paycheck multiple jobs spouse IRS withholding estimator Step 2(c) extra withholding side income estimated payments">
+  <a class="guide-card__media" href="/blogs/w4-de4-withholding-guide-california.html" tabindex="-1" aria-hidden="true">
+    <img src="/assets/img/guides/w4-de4.svg" alt="" width="1536" height="1024" loading="lazy" decoding="async">
+  </a>
+  <div class="guide-card__body">
+    <p class="guide-card__meta"><span>Withholding</span><span aria-hidden="true">·</span><time datetime="2026-01-23">January 23, 2026</time></p>
+    <h3 class="guide-card__title"><a href="/blogs/w4-de4-withholding-guide-california.html">How to Adjust Your W-4 in 2026 (Plus California DE 4)</a></h3>
+    <p class="guide-card__text">A practical, step-by-step guide to setting your withholding on purpose so you avoid owing at tax time without overwithholding all year.</p>
+    <p class="guide-card__foot">10 min read</p>
+  </div>
+</article>
+      <article class="guide-card" data-cat="business" data-topics="business structure entity choice S corporation C corporation limited liability company S corp election salary owner pay distributions reasonable compensation franchise tax">
+  <a class="guide-card__media" href="/blogs/llc-s-corp-c-corp-california.html" tabindex="-1" aria-hidden="true">
+    <img src="/assets/img/guides/entity-choice-vector.svg" alt="" width="1536" height="1024" loading="lazy" decoding="async">
+  </a>
+  <div class="guide-card__body">
+    <p class="guide-card__meta"><span>Entity choice</span><span aria-hidden="true">·</span><time datetime="2025-07-27">July 27, 2025</time></p>
+    <h3 class="guide-card__title"><a href="/blogs/llc-s-corp-c-corp-california.html">LLC vs. S Corp vs. C Corp in California</a></h3>
+    <p class="guide-card__text">California LLC vs S Corp vs C Corp: a clear guide to taxes, liability, and growth, including the $800 minimum, LLC fee based on California-attributable total income, and the general 1.5% S-corp tax.</p>
+    <p class="guide-card__foot">9 min read</p>
+  </div>
+</article>
+      <article class="guide-card" data-cat="individual" data-topics="CalEITC earned income tax credit EITC young child tax credit YCTC foster youth tax credit FYTC child and dependent care childcare dependent care renters credit renter credit education credits AOTC American opportunity lifetime learning credit 1098-T 1095-A CTC">
+  <a class="guide-card__media" href="/blogs/top-tax-credits-california-families.html" tabindex="-1" aria-hidden="true">
+    <img src="/assets/img/guides/ca-family-tax-credits.svg" alt="" width="1536" height="1024" loading="lazy" decoding="async">
+  </a>
+  <div class="guide-card__body">
+    <p class="guide-card__meta"><span>Family credits</span><span aria-hidden="true">·</span><time datetime="2025-02-04">February 4, 2025</time></p>
+    <h3 class="guide-card__title"><a href="/blogs/top-tax-credits-california-families.html">Top Tax Credits California Families Shouldn&#39;t Miss</a></h3>
+    <p class="guide-card__text">A simple guide to California and federal credits that can lower your tax bill or boost your refund.</p>
+    <p class="guide-card__foot">7 min read</p>
+  </div>
+</article>
+      <article class="guide-card" data-cat="business" data-topics="new hires rehired employees EDD W-2 W-3 W-9 I-9 DE 9 DE 9C 941 940 1099-NEC independent contractors payroll deposits worker classification">
+  <a class="guide-card__media" href="/blogs/payroll-compliance-checklist-california.html" tabindex="-1" aria-hidden="true">
+    <img src="/assets/img/guides/payroll-compliance-vector.svg" alt="" width="1536" height="1024" loading="lazy" decoding="async">
+  </a>
+  <div class="guide-card__body">
+    <p class="guide-card__meta"><span>Payroll</span><span aria-hidden="true">·</span><time datetime="2025-01-15">January 15, 2025</time></p>
+    <h3 class="guide-card__title"><a href="/blogs/payroll-compliance-checklist-california.html">Payroll Compliance Checklist for California Employers</a></h3>
+    <p class="guide-card__text">Review employee withholding, employer taxes, worker classification, and federal and California payroll deadlines.</p>
+    <p class="guide-card__foot">8 min read</p>
+  </div>
+</article>
+      <article class="guide-card" data-cat="business" data-topics="start-up costs organizational costs home office deduction equipment software section 179 depreciation R&amp;D research and development credit Form 6765 health insurance self-employed">
+  <a class="guide-card__media" href="/blogs/startup-tax-deductions.html" tabindex="-1" aria-hidden="true">
+    <img src="/assets/img/guides/startup-deductions.svg" alt="" width="1536" height="1024" loading="lazy" decoding="async">
+  </a>
+  <div class="guide-card__body">
+    <p class="guide-card__meta"><span>Business tax</span><span aria-hidden="true">·</span><time datetime="2024-11-10">November 10, 2024</time></p>
+    <h3 class="guide-card__title"><a href="/blogs/startup-tax-deductions.html">5 tax deductions and credits for California startups</a></h3>
+    <p class="guide-card__text">See how startup costs, a home office, equipment, research and health insurance can affect your California business taxes.</p>
+    <p class="guide-card__foot">8 min read</p>
+  </div>
+</article>
+    </div>
+    <div id="noResults" class="guides-empty" hidden>
+      <p><strong>No guides match that search.</strong> Try a different keyword, or ask us directly.</p>
+      <a class="btn btn--outline" href="#consultation">Request a free consultation</a>
+    </div>
+    <p class="guides-note">These guides are general education, not advice for your specific situation. Tax years and figures are stated in each article.</p>
+  </div>
+</section>
+<section class="section bg-mist" aria-labelledby="tools-title">
+  <div class="wrap">
+    <div class="intro">
+      <p class="eyebrow">Free tools</p>
+      <h2 id="tools-title">Two tools that save a phone call.</h2>
+    </div>
+    <div class="grid-2">
+      <a class="tool-card" href="/tools/tax-calendar/">
+        <span class="tool-card__icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 2v3"/> <path d="M16 2v3"/> <rect x="3" y="3" width="18" height="18" rx="2"/> <path d="M3 9h18"/> <path d="M8 13h.01"/> <path d="M12 13h.01"/> <path d="M16 13h.01"/> <path d="M8 17h.01"/> <path d="M12 17h.01"/> <path d="M16 17h.01"/></svg></span>
+        <h3>Tax calendar</h3>
+        <p>Federal and California dates for individuals, the self-employed, business owners and employers, with the next calendar date highlighted.</p>
+        <span class="link-arrow">Open the calendar</span>
+      </a>
+      <a class="tool-card" href="/tools/document-checklist/">
+        <span class="tool-card__icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M13 5h8"/> <path d="M13 12h8"/> <path d="M13 19h8"/> <path d="m3 17 2 2 4-4"/> <path d="m3 7 2 2 4-4"/></svg></span>
+        <h3>Document checklist</h3>
+        <p>Tick what applies to you and get a personalized list of what to gather before your return is prepared.</p>
+        <span class="link-arrow">Build your checklist</span>
+      </a>
+    </div>
+  </div>
+</section>
+<section class="consult bg-navy" aria-labelledby="consult-title">
+  <div class="wrap consult__inner">
+    <div class="consult__copy">
+      <p class="eyebrow eyebrow--light">Next step</p>
+      <h2 id="consult-title">Have a question a guide did not answer?</h2>
+      <p class="consult__lead">Request a free consultation and we&#39;ll walk through your situation and next steps.</p>
+      <ul class="consult__points">
+        <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span>A free 30-minute consultation</span></li>
+        <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span>Clear pricing before work begins</span></li>
+        <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span>No documents or sensitive numbers needed to ask</span></li>
+      </ul>
+      <dl class="consult__contact">
+        <div><dt>Call</dt><dd><a href="tel:+14083654671">(408) 365-4671</a></dd></div>
+        <div><dt>Email</dt><dd><a href="mailto:info@bloomingfinancials.com">info@bloomingfinancials.com</a></dd></div>
+        <div><dt>Hours</dt><dd>Mon–Fri 8am–7pm · Sat 8am–4pm PT</dd></div>
+      </dl>
+    </div>
+    <div class="consult__form">
+      <div class="intake-shell" id="consultation" data-intake-shell>
+  <div id="formContainer">
+    <div class="intake-head">
+      <p class="eyebrow">Free 30-minute consultation</p>
+      <h2 id="consultHeading" class="intake-title">Request a free consultation</h2>
+      <p class="intake-sub">Answer a few questions and we’ll contact you to schedule a call.</p>
+      <ol class="intake-progress" data-intake-progress aria-label="Request stages" hidden>
+        <li data-intake-phase="1" class="is-reached" aria-current="step">1. Request</li>
+        <li data-intake-phase="2">2. Details</li>
+        <li data-intake-phase="3">3. Contact</li>
+      </ol>
+    </div>
+    <p class="sr-only" aria-live="polite" data-intake-status></p>
+    <form id="consultationForm" class="intake-form" action="https://formspree.io/f/xjkwzerg" method="POST" data-preset-client="" data-preset-service=""><div data-intake-fallback class="intake-fallback">
         <div>
-          <div class="text-2xl font-bold mb-4"><span class="text-blue-400">Blooming</span> Financial</div>
-          <p class="text-blue-200 mb-4">Professional financial services for individuals and small businesses in California.</p>
-          <div class="flex space-x-4">
-            <a href="https://www.instagram.com/bloomingfinancial/" class="text-blue-300 hover:text-white text-xl" aria-label="Blooming Financial on Instagram (@bloomingfinancial)" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram" aria-hidden="true"></i></a>
-            <a href="https://www.yelp.com/biz/blooming-financial-cupertino" class="text-blue-300 hover:text-white text-xl" aria-label="Blooming Financial on Yelp" target="_blank" rel="noopener noreferrer"><i class="fab fa-yelp" aria-hidden="true"></i></a>
+          <label for="intakeClient" class="intake-label">Who needs assistance?</label>
+          <select id="intakeClient" name="Client type" class="intake-input" required>
+            <option value="">Select an option</option>
+            <option>Individual or household</option>
+            <option>Business</option>
+            <option>Individual and business</option>
+            <option>Not sure</option>
+          </select>
+        </div>
+        <div>
+          <label for="intakeService" class="intake-label">Which service would you like to discuss?</label>
+          <select id="intakeService" name="Service" class="intake-input" required>
+            <option value="">Select a service</option>
+            <option>Tax preparation</option>
+            <option>Amend a filed return</option>
+            <option>Bookkeeping</option>
+            <option>Payroll</option>
+            <option>Tax planning</option>
+            <option>IRS or state tax notice</option>
+            <option>Business consulting</option>
+            <option>Something else / Not sure</option>
+          </select>
+        </div>
+      </div>
+      <div data-intake-history></div>
+      <div data-intake-question></div>
+      <div data-intake-contact class="intake-question">
+        <h3 id="intakeContactHeading" class="intake-question-title" tabindex="-1">How can we reach you?</h3>
+        <p class="intake-helper">We’ll use these details to arrange your call. All three fields are required.</p>
+        <div class="intake-fields">
+          <div>
+            <label for="name" class="intake-label">Full name</label>
+            <input type="text" id="name" name="name" autocomplete="name" maxlength="150" class="intake-input" aria-describedby="nameError" required>
+            <p id="nameError" class="intake-field-error" aria-live="polite" hidden><span class="intake-error-icon" aria-hidden="true">!</span><span data-field-error-text></span></p>
           </div>
-          <p class="text-blue-200 text-sm mt-3">Instagram: <a href="https://www.instagram.com/bloomingfinancial/" class="text-blue-100 hover:text-white" target="_blank" rel="noopener noreferrer">@bloomingfinancial</a></p>
+          <div>
+            <label for="email" class="intake-label">Email address</label>
+            <input type="email" id="email" name="email" autocomplete="email" maxlength="254" class="intake-input" aria-describedby="emailError" required>
+            <p id="emailError" class="intake-field-error" aria-live="polite" hidden><span class="intake-error-icon" aria-hidden="true">!</span><span data-field-error-text></span></p>
+          </div>
+          <div>
+            <label for="phone" class="intake-label">Phone number</label>
+            <input type="tel" id="phone" name="phone" autocomplete="tel" maxlength="40" class="intake-input" aria-describedby="phoneError" required>
+            <p id="phoneError" class="intake-field-error" aria-live="polite" hidden><span class="intake-error-icon" aria-hidden="true">!</span><span data-field-error-text></span></p>
+          </div>
         </div>
-        <div>
-          <h3 class="font-bold text-lg mb-4">Services</h3>
-          <ul class="space-y-2">
-            <li><a href="/services/individual-tax-preparation/" class="text-blue-200 hover:text-white transition">Individual Tax Preparation</a></li>
-            <li><a href="/services/business-tax-preparation/" class="text-blue-200 hover:text-white transition">Business Tax Preparation</a></li>
-            <li><a href="/services/tax-planning/" class="text-blue-200 hover:text-white transition">Tax Planning</a></li>
-            <li><a href="/services/bookkeeping/" class="text-blue-200 hover:text-white transition">Bookkeeping</a></li>
-            <li><a href="/services/payroll/" class="text-blue-200 hover:text-white transition">Payroll</a></li>
-            <li><a href="/services/irs-ftb-notice-support/" class="text-blue-200 hover:text-white transition">IRS &amp; FTB Notice Support</a></li>
-            <li><a href="/services/business-consulting/" class="text-blue-200 hover:text-white transition">Business Consulting</a></li>
-          </ul>
+        <details class="intake-details">
+          <summary>Add details or another service <span>(optional)</span></summary>
+          <label for="intakeNotes" class="intake-label">Anything else you would like us to know?</label>
+          <textarea id="intakeNotes" name="notes" rows="3" maxlength="3000" class="intake-input" placeholder="Other services, a deadline, or a question."></textarea>
+        </details>
+        <div id="intakeError" class="intake-error" role="alert" tabindex="-1" hidden>
+          <p data-intake-error-text></p>
+          <p><a href="tel:+14083654671">Call (408) 365-4671</a> or email <a href="mailto:info@bloomingfinancials.com">info@bloomingfinancials.com</a>.</p>
         </div>
-        <div>
-          <h3 class="font-bold text-lg mb-4">Quick Links</h3>
-          <ul class="space-y-2">
-            <li><a href="/" class="text-blue-200 hover:text-white transition">Home</a></li>
-            <li><a href="/services/" class="text-blue-200 hover:text-white transition">Services</a></li>
-            <li><a href="/#about" class="text-blue-200 hover:text-white transition">About Us</a></li>
-            <li><a href="/#testimonials" class="text-blue-200 hover:text-white transition">Testimonials</a></li>
-            <li><a href="/#contact" class="text-blue-200 hover:text-white transition">Contact</a></li>
-            <li><a href="/blogs/" class="text-blue-200 hover:text-white transition">Blogs</a></li>
-          </ul>
-        </div>
-        <div>
-          <h3 class="font-bold text-lg mb-4">Contact</h3>
-          <ul class="space-y-2 text-blue-200">
-            <li class="flex items-start"><i class="fas fa-phone-alt mt-1 mr-2 text-sm" aria-hidden="true"></i><a href="tel:+14083654671" class="hover:text-white transition">(408) 365-4671</a></li>
-            <li class="flex items-start"><i class="fas fa-envelope mt-1 mr-2 text-sm" aria-hidden="true"></i><a href="mailto:info@bloomingfinancials.com" class="hover:text-white transition">info@bloomingfinancials.com</a></li>
-            <li class="flex items-start"><i class="fas fa-clock mt-1 mr-2 text-sm" aria-hidden="true"></i><span>Mon–Fri: 8am–7pm<br>Sat: 8am–4pm<br>Sun: Closed</span></li>
-          </ul>
-        </div>
+        <button type="submit" id="submitBtn" class="intake-primary">Request a free consultation</button>
+        <p class="intake-note"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/> <path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg><span>Please leave tax documents and sensitive numbers for our secure client portal. See our <a href="/privacy/">Privacy Policy</a>.</span></p>
       </div>
-      <div class="border-t border-blue-800 mt-12 pt-8 flex flex-col xl:flex-row justify-between items-center gap-4">
-        <p class="text-blue-300 text-sm">© 2026 Blooming Financial. All rights reserved.</p>
-        <div class="flex flex-wrap justify-center gap-x-6 gap-y-2 text-sm">
-          <a href="/privacy/" class="text-blue-300 hover:text-white">Privacy Policy</a>
-          <a href="/terms/" class="text-blue-300 hover:text-white">Terms of Service</a>
-          <a href="/privacy/#cookies" data-privacy-choices class="text-blue-300 hover:text-white">Cookie Preferences</a>
-          <a href="/privacy/#do-not-sell" data-privacy-choices="dns" class="text-blue-300 hover:text-white">Do Not Sell or Share My Personal Information</a>
-        </div>
+      <input type="hidden" name="_subject" value="New consultation request from website">
+      <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" class="intake-trap" aria-hidden="true">
+    </form>
+  </div>
+  <div id="thank-you" class="intake-thanks" hidden>
+    <div class="intake-thanks__mark" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg></div>
+    <h2 id="thankYouHeading" class="intake-title" tabindex="-1">Thank you for your inquiry.</h2>
+    <p>We’ve received your request. We’ll contact you to arrange your consultation.</p>
+    <p class="intake-thanks__preview" data-intake-preview-note hidden>This is a preview of the website, so nothing was sent.</p>
+    <ol class="intake-next">
+      <li><strong>We contact you</strong> to arrange your free 30-minute consultation.</li>
+      <li><strong>We explain what's needed</strong>, what documents to gather, and how pricing will be determined.</li>
+      <li><strong>You upload documents</strong> through the secure portal when you are ready to begin.</li>
+    </ol>
+    <button type="button" id="intakeReset" class="intake-text-button">Submit another request</button>
+  </div>
+</div>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__top" id="footer-links">
+      <div class="footer__brand">
+        <a class="brand brand--light" href="/" aria-label="Blooming Financial, home"><span>Blooming Financial</span></a>
+        <p>Tax preparation, bookkeeping and payroll for individuals and small businesses across California.</p>
+        <ul class="footer__creds">
+          <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z"/> <path d="m16 9-5.5 5.5L8 12"/></svg>CTEC Registered Tax Preparer</li>
+          <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10.5 22H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.706.706l3.588 3.588A2.4 2.4 0 0 1 20 8v6"/> <path d="M14 2v5a1 1 0 0 0 1 1h5"/> <path d="m14 20 2 2 4-4"/></svg>Authorized IRS e-file Provider</li>
+        </ul>
+        <p class="footer__social">Find us on <a href="https://www.instagram.com/bloomingfinancial/" target="_blank" rel="noopener noreferrer">Instagram</a>, <a href="https://www.yelp.com/biz/blooming-financial-cupertino" target="_blank" rel="noopener noreferrer">Yelp</a> and <a href="https://maps.app.goo.gl/M9mnPVoVzsPRMNb89" target="_blank" rel="noopener noreferrer">Google</a></p>
+      </div>
+      <nav class="footer__col" aria-label="Services">
+        <h2>Services</h2>
+        <ul>
+          <li><a href="/services/individual-tax-preparation/">Individual Tax Preparation</a></li>
+          <li><a href="/services/business-tax-preparation/">Business Tax Preparation</a></li>
+          <li><a href="/services/tax-planning/">Tax Planning</a></li>
+          <li><a href="/services/irs-ftb-notice-support/">IRS &amp; FTB Notice Support</a></li>
+          <li><a href="/services/bookkeeping/">Bookkeeping</a></li>
+          <li><a href="/services/payroll/">Payroll</a></li>
+          <li><a href="/services/business-consulting/">Business Consulting</a></li>
+        </ul>
+      </nav>
+      <nav class="footer__col" aria-label="Who we help">
+        <h2>Who we help</h2>
+        <ul>
+          <li><a href="/who-we-help/tech-employees-rsus/">Tech employees with RSUs</a></li>
+          <li><a href="/who-we-help/self-employed/">Self-employed and freelancers</a></li>
+          <li><a href="/who-we-help/small-business-owners/">Small business owners</a></li>
+          <li><a href="/who-we-help/new-businesses/">New businesses</a></li>
+          <li><a href="/who-we-help/behind-on-taxes/">Behind on taxes or got a notice</a></li>
+        </ul>
+        <h2 class="footer__h2-gap">Resources</h2>
+        <ul>
+          <li><a href="/blogs/">Tax guides</a></li>
+          <li><a href="/tools/">All free tax tools</a></li>
+          <li><a href="/tools/tax-calendar/">Tax calendar</a></li>
+          <li><a href="/tools/document-checklist/">Document checklist</a></li>
+        </ul>
+      </nav>
+      <nav class="footer__col" aria-label="Company">
+        <h2>Company</h2>
+        <ul>
+          <li><a href="/about/">About us</a></li>
+          <li><a href="/reviews/">Client reviews</a></li>
+          <li><a href="/pricing/">Pricing</a></li>
+          <li><a href="/contact/">Contact</a></li>
+          <li><a href="https://portal.bloomingfinancials.com" target="_blank" rel="noopener noreferrer">Client Portal</a></li>
+        </ul>
+      </nav>
+      <div class="footer__col footer__contact">
+        <h2>Contact</h2>
+        <ul>
+          <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/></svg><a href="tel:+14083654671">(408) 365-4671</a></li>
+          <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/> <rect x="2" y="4" width="20" height="16" rx="2"/></svg><a href="mailto:info@bloomingfinancials.com">info@bloomingfinancials.com</a></li>
+          <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/> <path d="M12 6v6l4 2"/></svg><span>Mon–Fri: 8am–7pm PT<br>Sat: 8am–4pm PT<br>Sun: Closed</span></li>
+        </ul>
       </div>
     </div>
-  </footer>
-  <button id="backToTop" type="button" aria-label="Back to top" class="hidden fixed bottom-6 left-6 z-50 w-12 h-12 flex items-center justify-center rounded-full bg-blue-600 text-white shadow-lg hover:bg-blue-700 transition focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-300 focus-visible:ring-offset-2">
-    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
-  </button>
-  <!-- /bf:footer -->
-
-  <!-- ================= SCRIPTS ================= -->
-
-  <script>
-    // --- Blog search (client-side filter) ---
-    const searchInput = document.getElementById('blogSearch');
-    const searchForm  = document.getElementById('blogSearchForm');
-    const postGrid    = document.getElementById('postGrid');
-    const cards       = Array.from(postGrid.querySelectorAll('article'));
-    const countEl     = document.getElementById('blogSearchCount');
-    const noResultsEl = document.getElementById('noResults');
-  
-    // Prevent form submit page reload
-    searchForm.addEventListener('submit', (e) => e.preventDefault());
-  
-    // Precompute searchable text for each card (title + excerpt + image alt)
-    const index = cards.map(card => {
-      const title = card.querySelector('h2')?.innerText || '';
-      const paras = Array.from(card.querySelectorAll('p')).map(p => p.innerText).join(' ');
-      const alt   = card.querySelector('img')?.alt || '';
-      const blob  = [title, paras, alt].join(' ').toLowerCase();
-      return { card, blob };
-    });
-  
-    function doSearch(q) {
-      const query = q.trim().toLowerCase();
-      let matches = 0;
-  
-      index.forEach(({ card, blob }) => {
-        const show = query === '' || blob.includes(query);
-        card.classList.toggle('hidden', !show);
-        card.setAttribute('aria-hidden', show ? 'false' : 'true');
-        if (show) matches++;
-      });
-  
-      // Result count
-      if (query) {
-        countEl.textContent = `${matches} result${matches === 1 ? '' : 's'} for “${q}”`;
-        countEl.classList.remove('hidden');
-      } else {
-        countEl.textContent = '';
-        countEl.classList.add('hidden');
-      }
-  
-      // No results state
-      if (query && matches === 0) noResultsEl.classList.remove('hidden');
-      else noResultsEl.classList.add('hidden');
-    }
-  
-    searchInput.addEventListener('input', (e) => doSearch(e.target.value));
-  </script>
-
-  <script>
-    (() => {
-      const filtersEl = document.getElementById('blogFilters');
-      if (!filtersEl) return; // safe exit if filters not on this page
-    
-      const filterBtns = Array.from(filtersEl.querySelectorAll('.filter-btn'));
-      let selectedCat = 'all';
-    
-      const urlCat = new URLSearchParams(window.location.search).get('cat');
-      if (urlCat && ['business','individual','all'].includes(urlCat)) {
-        selectedCat = urlCat;
-        setActiveFilter(selectedCat);
-      }
-    
-      filterBtns.forEach(btn => {
-        btn.addEventListener('click', () => {
-          selectedCat = btn.getAttribute('data-cat');
-          setActiveFilter(selectedCat);
-          doSearch(searchInput.value); // reuse your existing function
-          const u = new URL(window.location);
-          if (selectedCat === 'all') u.searchParams.delete('cat'); else u.searchParams.set('cat', selectedCat);
-          window.history.replaceState({}, '', u);
-        });
-      });
-    
-      function setActiveFilter(cat) {
-        filterBtns.forEach(b => {
-          const on = b.getAttribute('data-cat') === cat;
-          b.setAttribute('aria-selected', on ? 'true' : 'false');
-    
-          // Reset state
-          b.classList.remove('bg-blue-600','text-white','border-blue-600');
-    
-          // Inactive buttons should lighten on hover
-          b.classList.add('hover:bg-blue-50');
-    
-          // Active button stays dark and readable
-          if (on) {
-            b.classList.add('bg-blue-600','text-white','border-blue-600');
-            b.classList.remove('hover:bg-blue-50');
-          }
-        });
-      }
-    
-      // Override doSearch to include category
-      const _doSearchOriginal = doSearch;
-      doSearch = function(q) {
-        const query = q.trim().toLowerCase();
-        let matches = 0;
-    
-        index.forEach(({ card, blob }) => {
-          const cat = card.getAttribute('data-cat') || 'business';
-          const catMatch  = (selectedCat === 'all') || (cat === selectedCat);
-          const textMatch = query === '' || blob.includes(query);
-          const show = catMatch && textMatch;
-    
-          card.classList.toggle('hidden', !show);
-          card.setAttribute('aria-hidden', show ? 'false' : 'true');
-          if (show) matches++;
-        });
-    
-        if (query) {
-          countEl.textContent = `${matches} result${matches === 1 ? '' : 's'} for “${q}”`;
-          countEl.classList.remove('hidden');
-        } else {
-          countEl.textContent = '';
-          countEl.classList.add('hidden');
-        }
-        if ((query || selectedCat !== 'all') && matches === 0) noResultsEl.classList.remove('hidden');
-        else noResultsEl.classList.add('hidden');
-      };
-    
-      setActiveFilter(selectedCat);
-      doSearch(searchInput?.value || '');
-    })();
-      // Scroll-reveal: fade sections/cards in as they enter the viewport.
-    if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-        document.documentElement.classList.add('js-reveal');
-        const revealObserver = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    entry.target.classList.add('revealed');
-                    revealObserver.unobserve(entry.target);
-                }
-            });
-        }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
-        document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
-    }
-</script>
-
+    <div class="footer-opt" data-option-note hidden>
+      <span>Optional analytics and ad measurement are off. You can use the site without them.</span>
+      <a href="/privacy/#cookies" data-privacy-choices>Manage my choices</a>
+    </div>
+    <div class="footer__bottom">
+      <p>© 2026 Blooming Financial. All rights reserved.</p>
+      <ul>
+        <li><a href="/privacy/">Privacy Policy</a></li>
+        <li><a href="/terms/">Terms of Service</a></li>
+        <li><a href="/privacy/#cookies" data-privacy-choices>Cookie Preferences</a></li>
+        <li><a href="/privacy/#do-not-sell" data-privacy-choices="dns">Do Not Sell or Share My Personal Information</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+<nav class="actionbar" aria-label="Quick actions" data-actionbar>
+  <a class="actionbar__call" href="tel:+14083654671"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/></svg><span>Call</span></a>
+  <a class="btn btn--primary actionbar__cta" href="#consultation">Free consultation</a>
+</nav></div>
+<dialog class="request-dialog" aria-label="Request a free consultation">
+  <div class="request-dialog__bar">
+    <span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 2v3"/> <path d="M16 2v3"/> <rect x="3" y="3" width="18" height="18" rx="2"/> <path d="M3 9h18"/> <path d="M8 13h.01"/> <path d="M12 13h.01"/> <path d="M16 13h.01"/> <path d="M8 17h.01"/> <path d="M12 17h.01"/> <path d="M16 17h.01"/></svg> Free 30-minute consultation</span>
+    <button type="button" aria-label="Close consultation" data-close-dialog><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 6 6 18"/> <path d="m6 6 12 12"/></svg></button>
+  </div>
+  <div data-dialog-content></div>
+</dialog>
 </body>
 </html>
