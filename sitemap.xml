@@ -1,109 +1,37 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://www.bloomingfinancials.com/</loc>
-    <lastmod>2026-10-09</lastmod>
-    <priority>1.0</priority>
-  </url>
-
-  <url>
-    <loc>https://www.bloomingfinancials.com/services/</loc>
-    <lastmod>2026-10-09</lastmod>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://www.bloomingfinancials.com/services/individual-tax-preparation/</loc>
-    <lastmod>2026-10-09</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.bloomingfinancials.com/services/business-tax-preparation/</loc>
-    <lastmod>2026-10-09</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.bloomingfinancials.com/services/tax-planning/</loc>
-    <lastmod>2026-10-09</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.bloomingfinancials.com/services/bookkeeping/</loc>
-    <lastmod>2026-10-08</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.bloomingfinancials.com/services/payroll/</loc>
-    <lastmod>2026-10-09</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.bloomingfinancials.com/services/irs-ftb-notice-support/</loc>
-    <lastmod>2026-10-09</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.bloomingfinancials.com/services/business-consulting/</loc>
-    <lastmod>2026-10-09</lastmod>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://www.bloomingfinancials.com/blogs/</loc>
-    <lastmod>2026-10-09</lastmod>
-    <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://www.bloomingfinancials.com/blogs/startup-tax-deductions.html</loc>
-    <lastmod>2026-10-09</lastmod>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://www.bloomingfinancials.com/blogs/payroll-compliance-checklist-california.html</loc>
-    <lastmod>2026-10-09</lastmod>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://www.bloomingfinancials.com/blogs/top-tax-credits-california-families.html</loc>
-    <lastmod>2026-10-09</lastmod>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://www.bloomingfinancials.com/blogs/llc-s-corp-c-corp-california.html</loc>
-    <lastmod>2026-10-09</lastmod>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://www.bloomingfinancials.com/blogs/w4-de4-withholding-guide-california.html</loc>
-    <lastmod>2026-10-09</lastmod>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://www.bloomingfinancials.com/blogs/rsus-stock-sales-explained.html</loc>
-    <lastmod>2026-10-09</lastmod>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://www.bloomingfinancials.com/blogs/2025-tax-law-changes.html</loc>
-    <lastmod>2026-10-09</lastmod>
-    <priority>0.6</priority>
-  </url>
-
-  <url>
-    <loc>https://www.bloomingfinancials.com/privacy/</loc>
-    <lastmod>2026-10-04</lastmod>
-    <priority>0.3</priority>
-  </url>
-
-  <url>
-    <loc>https://www.bloomingfinancials.com/terms/</loc>
-    <lastmod>2026-10-04</lastmod>
-    <priority>0.3</priority>
-  </url>
+  <url><loc>https://www.bloomingfinancials.com/</loc><priority>1.0</priority></url>
+  <url><loc>https://www.bloomingfinancials.com/services/</loc><priority>0.9</priority></url>
+  <url><loc>https://www.bloomingfinancials.com/services/individual-tax-preparation/</loc><priority>0.8</priority></url>
+  <url><loc>https://www.bloomingfinancials.com/services/business-tax-preparation/</loc><priority>0.8</priority></url>
+  <url><loc>https://www.bloomingfinancials.com/services/tax-planning/</loc><priority>0.8</priority></url>
+  <url><loc>https://www.bloomingfinancials.com/services/irs-ftb-notice-support/</loc><priority>0.8</priority></url>
+  <url><loc>https://www.bloomingfinancials.com/services/bookkeeping/</loc><priority>0.8</priority></url>
+  <url><loc>https://www.bloomingfinancials.com/services/payroll/</loc><priority>0.8</priority></url>
+  <url><loc>https://www.bloomingfinancials.com/services/business-consulting/</loc><priority>0.8</priority></url>
+  <url><loc>https://www.bloomingfinancials.com/who-we-help/</loc><priority>0.8</priority></url>
+  <url><loc>https://www.bloomingfinancials.com/who-we-help/tech-employees-rsus/</loc><priority>0.7</priority></url>
+  <url><loc>https://www.bloomingfinancials.com/who-we-help/self-employed/</loc><priority>0.7</priority></url>
+  <url><loc>https://www.bloomingfinancials.com/who-we-help/small-business-owners/</loc><priority>0.7</priority></url>
+  <url><loc>https://www.bloomingfinancials.com/who-we-help/new-businesses/</loc><priority>0.7</priority></url>
+  <url><loc>https://www.bloomingfinancials.com/who-we-help/behind-on-taxes/</loc><priority>0.7</priority></url>
+  <url><loc>https://www.bloomingfinancials.com/pricing/</loc><priority>0.7</priority></url>
+  <url><loc>https://www.bloomingfinancials.com/about/</loc><priority>0.7</priority></url>
+  <url><loc>https://www.bloomingfinancials.com/reviews/</loc><priority>0.6</priority></url>
+  <url><loc>https://www.bloomingfinancials.com/consultation/</loc><priority>0.8</priority></url>
+  <url><loc>https://www.bloomingfinancials.com/contact/</loc><priority>0.6</priority></url>
+  <url><loc>https://www.bloomingfinancials.com/blogs/</loc><priority>0.7</priority></url>
+  <url><loc>https://www.bloomingfinancials.com/blogs/2026-tax-documents-to-gather-before-filing-in-2027.html</loc><priority>0.6</priority></url>
+  <url><loc>https://www.bloomingfinancials.com/blogs/2025-tax-law-changes.html</loc><priority>0.6</priority></url>
+  <url><loc>https://www.bloomingfinancials.com/blogs/rsus-stock-sales-explained.html</loc><priority>0.6</priority></url>
+  <url><loc>https://www.bloomingfinancials.com/blogs/w4-de4-withholding-guide-california.html</loc><priority>0.6</priority></url>
+  <url><loc>https://www.bloomingfinancials.com/blogs/llc-s-corp-c-corp-california.html</loc><priority>0.6</priority></url>
+  <url><loc>https://www.bloomingfinancials.com/blogs/top-tax-credits-california-families.html</loc><priority>0.6</priority></url>
+  <url><loc>https://www.bloomingfinancials.com/blogs/payroll-compliance-checklist-california.html</loc><priority>0.6</priority></url>
+  <url><loc>https://www.bloomingfinancials.com/blogs/startup-tax-deductions.html</loc><priority>0.6</priority></url>
+  <url><loc>https://www.bloomingfinancials.com/tools/</loc><priority>0.6</priority></url>
+  <url><loc>https://www.bloomingfinancials.com/tools/tax-calendar/</loc><priority>0.6</priority></url>
+  <url><loc>https://www.bloomingfinancials.com/tools/document-checklist/</loc><priority>0.6</priority></url>
+  <url><loc>https://www.bloomingfinancials.com/privacy/</loc><priority>0.3</priority></url>
+  <url><loc>https://www.bloomingfinancials.com/terms/</loc><priority>0.3</priority></url>
 </urlset>

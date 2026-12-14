@@ -1,44 +1,55 @@
 name: Site checks
-
-# Guards against the failure modes this repo has actually hit:
-# inline-JS syntax errors, broken nav nesting, pages drifting from the
-# shared partials, and a stale committed Tailwind build.
-
 on:
   pull_request:
+    branches: [main]
   push:
     branches: [main]
+  workflow_dispatch:
 
 permissions:
   contents: read
 
+concurrency:
+  group: site-checks-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   checks:
     runs-on: ubuntu-latest
+    timeout-minutes: 12
     steps:
-      - uses: actions/checkout@v4
-
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
-          node-version: 22
+          persist-credentials: false
+      - name: Validate source reference and release date
+        id: source
+        run: python3 .github/check-release.py metadata
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          ref: ${{ steps.source.outputs.revision }}
+          path: _source
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version: 24
           cache: npm
-
-      - name: Partials in sync
-        run: python3 tools/build.py --check
-
-      - name: Inline JS syntax + nav nesting
-        run: python3 tools/check.py
-
-      - name: Tailwind build is current
+          cache-dependency-path: _source/package-lock.json
+      - name: Install locked build tools
+        working-directory: _source
         run: |
-          npm ci
-          npx tailwindcss -c tailwind.config.js -i tailwind.input.css -o /tmp/tailwind.css --minify
-          if ! diff -q /tmp/tailwind.css assets/tailwind.css; then
-            echo "assets/tailwind.css is stale. Rebuild with:"
-            echo "  npx tailwindcss -c tailwind.config.js -i tailwind.input.css -o assets/tailwind.css --minify"
-            exit 1
-          fi
-          echo "tailwind build current"
-
-      - name: Consultation branching and submission checks
-        run: npm test
+          npm ci --ignore-scripts --no-audit --no-fund
+          python3 -m pip install -r requirements.txt
+      - name: Build production and staging and run all tests
+        working-directory: _source
+        env:
+          BF_BUILD_DATE: ${{ steps.source.outputs.date }}
+        run: |
+          npm test
+          python3 tools/verify-release.py
+      - name: Compare every production file with the Pages root
+        run: python3 .github/check-release.py compare
+      - name: Check desktop and mobile layouts with no external requests
+        run: node .github/test-browser.cjs

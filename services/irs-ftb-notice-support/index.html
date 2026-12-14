@@ -1,341 +1,602 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#1e3a8a" />
-  <script src="/assets/consent.js" defer></script>
-  <script src="/assets/site.js" defer></script>
-
-  <title>IRS and California FTB Notice Support | Blooming Financial</title>
-  <meta name="description" content="Help with IRS and California FTB notices, balance-due letters, refund issues, transcript review, payment-plan guidance, and amended-return review." />
-  <link rel="canonical" href="https://www.bloomingfinancials.com/services/irs-ftb-notice-support/" />
-
-  <meta property="og:type" content="website" />
-  <meta property="og:title" content="IRS and California FTB Notice Support | Blooming Financial" />
-  <meta property="og:description" content="Support for IRS and California FTB notices: review, transcript pulls, payment plans, amended returns." />
-  <meta property="og:url" content="https://www.bloomingfinancials.com/services/irs-ftb-notice-support/" />
-  <meta property="og:site_name" content="Blooming Financial" />
-  <meta name="twitter:card" content="summary_large_image" />
-
-  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
-  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
-  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
-  <link rel="manifest" href="/site.webmanifest" />
-
-  <link rel="stylesheet" href="/assets/tailwind.css">
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
-
-  <style>
-    body { font-family: 'Open Sans', sans-serif; scroll-behavior: smooth; overflow-x: hidden; }
-    .hero-gradient { background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%); }
-    .nav-link:hover { color: #3b82f6; }
-    #mobileMenu { transition: transform 300ms ease-in-out, opacity 300ms ease-in-out, visibility 0s linear 300ms; }
-    #mobileMenu:not(.invisible) { transition-delay: 0s; }
-    body.mobile-menu-open { overflow: hidden; }
-  </style>
-
-  <script type="application/ld+json">
-  { "@context": "https://schema.org", "@type": "Service", "serviceType": "IRS and FTB Notice Support", "name": "IRS and California FTB Notice Support", "areaServed": { "@type": "State", "name": "California" }, "provider": { "@type": "AccountingService", "name": "Blooming Financial", "url": "https://www.bloomingfinancials.com/", "telephone": "+1-408-365-4671", "email": "info@bloomingfinancials.com" }, "url": "https://www.bloomingfinancials.com/services/irs-ftb-notice-support/", "hasOfferCatalog": { "@type": "OfferCatalog", "name": "Notice Support", "itemListElement": [ { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Notice review" } }, { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Transcript review" } }, { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Refund follow-up" } }, { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Balance-due explanation" } }, { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Payment-plan guidance" } }, { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Amended-return review" } } ] } }
-  </script>
-  <script type="application/ld+json">
-  { "@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [ { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.bloomingfinancials.com/" }, { "@type": "ListItem", "position": 2, "name": "Services", "item": "https://www.bloomingfinancials.com/services/" }, { "@type": "ListItem", "position": 3, "name": "IRS & FTB Notice Support", "item": "https://www.bloomingfinancials.com/services/irs-ftb-notice-support/" } ] }
-  </script>
-  <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "I got a notice from the IRS or FTB. What's the first step?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Upload all pages of the notice through the secure portal, including explanation codes and response deadlines. We review what the agency is asking for and identify the next step. Contact us promptly so there is time to review any payment, response, or appeal deadline."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Will you represent me in front of the IRS?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "We provide support that includes reviewing notices, organizing records, reviewing transcripts, and helping draft written responses where appropriate. If your issue requires representation or legal advice beyond our scope, we will let you know and recommend involving the appropriate licensed professional."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "My refund was reduced or delayed. Can you help find out why?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. We review the return, the notice, and account transcripts when needed, and explain what's behind the change. If the agency's adjustment is incorrect, we help draft a response or amended return."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you set up a payment plan?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "We explain IRS and FTB payment-plan options and help with the request when appropriate. Approval and continued eligibility depend on the agency’s rules and required filings and payments. Interest and applicable penalties generally continue until the balance is paid."
-      }
-    }
-  ]
-}
-  </script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>IRS and California FTB Notice Support | Blooming Financial</title>
+<meta name="description" content="Help with IRS and California FTB notices, balance-due letters, refund issues, transcript review, payment-plan guidance, and amended-return review.">
+<link rel="canonical" href="https://www.bloomingfinancials.com/services/irs-ftb-notice-support/">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="theme-color" content="#0f2a4a">
+<meta http-equiv="Content-Security-Policy" content="default-src &#39;self&#39;; script-src &#39;self&#39; https://*.googletagmanager.com https://*.google-analytics.com https://bzrcdn.openai.com; style-src &#39;self&#39; &#39;unsafe-inline&#39;; img-src &#39;self&#39; data: https:; font-src &#39;self&#39;; connect-src &#39;self&#39; https:; form-action &#39;self&#39; https://formspree.io; frame-src &#39;none&#39;; object-src &#39;none&#39;; base-uri &#39;self&#39;">
+<meta property="og:type" content="website">
+<meta property="og:title" content="IRS and California FTB Notice Support | Blooming Financial">
+<meta property="og:description" content="Support for IRS and California FTB notices: review, transcript pulls, payment plans, amended returns.">
+<meta property="og:url" content="https://www.bloomingfinancials.com/services/irs-ftb-notice-support/">
+<meta property="og:site_name" content="Blooming Financial">
+<meta property="og:image" content="https://www.bloomingfinancials.com/og-image.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:alt" content="Blooming Financial, California tax preparation, bookkeeping and payroll">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="IRS and California FTB Notice Support | Blooming Financial">
+<meta name="twitter:description" content="Support for IRS and California FTB notices: review, transcript pulls, payment plans, amended returns.">
+<meta name="twitter:image" content="https://www.bloomingfinancials.com/og-image.png">
+<meta name="twitter:image:alt" content="Blooming Financial, California tax preparation, bookkeeping and payroll">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/android-chrome-192x192.png">
+<link rel="icon" type="image/svg+xml" sizes="any" href="/favicon.svg">
+<link rel="mask-icon" href="/safari-pinned-tab.svg" color="#1569b5">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="Blooming Financial">
+<meta name="application-name" content="Blooming Financial">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/public-sans-latin-wght-normal.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/cormorant-garamond-latin-wght-normal.woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.9e067c0da2.css">
+<script src="/assets/site.9934acd11a.js" defer></script>
+<script src="/assets/intake.ecb6e99ad2.js" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Service", "areaServed": {"@type": "State", "name": "California"}, "hasOfferCatalog": {"@type": "OfferCatalog", "itemListElement": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Notice review"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Transcript review"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Refund follow-up"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Balance-due explanation"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Payment-plan guidance"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Amended-return review"}}], "name": "Notice Support"}, "name": "IRS and California FTB Notice Support", "provider": {"@id": "https://www.bloomingfinancials.com/#organization", "@type": "AccountingService", "email": "info@bloomingfinancials.com", "name": "Blooming Financial", "telephone": "+1-408-365-4671", "url": "https://www.bloomingfinancials.com/"}, "serviceType": "IRS and FTB Notice Support", "url": "https://www.bloomingfinancials.com/services/irs-ftb-notice-support/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://www.bloomingfinancials.com/", "name": "Home", "position": 1}, {"@type": "ListItem", "item": "https://www.bloomingfinancials.com/services/", "name": "Services", "position": 2}, {"@type": "ListItem", "item": "https://www.bloomingfinancials.com/services/irs-ftb-notice-support/", "name": "IRS \u0026 FTB Notice Support", "position": 3}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "acceptedAnswer": {"@type": "Answer", "text": "Upload all pages of the notice through the secure portal, including explanation codes and response deadlines. We review what the agency is asking for and identify the next step. Contact us promptly so there is time to review any payment, response, or appeal deadline."}, "name": "I got a notice from the IRS or FTB. What\u0027s the first step?"}, {"@type": "Question", "acceptedAnswer": {"@type": "Answer", "text": "We provide support that includes reviewing notices, organizing records, reviewing transcripts, and helping draft written responses where appropriate. If your issue requires representation or legal advice beyond our scope, we will let you know and recommend involving the appropriate licensed professional."}, "name": "Will you represent me in front of the IRS?"}, {"@type": "Question", "acceptedAnswer": {"@type": "Answer", "text": "Yes. We review the return, the notice, and account transcripts when needed, and explain what\u0027s behind the change. If the agency\u0027s adjustment is incorrect, we help draft a response or amended return."}, "name": "My refund was reduced or delayed. Can you help find out why?"}, {"@type": "Question", "acceptedAnswer": {"@type": "Answer", "text": "We explain IRS and FTB payment-plan options and help with the request when appropriate. Approval and continued eligibility depend on the agency\u2019s rules and required filings and payments. Interest and applicable penalties generally continue until the balance is paid."}, "name": "Can you set up a payment plan?"}]}</script>
 </head>
-
-<body class="bg-gray-50">
-  <a href="#main-content" class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-[100] focus:bg-white focus:text-blue-700 focus:px-4 focus:py-2 focus:rounded-md focus:shadow-lg">Skip to main content</a>
-  <!-- bf:nav -->
-  <nav class="bg-white border-0 shadow-none sticky top-0 z-50">
-    <div class="container mx-auto px-6 py-3">
-      <div class="flex items-center justify-between">
-        <div class="flex items-center">
-          <a href="/" class="text-2xl font-bold text-blue-900">
-            <span class="text-blue-600">Blooming</span> Financial
-          </a>
-        </div>
-        <div class="hidden md:flex items-center space-x-8">
-          <a href="/" class="nav-link text-gray-700 hover:text-blue-600 transition">Home</a>
-          <div class="relative" data-services-menu>
-            <a href="/services/" class="nav-link text-blue-600 font-semibold inline-flex items-center gap-1" aria-haspopup="true" aria-expanded="false">
-              Services
-              <svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 8.5l8 8 8-8"/></svg>
-            </a>
-            <div data-services-panel class="absolute left-0 top-full pt-2 w-80 hidden z-50">
-                <div class="bg-white rounded-xl border border-gray-100 shadow-xl shadow-blue-900/10 ring-1 ring-black/5 p-2">
-                    <a href="/services/individual-tax-preparation/" class="block rounded-lg px-4 py-2.5 text-sm text-gray-700 hover:bg-blue-50 hover:text-blue-700">Individual Tax Preparation</a>
-                    <a href="/services/business-tax-preparation/" class="block rounded-lg px-4 py-2.5 text-sm text-gray-700 hover:bg-blue-50 hover:text-blue-700">Business Tax Preparation</a>
-                    <a href="/services/tax-planning/" class="block rounded-lg px-4 py-2.5 text-sm text-gray-700 hover:bg-blue-50 hover:text-blue-700">Tax Planning</a>
-                    <a href="/services/bookkeeping/" class="block rounded-lg px-4 py-2.5 text-sm text-gray-700 hover:bg-blue-50 hover:text-blue-700">Bookkeeping</a>
-                    <a href="/services/payroll/" class="block rounded-lg px-4 py-2.5 text-sm text-gray-700 hover:bg-blue-50 hover:text-blue-700">Payroll</a>
-                    <a href="/services/irs-ftb-notice-support/" class="block rounded-lg px-4 py-2.5 text-sm text-gray-700 hover:bg-blue-50 hover:text-blue-700">IRS &amp; FTB Notice Support</a>
-                    <a href="/services/business-consulting/" class="block rounded-lg px-4 py-2.5 text-sm text-gray-700 hover:bg-blue-50 hover:text-blue-700">Business Consulting</a>
-                </div>
+<body>
+<div class="page" data-env="live">
+<a class="skip" href="#main">Skip to main content</a>
+<header class="header" data-header>
+  <div class="wrap header__inner">
+    <a class="brand" href="/" aria-label="Blooming Financial, home"><span>Blooming Financial</span></a>
+    <nav class="nav" aria-label="Main">
+      <div class="nav__item" data-menu>
+        <button type="button" class="nav__link is-current" aria-expanded="false" aria-controls="menu-services">Services<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></button>
+        <div class="menu menu--wide" id="menu-services">
+          <div class="menu__panel">
+            <div class="menu__cols">
+              <div>
+                <p class="menu__label">Taxes</p>
+                <ul class="menu__list">
+                  <li><a class="menu__link" href="/services/individual-tax-preparation/"><span class="menu__icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M2 21a8 8 0 0 1 13.292-6"/> <circle cx="10" cy="8" r="5"/> <path d="m16 19 2 2 4-4"/></svg></span><span><span class="menu__name">Individual Tax Preparation</span><span class="menu__desc">Federal and California personal returns</span></span></a></li>
+                  <li><a class="menu__link" href="/services/business-tax-preparation/"><span class="menu__icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 12h.01"/> <path d="M16 6V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/> <path d="M22 13a18.15 18.15 0 0 1-20 0"/> <rect width="20" height="14" x="2" y="6" rx="2"/></svg></span><span><span class="menu__name">Business Tax Preparation</span><span class="menu__desc">Schedule C, LLC, partnership and S corp returns</span></span></a></li>
+                  <li><a class="menu__link" href="/services/tax-planning/"><span class="menu__icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 3v16a2 2 0 0 0 2 2h16"/> <path d="m19 9-5 5-4-4-3 3"/></svg></span><span><span class="menu__name">Tax Planning</span><span class="menu__desc">Estimated taxes and withholding reviews</span></span></a></li>
+                  <li><a class="menu__link" href="/services/irs-ftb-notice-support/"><span class="menu__icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/> <path d="M12 9v4"/> <path d="M12 17h.01"/></svg></span><span><span class="menu__name">IRS &amp; FTB Notice Support</span><span class="menu__desc">Letters, balances due and payment plans</span></span></a></li>
+                </ul>
+              </div>
+              <div>
+                <p class="menu__label">Books, payroll and advice</p>
+                <ul class="menu__list">
+                  <li><a class="menu__link" href="/services/bookkeeping/"><span class="menu__icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="16" height="20" x="4" y="2" rx="2"/> <line x1="8" x2="16" y1="6" y2="6"/> <line x1="16" x2="16" y1="14" y2="18"/> <path d="M16 10h.01"/> <path d="M12 10h.01"/> <path d="M8 10h.01"/> <path d="M12 14h.01"/> <path d="M8 14h.01"/> <path d="M12 18h.01"/> <path d="M8 18h.01"/></svg></span><span><span class="menu__name">Bookkeeping</span><span class="menu__desc">Monthly, catch-up and clean-up</span></span></a></li>
+                  <li><a class="menu__link" href="/services/payroll/"><span class="menu__icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="20" height="12" x="2" y="6" rx="2"/> <circle cx="12" cy="12" r="2"/> <path d="M6 12h.01M18 12h.01"/></svg></span><span><span class="menu__name">Payroll</span><span class="menu__desc">Setup, recurring support and year-end forms</span></span></a></li>
+                  <li><a class="menu__link" href="/services/business-consulting/"><span class="menu__icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M16 7h6v6"/> <path d="m22 7-8.5 8.5-5-5L2 17"/></svg></span><span><span class="menu__name">Business Consulting</span><span class="menu__desc">Entity choice, cash flow and growth</span></span></a></li>
+                </ul>
+              </div>
+            </div>
+            <div class="menu__foot">
+              <a class="link-arrow" href="/services/">View all services</a>
+              <span>Not sure what you need? <a href="#consultation">Start with a free consultation</a></span>
             </div>
           </div>
-          <a href="/#about" class="nav-link text-gray-700 hover:text-blue-600 transition">About</a>
-          <a href="/#testimonials" class="nav-link text-gray-700 hover:text-blue-600 transition">Testimonials</a>
-          <a href="/#contact" class="nav-link text-gray-700 hover:text-blue-600 transition">Contact</a>
-          <a href="/blogs/" class="nav-link text-gray-700 hover:text-blue-600 transition">Blogs</a>
-          <a href="https://portal.bloomingfinancials.com" class="nav-link text-gray-700 hover:text-blue-600 transition" target="_blank" rel="noopener noreferrer">Client Portal</a>
-          <a href="/#consultation" class="bg-blue-600 text-white px-4 py-2 rounded-md hover:bg-blue-700 transition">Free Consultation</a>
-        </div>
-        <div class="md:hidden">
-          <button id="mobileToggle" type="button" class="-my-1.5 -mr-2 flex items-center justify-center w-11 h-11 rounded-md text-gray-700 hover:text-blue-600 hover:bg-gray-100 transition focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-500" aria-label="Open menu" aria-controls="mobileMenu" aria-expanded="false">
-            <svg data-menu-icon="open" class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
-            <svg data-menu-icon="close" class="w-7 h-7 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18"/></svg>
-          </button>
         </div>
       </div>
-    </div>
-  </nav>
-  <!-- /bf:nav -->
-  <!-- bf:mobile-menu -->
-  <div id="mobileMenu" class="fixed inset-x-0 top-14 w-full bg-white transform -translate-y-full opacity-0 invisible pointer-events-none transition-all duration-300 ease-in-out z-40 md:hidden" aria-hidden="true">
-    <div class="flex flex-col space-y-4 p-6">
-      <a href="/" class="nav-link text-gray-700 hover:text-blue-600 transition">Home</a>
-      <div data-mobile-services>
-        <div class="flex items-center justify-between">
-          <a href="/services/" class="nav-link text-blue-600 font-semibold">Services</a>
-          <button type="button" data-mobile-services-toggle aria-expanded="false" aria-controls="mobileServicesPanel" aria-label="Toggle services menu" class="-mr-1 inline-flex items-center justify-center w-10 h-10 rounded-md text-gray-500 hover:text-blue-600 hover:bg-gray-100 focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-500">
-            <svg class="w-4 h-4 transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 8.5l8 8 8-8"/></svg>
-          </button>
-        </div>
-        <div id="mobileServicesPanel" data-mobile-services-panel class="hidden flex-col space-y-2 pl-4 mt-2">
-          <a href="/services/individual-tax-preparation/" class="text-gray-600 hover:text-blue-600 transition py-1 block">Individual Tax Preparation</a>
-          <a href="/services/business-tax-preparation/" class="text-gray-600 hover:text-blue-600 transition py-1 block">Business Tax Preparation</a>
-          <a href="/services/tax-planning/" class="text-gray-600 hover:text-blue-600 transition py-1 block">Tax Planning</a>
-          <a href="/services/bookkeeping/" class="text-gray-600 hover:text-blue-600 transition py-1 block">Bookkeeping</a>
-          <a href="/services/payroll/" class="text-gray-600 hover:text-blue-600 transition py-1 block">Payroll</a>
-          <a href="/services/irs-ftb-notice-support/" class="text-gray-600 hover:text-blue-600 transition py-1 block">IRS &amp; FTB Notice Support</a>
-          <a href="/services/business-consulting/" class="text-gray-600 hover:text-blue-600 transition py-1 block">Business Consulting</a>
+      <div class="nav__item" data-menu>
+        <button type="button" class="nav__link" aria-expanded="false" aria-controls="menu-who">Who we help<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></button>
+        <div class="menu" id="menu-who">
+          <div class="menu__panel">
+            <ul class="menu__list">
+              <li><a class="menu__link" href="/who-we-help/tech-employees-rsus/"><span class="menu__icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 16v5"/> <path d="M16 14.639V21"/> <path d="M20 10.656V21"/> <path d="m22 3-8.646 8.646a.5.5 0 0 1-.708 0L9.354 8.354a.5.5 0 0 0-.707 0L2 15"/> <path d="M4 18.463V21"/> <path d="M8 14.656V21"/></svg></span><span><span class="menu__name">Tech employees with RSUs</span></span></a></li>
+              <li><a class="menu__link" href="/who-we-help/self-employed/"><span class="menu__icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 5a2 2 0 0 1 2 2v8.526a2 2 0 0 0 .212.897l1.068 2.127a1 1 0 0 1-.9 1.45H3.62a1 1 0 0 1-.9-1.45l1.068-2.127A2 2 0 0 0 4 15.526V7a2 2 0 0 1 2-2z"/> <path d="M20.054 15.987H3.946"/></svg></span><span><span class="menu__name">Self-employed and freelancers</span></span></a></li>
+              <li><a class="menu__link" href="/who-we-help/small-business-owners/"><span class="menu__icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M15 21v-5a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v5"/> <path d="M17.774 10.31a1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.451 0 1.12 1.12 0 0 0-1.548 0 2.5 2.5 0 0 1-3.452 0 1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.77-3.248l2.889-4.184A2 2 0 0 1 7 2h10a2 2 0 0 1 1.653.873l2.895 4.192a2.5 2.5 0 0 1-3.774 3.244"/> <path d="M4 10.95V19a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8.05"/></svg></span><span><span class="menu__name">Small business owners</span></span></a></li>
+              <li><a class="menu__link" href="/who-we-help/new-businesses/"><span class="menu__icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 9.536V7a4 4 0 0 1 4-4h1.5a.5.5 0 0 1 .5.5V5a4 4 0 0 1-4 4 4 4 0 0 0-4 4c0 2 1 3 1 5a5 5 0 0 1-1 3"/> <path d="M4 9a5 5 0 0 1 8 4 5 5 0 0 1-8-4"/> <path d="M5 21h14"/></svg></span><span><span class="menu__name">New businesses</span></span></a></li>
+              <li><a class="menu__link" href="/who-we-help/behind-on-taxes/"><span class="menu__icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/> <path d="m4.93 4.93 4.24 4.24"/> <path d="m14.83 9.17 4.24-4.24"/> <path d="m14.83 14.83 4.24 4.24"/> <path d="m9.17 14.83-4.24 4.24"/> <circle cx="12" cy="12" r="4"/></svg></span><span><span class="menu__name">Behind on taxes or got a notice</span></span></a></li>
+            </ul>
+            <div class="menu__foot"><a class="link-arrow" href="/who-we-help/">See everyone we help</a></div>
+          </div>
         </div>
       </div>
-      <a href="/#about" class="nav-link text-gray-700 hover:text-blue-600 transition">About</a>
-      <a href="/#testimonials" class="nav-link text-gray-700 hover:text-blue-600 transition">Testimonials</a>
-      <a href="/#contact" class="nav-link text-gray-700 hover:text-blue-600 transition">Contact</a>
-      <a href="/blogs/" class="nav-link text-gray-700 hover:text-blue-600 transition">Blogs</a>
-      <a href="https://portal.bloomingfinancials.com" class="nav-link text-gray-700 hover:text-blue-600 transition" target="_blank" rel="noopener noreferrer">Client Portal</a>
-      <a href="/#consultation" class="bg-blue-600 text-white px-4 py-2 rounded-md hover:bg-blue-700 transition text-center">Free Consultation</a>
+      <a class="nav__link" href="/pricing/">Pricing</a>
+      <div class="nav__item" data-menu>
+        <button type="button" class="nav__link" aria-expanded="false" aria-controls="menu-resources">Resources<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></button>
+        <div class="menu" id="menu-resources">
+          <div class="menu__panel">
+            <ul class="menu__list">
+              <li><a class="menu__link" href="/blogs/"><span class="menu__icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 5v16"/> <path d="M20.001 19A2 2 0 0022 17V5a2 2 0 00-1.999-2L16 3.002A5 5 0 0012 5a5 5 0 00-4-2H4a2 2 0 00-2 2v12a2 2 0 001.999 2H8a5 5 0 014 2 5 5 0 014-2z"/></svg></span><span><span class="menu__name">Tax guides</span><span class="menu__desc">Federal and California taxes</span></span></a></li>
+              <li><a class="menu__link" href="/tools/tax-calendar/"><span class="menu__icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 2v3"/> <path d="M16 2v3"/> <rect x="3" y="3" width="18" height="18" rx="2"/> <path d="M3 9h18"/> <path d="M8 13h.01"/> <path d="M12 13h.01"/> <path d="M16 13h.01"/> <path d="M8 17h.01"/> <path d="M12 17h.01"/> <path d="M16 17h.01"/></svg></span><span><span class="menu__name">Tax calendar</span><span class="menu__desc">Federal and California dates</span></span></a></li>
+              <li><a class="menu__link" href="/tools/document-checklist/"><span class="menu__icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M13 5h8"/> <path d="M13 12h8"/> <path d="M13 19h8"/> <path d="m3 17 2 2 4-4"/> <path d="m3 7 2 2 4-4"/></svg></span><span><span class="menu__name">Document checklist</span><span class="menu__desc">What to gather for your return</span></span></a></li>
+            </ul>
+            <div class="menu__foot"><a class="link-arrow" href="/tools/">All free tax tools</a></div>
+          </div>
+        </div>
+      </div>
+      <div class="nav__item" data-menu>
+        <button type="button" class="nav__link" aria-expanded="false" aria-controls="menu-about">About<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></button>
+        <div class="menu menu--end" id="menu-about">
+          <div class="menu__panel">
+            <ul class="menu__list">
+              <li><a class="menu__link" href="/about/"><span class="menu__icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10 18v-7"/> <path d="M11.119 2.205a2 2 0 0 1 1.762 0l7.84 3.846A.5.5 0 0 1 20.5 7h-17a.5.5 0 0 1-.22-.949z"/> <path d="M14 18v-7"/> <path d="M18 18v-7"/> <path d="M3 22h18"/> <path d="M6 18v-7"/></svg></span><span><span class="menu__name">About us</span></span></a></li>
+              <li><a class="menu__link" href="/reviews/"><span class="menu__icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg></span><span><span class="menu__name">Client reviews</span></span></a></li>
+              <li><a class="menu__link" href="/contact/"><span class="menu__icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/> <rect x="2" y="4" width="20" height="16" rx="2"/></svg></span><span><span class="menu__name">Contact</span></span></a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </nav>
+    <div class="header__actions">
+      <a class="header__portal" href="https://portal.bloomingfinancials.com" target="_blank" rel="noopener noreferrer" aria-label="Client portal, opens in a new tab"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="16" r="1"/> <rect x="3" y="10" width="18" height="12" rx="2"/> <path d="M7 10V7a5 5 0 0 1 10 0v3"/></svg><span><span class="portal-long">Client </span>Portal</span></a>
+      <a class="btn btn--primary btn--sm header__cta" href="#consultation">Free consultation</a>
+      <a class="nav-fallback" href="#footer-links">Menu</a>
+      <button type="button" class="header__toggle" aria-expanded="false" aria-controls="sheet" aria-label="Open menu" data-sheet-toggle><svg class="icon header__toggle-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 5h16"/> <path d="M4 12h16"/> <path d="M4 19h16"/></svg><svg class="icon header__toggle-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 6 6 18"/> <path d="m6 6 12 12"/></svg></button>
     </div>
   </div>
-  <div id="mobileMenuBackdrop" class="fixed inset-0 z-30 bg-gray-900/30 opacity-0 pointer-events-none transition-opacity duration-300 cursor-pointer md:hidden" aria-hidden="true"></div>
-  <!-- /bf:mobile-menu -->
-
-  <header id="main-content" tabindex="-1" class="hero-gradient text-white py-20">
-    <div class="container mx-auto px-6 text-center max-w-4xl">
-      <p class="text-sm text-blue-200 mb-2">Notice Support</p>
-      <h1 class="text-4xl md:text-5xl font-bold mb-6">IRS and California FTB Notice Support</h1>
-      <p class="text-xl mb-8">Help reviewing IRS and California Franchise Tax Board notices, balance-due letters, refund delays, transcripts, payment plans, and amended returns, without making the situation feel scarier than it is.</p>
-      <a href="/#consultation" class="inline-block bg-white text-blue-600 px-6 py-3 rounded-md font-medium hover:bg-gray-100 transition">Request Free Consultation</a>
-    </div>
-  </header>
-
-  <nav aria-label="Breadcrumb" class="bg-white border-b border-gray-100"><div class="container mx-auto px-6 py-3 text-sm text-gray-600"><a href="/" class="hover:text-blue-600">Home</a><span class="mx-2">›</span><a href="/services/" class="hover:text-blue-600">Services</a><span class="mx-2">›</span><span class="text-gray-900 font-medium">IRS &amp; FTB Notice Support</span></div></nav>
-
-  <section class="py-16 bg-white">
-    <div class="container mx-auto px-6 max-w-4xl">
-      <h2 class="text-3xl font-bold text-blue-900 mb-6">Who This Is For</h2>
-      <ul class="grid sm:grid-cols-2 gap-y-2 gap-x-8 text-gray-700">
-        <li><i class="fas fa-check text-blue-500 mr-2"></i>Clients who received a balance-due notice</li>
-        <li><i class="fas fa-check text-blue-500 mr-2"></i>Clients whose refund was reduced or delayed</li>
-        <li><i class="fas fa-check text-blue-500 mr-2"></i>Clients with IRS or FTB letters they don't understand</li>
-        <li><i class="fas fa-check text-blue-500 mr-2"></i>Clients missing prior-year filings</li>
-        <li><i class="fas fa-check text-blue-500 mr-2"></i>Clients who need help understanding account transcripts</li>
-        <li><i class="fas fa-check text-blue-500 mr-2"></i>Clients who may need an amended return</li>
-        <li><i class="fas fa-check text-blue-500 mr-2"></i>Clients who need payment-plan guidance</li>
+</header>
+<div class="sheet" id="sheet" hidden>
+  <nav class="sheet__inner" aria-label="Menu">
+    <details class="sheet__group">
+      <summary>Services<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary>
+      <ul>
+        <li><a href="/services/individual-tax-preparation/">Individual Tax Preparation</a></li>
+        <li><a href="/services/business-tax-preparation/">Business Tax Preparation</a></li>
+        <li><a href="/services/tax-planning/">Tax Planning</a></li>
+        <li><a href="/services/irs-ftb-notice-support/">IRS &amp; FTB Notice Support</a></li>
+        <li><a href="/services/bookkeeping/">Bookkeeping</a></li>
+        <li><a href="/services/payroll/">Payroll</a></li>
+        <li><a href="/services/business-consulting/">Business Consulting</a></li>
+        <li><a class="sheet__all" href="/services/">View all services</a></li>
       </ul>
-    </div>
-  </section>
-
-  <section class="py-16 bg-gray-50">
-    <div class="container mx-auto px-6 max-w-4xl">
-      <h2 class="text-3xl font-bold text-blue-900 mb-6">What's Included</h2>
-      <ul class="grid sm:grid-cols-2 gap-y-3 gap-x-8 text-gray-700">
-        <li><i class="fas fa-check text-blue-500 mr-2"></i>Notice review</li>
-        <li><i class="fas fa-check text-blue-500 mr-2"></i>IRS and FTB account questions</li>
-        <li><i class="fas fa-check text-blue-500 mr-2"></i>Transcript review</li>
-        <li><i class="fas fa-check text-blue-500 mr-2"></i>Refund follow-up</li>
-        <li><i class="fas fa-check text-blue-500 mr-2"></i>Balance-due explanation</li>
-        <li><i class="fas fa-check text-blue-500 mr-2"></i>Payment-plan guidance</li>
-        <li><i class="fas fa-check text-blue-500 mr-2"></i>Amended-return review</li>
-        <li><i class="fas fa-check text-blue-500 mr-2"></i>Supporting-document organization</li>
-        <li><i class="fas fa-check text-blue-500 mr-2"></i>Agency response support, when appropriate</li>
+    </details>
+    <details class="sheet__group">
+      <summary>Who we help<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary>
+      <ul>
+        <li><a href="/who-we-help/tech-employees-rsus/">Tech employees with RSUs</a></li>
+        <li><a href="/who-we-help/self-employed/">Self-employed and freelancers</a></li>
+        <li><a href="/who-we-help/small-business-owners/">Small business owners</a></li>
+        <li><a href="/who-we-help/new-businesses/">New businesses</a></li>
+        <li><a href="/who-we-help/behind-on-taxes/">Behind on taxes or got a notice</a></li>
+        <li><a class="sheet__all" href="/who-we-help/">See everyone we help</a></li>
       </ul>
-      <div class="mt-8 bg-amber-50 border-l-4 border-amber-500 p-5 rounded">
-        <p class="text-gray-800"><strong>Scope note:</strong> If your issue requires representation or legal advice beyond our scope, we will let you know and recommend involving the appropriate licensed professional.</p>
-      </div>
-      <div class="mt-6 bg-blue-50 border-l-4 border-blue-500 p-5 rounded">
-        <p class="text-gray-800">We help clients review IRS and California FTB notices, understand what the agency is asking for, gather supporting records, review account transcripts when needed, and determine the next steps. Depending on the issue, this may include an amended return, payment plan guidance, refund follow-up, or a written response.</p>
-      </div>
+    </details>
+    <a class="sheet__link" href="/pricing/">Pricing</a>
+    <details class="sheet__group">
+      <summary>Resources<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary>
+      <ul>
+        <li><a href="/blogs/">Tax guides</a></li>
+        <li><a href="/tools/">All tax tools</a></li>
+        <li><a href="/tools/tax-calendar/">Tax calendar</a></li>
+        <li><a href="/tools/document-checklist/">Document checklist</a></li>
+      </ul>
+    </details>
+    <details class="sheet__group">
+      <summary>About<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary>
+      <ul>
+        <li><a href="/about/">About us</a></li>
+        <li><a href="/reviews/">Client reviews</a></li>
+        <li><a href="/contact/">Contact</a></li>
+      </ul>
+    </details>
+    <a class="sheet__link" href="/contact/">Contact us</a>
+    <div class="sheet__foot">
+      <a class="btn btn--primary btn--block" href="#consultation">Request a free consultation</a>
+      <a class="btn btn--outline btn--block" href="tel:+14083654671"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/></svg>Call (408) 365-4671</a>
+      <a class="sheet__portal" href="https://portal.bloomingfinancials.com" target="_blank" rel="noopener noreferrer">Client Portal</a>
+      <p>Mon–Fri 8am–7pm · Sat 8am–4pm PT</p>
     </div>
-  </section>
-
-  <section class="py-16 bg-white">
-    <div class="container mx-auto px-6 max-w-4xl">
-      <h2 class="text-3xl font-bold text-blue-900 mb-8 text-center">How We Work</h2>
-      <ol class="space-y-6">
-        <li class="flex items-start"><span class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-600 text-white font-bold flex items-center justify-center mr-4">1</span><div><h3 class="font-bold text-blue-900 mb-1">Free consultation</h3><p class="text-gray-700">Send us the notice and we'll review the situation, deadlines, and what type of support you need.</p></div></li>
-        <li class="flex items-start"><span class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-600 text-white font-bold flex items-center justify-center mr-4">2</span><div><h3 class="font-bold text-blue-900 mb-1">Clear next steps and pricing</h3><p class="text-gray-700">We explain what's needed, what documents to gather, and how pricing will be determined.</p></div></li>
-        <li class="flex items-start"><span class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-600 text-white font-bold flex items-center justify-center mr-4">3</span><div><h3 class="font-bold text-blue-900 mb-1">Secure document collection</h3><p class="text-gray-700">You upload the notice, prior returns, and supporting records through the secure portal.</p></div></li>
-        <li class="flex items-start"><span class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-600 text-white font-bold flex items-center justify-center mr-4">4</span><div><h3 class="font-bold text-blue-900 mb-1">Review and action plan</h3><p class="text-gray-700">We review the notice and any needed transcripts with appropriate authorization, then recommend the next step. A notice response does not always require an amended return.</p></div></li>
-        <li class="flex items-start"><span class="flex-shrink-0 w-10 h-10 rounded-full bg-blue-600 text-white font-bold flex items-center justify-center mr-4">5</span><div><h3 class="font-bold text-blue-900 mb-1">Resolution and follow-through</h3><p class="text-gray-700">We help with the agreed response, review agency updates, and explain any remaining steps. The agency determines the outcome and processing time.</p></div></li>
+  </nav>
+</div><aside class="usage-choice" aria-label="Optional analytics" data-usage-choice hidden>
+  <div class="wrap usage-choice__row">
+    <p>May we use Google Analytics to understand how visitors use this site? You can change your choice anytime.</p>
+    <div class="usage-choice__buttons">
+      <button class="btn btn--outline btn--sm" type="button" data-measure="allow">Allow analytics</button>
+      <button class="btn btn--outline btn--sm" type="button" data-measure="decline">Decline</button>
+      <button type="button" class="usage-choice__more" data-privacy-choices>Options</button>
+    </div>
+  </div>
+</aside>
+<main id="main" tabindex="-1">
+<span id="main-content" tabindex="-1" style="display:block"></span>
+<header class="phero phero--art">
+  <div class="wrap phero__layout">
+    <div class="phero__inner">
+    <nav class="crumbs" aria-label="Breadcrumb">
+  <ol>
+    <li><a href="/">Home</a></li>
+    <li><a href="/services/">Services</a></li>
+    <li aria-current="page">IRS &amp; FTB Notice Support</li>
+  </ol>
+</nav>
+    <p class="eyebrow">Notice Support</p>
+    <h1>IRS and California FTB Notice Support</h1>
+    <p class="lead">Help reviewing IRS and California Franchise Tax Board notices, balance-due letters, refund delays, transcripts, payment plans, and amended returns, without making the situation feel scarier than it is.</p>
+    <div class="phero__actions">
+      <a class="btn btn--primary btn--lg" href="#consultation">Request a free consultation</a>
+      <a class="btn btn--outline btn--lg" href="tel:+14083654671"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/></svg>Call (408) 365-4671</a>
+    </div>
+    <p class="phero__proof"><span class="stars" role="img" aria-label="5 out of 5 stars"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg></span><span><a href="/reviews/">5-star reviews on Google and Yelp</a></span></p>
+    </div>
+    <div class="spot" aria-hidden="true">
+      <picture>
+        <source media="(max-width: 899px)" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==">
+        <img alt="" src="/assets/img/people/irs-ftb-notice-support-384.webp" srcset="/assets/img/people/irs-ftb-notice-support-384.webp 384w, /assets/img/people/irs-ftb-notice-support-768.webp 768w" sizes="(max-width:1199px) 32vw, 384px" width="384" height="288" decoding="async">
+      </picture>
+    </div>
+  </div>
+</header>
+<div class="section">
+  <div class="wrap">
+    <section class="row" aria-labelledby="who-title">
+      <div class="row__head">
+        <h2 id="who-title">Who this is for</h2>
+      </div>
+      <div class="row__body stack-lg">
+        <ul class="checks checks--2">
+          <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span>Clients who received a balance-due notice</span></li>
+          <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span>Clients whose refund was reduced or delayed</span></li>
+          <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span>Clients with IRS or FTB letters they don&#39;t understand</span></li>
+          <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span>Clients missing prior-year filings</span></li>
+          <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span>Clients who need help understanding account transcripts</span></li>
+          <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span>Clients who may need an amended return</span></li>
+          <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span>Clients who need payment-plan guidance</span></li>
+        </ul>
+      </div>
+    </section>
+    <section class="row" aria-labelledby="inc-title">
+      <div class="row__head">
+        <h2 id="inc-title">What's included</h2>
+      </div>
+      <div class="row__body stack-lg">
+        <ul class="checks checks--2">
+          <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span>Notice review</span></li>
+          <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span>IRS and FTB account questions</span></li>
+          <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span>Transcript review</span></li>
+          <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span>Refund follow-up</span></li>
+          <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span>Balance-due explanation</span></li>
+          <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span>Payment-plan guidance</span></li>
+          <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span>Amended-return review</span></li>
+          <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span>Supporting-document organization</span></li>
+          <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span>Agency response support, when appropriate</span></li>
+        </ul>
+        <div>
+          <p class="note note--scope"><strong>Scope note:</strong> If your issue requires representation or legal advice beyond our scope, we will let you know and recommend involving the appropriate licensed professional.</p>
+          <p class="note">We help clients review IRS and California FTB notices, understand what the agency is asking for, gather supporting records, review account transcripts when needed, and determine the next steps. Depending on the issue, this may include an amended return, payment plan guidance, refund follow-up, or a written response.</p>
+        </div>
+        <div class="tagrow">
+          <p class="tagrow__label">What we review</p>
+          <ul class="tags">
+            <li class="tag">IRS notices</li>
+            <li class="tag">California FTB notices</li>
+            <li class="tag">Account transcripts</li>
+            <li class="tag">Payment plans</li>
+            <li class="tag">Amended returns</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <section class="row" aria-labelledby="how-title">
+      <div class="row__head">
+        <h2 id="how-title">How we work</h2>
+        <p>The same five steps for every client, so you always know what comes next.</p>
+      </div>
+      <div class="row__body">
+        <ol class="steps ">
+  <li class="step">
+    <span class="step__n" aria-hidden="true">1</span>
+    <div class="step__body">
+      <h3>Free consultation</h3>
+      <p>Tell us which agency sent the notice and when a response is due. Once you have portal access, upload every page there. Please keep tax documents out of email and website forms. We’ll review the situation, deadlines, and what type of support you need.</p>
+    </div>
+  </li>
+  <li class="step">
+    <span class="step__n" aria-hidden="true">2</span>
+    <div class="step__body">
+      <h3>Clear next steps and pricing</h3>
+      <p>We explain what&#39;s needed, what documents to gather, and how pricing will be determined.</p>
+    </div>
+  </li>
+  <li class="step">
+    <span class="step__n" aria-hidden="true">3</span>
+    <div class="step__body">
+      <h3>Secure document collection</h3>
+      <p>You upload the notice, prior returns, and supporting records through the secure portal.</p>
+    </div>
+  </li>
+  <li class="step">
+    <span class="step__n" aria-hidden="true">4</span>
+    <div class="step__body">
+      <h3>Review and action plan</h3>
+      <p>We review the notice and any needed transcripts with appropriate authorization, then recommend the next step. A notice response does not always require an amended return.</p>
+    </div>
+  </li>
+  <li class="step">
+    <span class="step__n" aria-hidden="true">5</span>
+    <div class="step__body">
+      <h3>Resolution and follow-through</h3>
+      <p>We help with the agreed response, review agency updates, and explain any remaining steps. The agency determines the outcome and processing time.</p>
+    </div>
+  </li>
+</ol>
+      </div>
+    </section>
+    <section class="row" aria-labelledby="price-title">
+      <div class="row__head">
+        <h2 id="price-title">Pricing approach</h2>
+      </div>
+      <div class="row__body stack">
+        <p>We’ll quote the work after reviewing which agency contacted you, the tax years involved and what kind of response you need.</p>
+        <p><a class="link-arrow" href="/pricing/">How our pricing works</a></p>
+      </div>
+    </section>
+    <section class="row" aria-label="A client review">
+      <div class="row__head">
+        <h2>What clients say</h2>
+        <p><a class="link-arrow" href="/reviews/">Read all reviews</a></p>
+      </div>
+      <div class="row__body">
+        <figure class="pullquote">
+  <blockquote><p>“This was the only company that listened to my somewhat difficult case and reassured me they could take care of my financial obligations.”</p></blockquote>
+  <figcaption><span class="stars" role="img" aria-label="5 out of 5 stars"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg></span><span><strong>Crystal M.</strong>, Individual Tax Client, Oakland, CA</span><span class="review__source">Yelp review</span></figcaption>
+</figure>
+      </div>
+    </section>
+    <section class="row" aria-labelledby="faq-title">
+      <div class="row__head">
+        <h2 id="faq-title">Questions</h2>
+      </div>
+      <div class="row__body">
+        <div class="faqs">
+  <details class="faq">
+    <summary><span>I got a notice from the IRS or FTB. What&#39;s the first step?</span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/> <path d="M12 5v14"/></svg></summary>
+    <div class="faq__a">
+      <p>Upload all pages of the notice through the secure portal, including explanation codes and response deadlines. We review what the agency is asking for and identify the next step. Contact us promptly so there is time to review any payment, response, or appeal deadline.</p>
+    </div>
+  </details>
+  <details class="faq">
+    <summary><span>Will you represent me in front of the IRS?</span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/> <path d="M12 5v14"/></svg></summary>
+    <div class="faq__a">
+      <p>We provide support that includes reviewing notices, organizing records, reviewing transcripts, and helping draft written responses where appropriate. If your issue requires representation or legal advice beyond our scope, we will let you know and recommend involving the appropriate licensed professional.</p>
+    </div>
+  </details>
+  <details class="faq">
+    <summary><span>My refund was reduced or delayed. Can you help find out why?</span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/> <path d="M12 5v14"/></svg></summary>
+    <div class="faq__a">
+      <p>Yes. We review the return, the notice, and account transcripts when needed, and explain what&#39;s behind the change. If the agency&#39;s adjustment is incorrect, we help draft a response or amended return.</p>
+    </div>
+  </details>
+  <details class="faq">
+    <summary><span>Can you set up a payment plan?</span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/> <path d="M12 5v14"/></svg></summary>
+    <div class="faq__a">
+      <p>We explain IRS and FTB payment-plan options and help with the request when appropriate. Approval and continued eligibility depend on the agency’s rules and required filings and payments. Interest and applicable penalties generally continue until the balance is paid.</p>
+    </div>
+  </details>
+</div>
+      </div>
+    </section>
+    <section class="row" aria-labelledby="rel-title">
+      <div class="row__head">
+        <h2 id="rel-title">Related</h2>
+        <p>Guides on this topic and other services that may help.</p>
+      </div>
+      <div class="row__body stack-lg">
+        <ul class="guide-minis guide-minis--2">
+          <li><a class="guide-mini" href="/blogs/2025-tax-law-changes.html">
+  <img src="/assets/img/guides/2025-tax-law-changes.svg" alt="" width="1536" height="1024" loading="lazy" decoding="async">
+  <span><span class="guide-mini__meta">Federal tax</span><span class="guide-mini__title">Navigating Your 2025 Taxes: Key Changes You Need to Know</span><span class="guide-mini__foot">12 min read</span></span>
+</a>
+</li>
+          <li><a class="guide-mini" href="/blogs/w4-de4-withholding-guide-california.html">
+  <img src="/assets/img/guides/w4-de4.svg" alt="" width="1536" height="1024" loading="lazy" decoding="async">
+  <span><span class="guide-mini__meta">Withholding</span><span class="guide-mini__title">How to Adjust Your W-4 in 2026 (Plus California DE 4)</span><span class="guide-mini__foot">10 min read</span></span>
+</a>
+</li>
+        </ul>
+        <ul class="rel-services">
+          <li><a class="rel-service" href="/services/individual-tax-preparation/"><span class="rel-service__icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M2 21a8 8 0 0 1 13.292-6"/> <circle cx="10" cy="8" r="5"/> <path d="m16 19 2 2 4-4"/></svg></span><span><strong>Individual Tax Preparation</strong><span>Federal and California personal returns</span></span></a></li>
+          <li><a class="rel-service" href="/services/business-tax-preparation/"><span class="rel-service__icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 12h.01"/> <path d="M16 6V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/> <path d="M22 13a18.15 18.15 0 0 1-20 0"/> <rect width="20" height="14" x="2" y="6" rx="2"/></svg></span><span><strong>Business Tax Preparation</strong><span>Schedule C, LLC, partnership and S corp returns</span></span></a></li>
+          <li><a class="rel-service" href="/services/tax-planning/"><span class="rel-service__icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 3v16a2 2 0 0 0 2 2h16"/> <path d="m19 9-5 5-4-4-3 3"/></svg></span><span><strong>Tax Planning</strong><span>Estimated taxes and withholding reviews</span></span></a></li>
+        </ul>
+      </div>
+    </section>
+  </div>
+</div>
+<section class="consult bg-navy" aria-labelledby="consult-title">
+  <div class="wrap consult__inner">
+    <div class="consult__copy">
+      <p class="eyebrow eyebrow--light">Next step</p>
+      <h2 id="consult-title">Got a notice? Don&#39;t wait it out.</h2>
+      <p class="consult__lead">Tell us a little about your situation. We’ll follow up to arrange a call.</p>
+      <ul class="consult__points">
+        <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span>A free 30-minute consultation</span></li>
+        <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span>Clear pricing before work begins</span></li>
+        <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span>No documents or sensitive numbers needed to ask</span></li>
+      </ul>
+      <dl class="consult__contact">
+        <div><dt>Call</dt><dd><a href="tel:+14083654671">(408) 365-4671</a></dd></div>
+        <div><dt>Email</dt><dd><a href="mailto:info@bloomingfinancials.com">info@bloomingfinancials.com</a></dd></div>
+        <div><dt>Hours</dt><dd>Mon–Fri 8am–7pm · Sat 8am–4pm PT</dd></div>
+      </dl>
+    </div>
+    <div class="consult__form">
+      <div class="intake-shell" id="consultation" data-intake-shell>
+  <div id="formContainer">
+    <div class="intake-head">
+      <p class="eyebrow">Free 30-minute consultation</p>
+      <h2 id="consultHeading" class="intake-title">Request a free consultation</h2>
+      <p class="intake-sub">Answer a few questions and we’ll contact you to schedule a call.</p>
+      <p class="intake-sub">If a response is due soon, <a href="tel:+14083654671">call (408) 365-4671</a>.</p>
+      <ol class="intake-progress" data-intake-progress aria-label="Request stages" hidden>
+        <li data-intake-phase="1" class="is-reached" aria-current="step">1. Request</li>
+        <li data-intake-phase="2">2. Details</li>
+        <li data-intake-phase="3">3. Contact</li>
       </ol>
     </div>
-  </section>
-
-  <section class="py-16 bg-gray-50">
-    <div class="container mx-auto px-6 max-w-4xl">
-      <h2 class="text-3xl font-bold text-blue-900 mb-4 text-center">Pricing Approach</h2>
-      <p class="text-gray-700 leading-relaxed">Pricing depends on the type of service, filing complexity, number of income sources, number of states, business activity, bookkeeping condition, payroll needs, and whether prior-year or amended filings are involved. During the consultation, we review your situation and provide clear pricing before work begins.</p>
-    </div>
-  </section>
-
-  <section class="py-20 bg-white">
-    <div class="container mx-auto px-6 max-w-3xl">
-      <h2 class="text-3xl font-bold text-blue-900 mb-10 text-center">Frequently Asked Questions</h2>
-      <div class="space-y-4">
-        <details class="border border-gray-200 rounded-lg p-5"><summary class="cursor-pointer font-semibold text-blue-900">I got a notice from the IRS or FTB. What's the first step?</summary><p class="mt-3 text-gray-700">Upload all pages of the notice through the secure portal, including explanation codes and response deadlines. We review what the agency is asking for and identify the next step. Contact us promptly so there is time to review any payment, response, or appeal deadline.</p></details>
-        <details class="border border-gray-200 rounded-lg p-5"><summary class="cursor-pointer font-semibold text-blue-900">Will you represent me in front of the IRS?</summary><p class="mt-3 text-gray-700">We provide support that includes reviewing notices, organizing records, reviewing transcripts, and helping draft written responses where appropriate. If your issue requires representation or legal advice beyond our scope, we will let you know and recommend involving the appropriate licensed professional.</p></details>
-        <details class="border border-gray-200 rounded-lg p-5"><summary class="cursor-pointer font-semibold text-blue-900">My refund was reduced or delayed. Can you help find out why?</summary><p class="mt-3 text-gray-700">Yes. We review the return, the notice, and account transcripts when needed, and explain what's behind the change. If the agency's adjustment is incorrect, we help draft a response or amended return.</p></details>
-        <details class="border border-gray-200 rounded-lg p-5"><summary class="cursor-pointer font-semibold text-blue-900">Can you set up a payment plan?</summary><p class="mt-3 text-gray-700">We explain IRS and FTB payment-plan options and help with the request when appropriate. Approval and continued eligibility depend on the agency’s rules and required filings and payments. Interest and applicable penalties generally continue until the balance is paid.</p></details>
-      </div>
-    </div>
-  </section>
-
-  <section class="py-16 bg-gray-50">
-    <div class="container mx-auto px-6 max-w-4xl">
-      <h2 class="text-2xl font-bold text-blue-900 mb-6">Related Resources</h2>
-      <div class="grid md:grid-cols-2 gap-4 text-gray-700">
-        <a href="/blogs/2025-tax-law-changes.html" class="bg-white rounded-md p-4 shadow-sm hover:shadow-md transition"><i class="fas fa-arrow-right text-blue-500 mr-2"></i>2025 Tax Law Changes</a>
-        <a href="/blogs/w4-de4-withholding-guide-california.html" class="bg-white rounded-md p-4 shadow-sm hover:shadow-md transition"><i class="fas fa-arrow-right text-blue-500 mr-2"></i>How to Adjust Your W-4 (Plus California DE 4)</a>
-      </div>
-      <div class="mt-8">
-        <p class="text-gray-700 mb-3 font-semibold">Other services that may help:</p>
-        <div class="flex flex-wrap gap-3">
-          <a href="/services/individual-tax-preparation/" class="inline-block bg-white border border-blue-200 text-blue-700 px-4 py-2 rounded-md hover:bg-blue-50">Individual Tax Preparation</a>
-          <a href="/services/business-tax-preparation/" class="inline-block bg-white border border-blue-200 text-blue-700 px-4 py-2 rounded-md hover:bg-blue-50">Business Tax Preparation</a>
-          <a href="/services/tax-planning/" class="inline-block bg-white border border-blue-200 text-blue-700 px-4 py-2 rounded-md hover:bg-blue-50">Tax Planning</a>
+    <p class="sr-only" aria-live="polite" data-intake-status></p>
+    <form id="consultationForm" class="intake-form" action="https://formspree.io/f/xjkwzerg" method="POST" data-preset-client="" data-preset-service="notice"><div data-intake-fallback class="intake-fallback">
+        <div>
+          <label for="intakeClient" class="intake-label">Who needs assistance?</label>
+          <select id="intakeClient" name="Client type" class="intake-input" required>
+            <option value="">Select an option</option>
+            <option>Individual or household</option>
+            <option>Business</option>
+            <option>Individual and business</option>
+            <option>Not sure</option>
+          </select>
+        </div>
+        <div>
+          <label for="intakeService" class="intake-label">Which service would you like to discuss?</label>
+          <select id="intakeService" name="Service" class="intake-input" required>
+            <option value="">Select a service</option>
+            <option>Tax preparation</option>
+            <option>Amend a filed return</option>
+            <option>Bookkeeping</option>
+            <option>Payroll</option>
+            <option>Tax planning</option>
+            <option>IRS or state tax notice</option>
+            <option>Business consulting</option>
+            <option>Something else / Not sure</option>
+          </select>
         </div>
       </div>
-    </div>
-  </section>
-
-  <section class="py-16 hero-gradient text-white">
-    <div class="container mx-auto px-6 text-center max-w-3xl">
-      <h2 class="text-3xl font-bold mb-4">Got a Notice? Don't Wait It Out.</h2>
-      <p class="text-lg mb-6">Request a free consultation and we'll walk through your situation and next steps.</p>
-      <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
-        <a href="/#consultation" class="bg-white text-blue-600 px-6 py-3 rounded-md font-medium hover:bg-gray-100 transition">Request Free Consultation</a>
-        <a href="tel:+14083654671" class="text-white border-2 border-white px-6 py-3 rounded-md font-medium hover:bg-white hover:text-blue-600 transition">Call (408) 365-4671</a>
-      </div>
-      <p class="mt-4 text-blue-100"><a href="mailto:info@bloomingfinancials.com" class="underline hover:text-white">info@bloomingfinancials.com</a></p>
-    </div>
-  </section>
-
-  <!-- bf:footer -->
-  <footer class="bg-blue-950 text-white py-12">
-    <div class="container mx-auto px-6">
-      <div class="grid md:grid-cols-4 gap-8">
-        <div>
-          <div class="text-2xl font-bold mb-4"><span class="text-blue-400">Blooming</span> Financial</div>
-          <p class="text-blue-200 mb-4">Professional financial services for individuals and small businesses in California.</p>
-          <div class="flex space-x-4">
-            <a href="https://www.instagram.com/bloomingfinancial/" class="text-blue-300 hover:text-white text-xl" aria-label="Blooming Financial on Instagram (@bloomingfinancial)" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram" aria-hidden="true"></i></a>
-            <a href="https://www.yelp.com/biz/blooming-financial-cupertino" class="text-blue-300 hover:text-white text-xl" aria-label="Blooming Financial on Yelp" target="_blank" rel="noopener noreferrer"><i class="fab fa-yelp" aria-hidden="true"></i></a>
+      <div data-intake-history></div>
+      <div data-intake-question></div>
+      <div data-intake-contact class="intake-question">
+        <h3 id="intakeContactHeading" class="intake-question-title" tabindex="-1">How can we reach you?</h3>
+        <p class="intake-helper">We’ll use these details to arrange your call. All three fields are required.</p>
+        <div class="intake-fields">
+          <div>
+            <label for="name" class="intake-label">Full name</label>
+            <input type="text" id="name" name="name" autocomplete="name" maxlength="150" class="intake-input" aria-describedby="nameError" required>
+            <p id="nameError" class="intake-field-error" aria-live="polite" hidden><span class="intake-error-icon" aria-hidden="true">!</span><span data-field-error-text></span></p>
           </div>
-          <p class="text-blue-200 text-sm mt-3">Instagram: <a href="https://www.instagram.com/bloomingfinancial/" class="text-blue-100 hover:text-white" target="_blank" rel="noopener noreferrer">@bloomingfinancial</a></p>
+          <div>
+            <label for="email" class="intake-label">Email address</label>
+            <input type="email" id="email" name="email" autocomplete="email" maxlength="254" class="intake-input" aria-describedby="emailError" required>
+            <p id="emailError" class="intake-field-error" aria-live="polite" hidden><span class="intake-error-icon" aria-hidden="true">!</span><span data-field-error-text></span></p>
+          </div>
+          <div>
+            <label for="phone" class="intake-label">Phone number</label>
+            <input type="tel" id="phone" name="phone" autocomplete="tel" maxlength="40" class="intake-input" aria-describedby="phoneError" required>
+            <p id="phoneError" class="intake-field-error" aria-live="polite" hidden><span class="intake-error-icon" aria-hidden="true">!</span><span data-field-error-text></span></p>
+          </div>
         </div>
-        <div>
-          <h3 class="font-bold text-lg mb-4">Services</h3>
-          <ul class="space-y-2">
-            <li><a href="/services/individual-tax-preparation/" class="text-blue-200 hover:text-white transition">Individual Tax Preparation</a></li>
-            <li><a href="/services/business-tax-preparation/" class="text-blue-200 hover:text-white transition">Business Tax Preparation</a></li>
-            <li><a href="/services/tax-planning/" class="text-blue-200 hover:text-white transition">Tax Planning</a></li>
-            <li><a href="/services/bookkeeping/" class="text-blue-200 hover:text-white transition">Bookkeeping</a></li>
-            <li><a href="/services/payroll/" class="text-blue-200 hover:text-white transition">Payroll</a></li>
-            <li><a href="/services/irs-ftb-notice-support/" class="text-blue-200 hover:text-white transition">IRS &amp; FTB Notice Support</a></li>
-            <li><a href="/services/business-consulting/" class="text-blue-200 hover:text-white transition">Business Consulting</a></li>
-          </ul>
+        <details class="intake-details">
+          <summary>Add details or another service <span>(optional)</span></summary>
+          <label for="intakeNotes" class="intake-label">Anything else you would like us to know?</label>
+          <textarea id="intakeNotes" name="notes" rows="3" maxlength="3000" class="intake-input" placeholder="Other services, a deadline, or a question."></textarea>
+        </details>
+        <div id="intakeError" class="intake-error" role="alert" tabindex="-1" hidden>
+          <p data-intake-error-text></p>
+          <p><a href="tel:+14083654671">Call (408) 365-4671</a> or email <a href="mailto:info@bloomingfinancials.com">info@bloomingfinancials.com</a>.</p>
         </div>
-        <div>
-          <h3 class="font-bold text-lg mb-4">Quick Links</h3>
-          <ul class="space-y-2">
-            <li><a href="/" class="text-blue-200 hover:text-white transition">Home</a></li>
-            <li><a href="/services/" class="text-blue-200 hover:text-white transition">Services</a></li>
-            <li><a href="/#about" class="text-blue-200 hover:text-white transition">About Us</a></li>
-            <li><a href="/#testimonials" class="text-blue-200 hover:text-white transition">Testimonials</a></li>
-            <li><a href="/#contact" class="text-blue-200 hover:text-white transition">Contact</a></li>
-            <li><a href="/blogs/" class="text-blue-200 hover:text-white transition">Blogs</a></li>
-          </ul>
-        </div>
-        <div>
-          <h3 class="font-bold text-lg mb-4">Contact</h3>
-          <ul class="space-y-2 text-blue-200">
-            <li class="flex items-start"><i class="fas fa-phone-alt mt-1 mr-2 text-sm" aria-hidden="true"></i><a href="tel:+14083654671" class="hover:text-white transition">(408) 365-4671</a></li>
-            <li class="flex items-start"><i class="fas fa-envelope mt-1 mr-2 text-sm" aria-hidden="true"></i><a href="mailto:info@bloomingfinancials.com" class="hover:text-white transition">info@bloomingfinancials.com</a></li>
-            <li class="flex items-start"><i class="fas fa-clock mt-1 mr-2 text-sm" aria-hidden="true"></i><span>Mon–Fri: 8am–7pm<br>Sat: 8am–4pm<br>Sun: Closed</span></li>
-          </ul>
-        </div>
+        <button type="submit" id="submitBtn" class="intake-primary">Request a free consultation</button>
+        <p class="intake-note"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/> <path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg><span>Please leave tax documents and sensitive numbers for our secure client portal. See our <a href="/privacy/">Privacy Policy</a>.</span></p>
       </div>
-      <div class="border-t border-blue-800 mt-12 pt-8 flex flex-col xl:flex-row justify-between items-center gap-4">
-        <p class="text-blue-300 text-sm">© 2026 Blooming Financial. All rights reserved.</p>
-        <div class="flex flex-wrap justify-center gap-x-6 gap-y-2 text-sm">
-          <a href="/privacy/" class="text-blue-300 hover:text-white">Privacy Policy</a>
-          <a href="/terms/" class="text-blue-300 hover:text-white">Terms of Service</a>
-          <a href="/privacy/#cookies" data-privacy-choices class="text-blue-300 hover:text-white">Cookie Preferences</a>
-          <a href="/privacy/#do-not-sell" data-privacy-choices="dns" class="text-blue-300 hover:text-white">Do Not Sell or Share My Personal Information</a>
-        </div>
+      <input type="hidden" name="_subject" value="New consultation request from website">
+      <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" class="intake-trap" aria-hidden="true">
+    </form>
+  </div>
+  <div id="thank-you" class="intake-thanks" hidden>
+    <div class="intake-thanks__mark" aria-hidden="true"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg></div>
+    <h2 id="thankYouHeading" class="intake-title" tabindex="-1">Thank you for your inquiry.</h2>
+    <p>We’ve received your request. We’ll contact you to arrange your consultation.</p>
+    <p class="intake-thanks__preview" data-intake-preview-note hidden>This is a preview of the website, so nothing was sent.</p>
+    <ol class="intake-next">
+      <li><strong>We contact you</strong> to arrange your free 30-minute consultation.</li>
+      <li><strong>We explain what's needed</strong>, what documents to gather, and how pricing will be determined.</li>
+      <li><strong>You upload documents</strong> through the secure portal when you are ready to begin.</li>
+    </ol>
+    <button type="button" id="intakeReset" class="intake-text-button">Submit another request</button>
+  </div>
+</div>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__top" id="footer-links">
+      <div class="footer__brand">
+        <a class="brand brand--light" href="/" aria-label="Blooming Financial, home"><span>Blooming Financial</span></a>
+        <p>Tax preparation, bookkeeping and payroll for individuals and small businesses across California.</p>
+        <ul class="footer__creds">
+          <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z"/> <path d="m16 9-5.5 5.5L8 12"/></svg>CTEC Registered Tax Preparer</li>
+          <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10.5 22H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.706.706l3.588 3.588A2.4 2.4 0 0 1 20 8v6"/> <path d="M14 2v5a1 1 0 0 0 1 1h5"/> <path d="m14 20 2 2 4-4"/></svg>Authorized IRS e-file Provider</li>
+        </ul>
+        <p class="footer__social">Find us on <a href="https://www.instagram.com/bloomingfinancial/" target="_blank" rel="noopener noreferrer">Instagram</a>, <a href="https://www.yelp.com/biz/blooming-financial-cupertino" target="_blank" rel="noopener noreferrer">Yelp</a> and <a href="https://maps.app.goo.gl/M9mnPVoVzsPRMNb89" target="_blank" rel="noopener noreferrer">Google</a></p>
+      </div>
+      <nav class="footer__col" aria-label="Services">
+        <h2>Services</h2>
+        <ul>
+          <li><a href="/services/individual-tax-preparation/">Individual Tax Preparation</a></li>
+          <li><a href="/services/business-tax-preparation/">Business Tax Preparation</a></li>
+          <li><a href="/services/tax-planning/">Tax Planning</a></li>
+          <li><a href="/services/irs-ftb-notice-support/">IRS &amp; FTB Notice Support</a></li>
+          <li><a href="/services/bookkeeping/">Bookkeeping</a></li>
+          <li><a href="/services/payroll/">Payroll</a></li>
+          <li><a href="/services/business-consulting/">Business Consulting</a></li>
+        </ul>
+      </nav>
+      <nav class="footer__col" aria-label="Who we help">
+        <h2>Who we help</h2>
+        <ul>
+          <li><a href="/who-we-help/tech-employees-rsus/">Tech employees with RSUs</a></li>
+          <li><a href="/who-we-help/self-employed/">Self-employed and freelancers</a></li>
+          <li><a href="/who-we-help/small-business-owners/">Small business owners</a></li>
+          <li><a href="/who-we-help/new-businesses/">New businesses</a></li>
+          <li><a href="/who-we-help/behind-on-taxes/">Behind on taxes or got a notice</a></li>
+        </ul>
+        <h2 class="footer__h2-gap">Resources</h2>
+        <ul>
+          <li><a href="/blogs/">Tax guides</a></li>
+          <li><a href="/tools/">All free tax tools</a></li>
+          <li><a href="/tools/tax-calendar/">Tax calendar</a></li>
+          <li><a href="/tools/document-checklist/">Document checklist</a></li>
+        </ul>
+      </nav>
+      <nav class="footer__col" aria-label="Company">
+        <h2>Company</h2>
+        <ul>
+          <li><a href="/about/">About us</a></li>
+          <li><a href="/reviews/">Client reviews</a></li>
+          <li><a href="/pricing/">Pricing</a></li>
+          <li><a href="/contact/">Contact</a></li>
+          <li><a href="https://portal.bloomingfinancials.com" target="_blank" rel="noopener noreferrer">Client Portal</a></li>
+        </ul>
+      </nav>
+      <div class="footer__col footer__contact">
+        <h2>Contact</h2>
+        <ul>
+          <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/></svg><a href="tel:+14083654671">(408) 365-4671</a></li>
+          <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/> <rect x="2" y="4" width="20" height="16" rx="2"/></svg><a href="mailto:info@bloomingfinancials.com">info@bloomingfinancials.com</a></li>
+          <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/> <path d="M12 6v6l4 2"/></svg><span>Mon–Fri: 8am–7pm PT<br>Sat: 8am–4pm PT<br>Sun: Closed</span></li>
+        </ul>
       </div>
     </div>
-  </footer>
-  <button id="backToTop" type="button" aria-label="Back to top" class="hidden fixed bottom-6 left-6 z-50 w-12 h-12 flex items-center justify-center rounded-full bg-blue-600 text-white shadow-lg hover:bg-blue-700 transition focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-300 focus-visible:ring-offset-2">
-    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
-  </button>
-  <!-- /bf:footer -->
-
+    <div class="footer-opt" data-option-note hidden>
+      <span>Optional analytics and ad measurement are off. You can use the site without them.</span>
+      <a href="/privacy/#cookies" data-privacy-choices>Manage my choices</a>
+    </div>
+    <div class="footer__bottom">
+      <p>© 2026 Blooming Financial. All rights reserved.</p>
+      <ul>
+        <li><a href="/privacy/">Privacy Policy</a></li>
+        <li><a href="/terms/">Terms of Service</a></li>
+        <li><a href="/privacy/#cookies" data-privacy-choices>Cookie Preferences</a></li>
+        <li><a href="/privacy/#do-not-sell" data-privacy-choices="dns">Do Not Sell or Share My Personal Information</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+<nav class="actionbar" aria-label="Quick actions" data-actionbar>
+  <a class="actionbar__call" href="tel:+14083654671"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/></svg><span>Call</span></a>
+  <a class="btn btn--primary actionbar__cta" href="#consultation">Free consultation</a>
+</nav></div>
+<dialog class="request-dialog" aria-label="Request a free consultation">
+  <div class="request-dialog__bar">
+    <span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 2v3"/> <path d="M16 2v3"/> <rect x="3" y="3" width="18" height="18" rx="2"/> <path d="M3 9h18"/> <path d="M8 13h.01"/> <path d="M12 13h.01"/> <path d="M16 13h.01"/> <path d="M8 17h.01"/> <path d="M12 17h.01"/> <path d="M16 17h.01"/></svg> Free 30-minute consultation</span>
+    <button type="button" aria-label="Close consultation" data-close-dialog><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 6 6 18"/> <path d="m6 6 12 12"/></svg></button>
+  </div>
+  <div data-dialog-content></div>
+</dialog>
 </body>
 </html>
