@@ -1,1 +1,9 @@
 node_modules/
+dist/
+staging/
+preview/
+_shots/
+_spec/
+__pycache__/
+
+.venv/

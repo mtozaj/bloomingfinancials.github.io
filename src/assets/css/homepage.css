@@ -1,0 +1,47 @@
+/* Only the homepage loads this sheet. Use the reference wordmark proportions
+   with our supplied logo color. Allow for the draft's mobile portal link. */
+.header .brand { font-weight: 600; font-size: 1.9rem; letter-spacing: -.008em; }
+@media (min-width: 1024px) and (max-width: 1159px) {
+  .header .brand { font-size: 1.5rem; }
+}
+@media (max-width: 380px) { .header .brand { font-size: min(1.6rem, 7.4vw); } }
+@media (min-width: 381px) and (max-width: 410px) { .header .brand { font-size: min(1.9rem, 7.55vw); } }
+
+.hero { background: var(--mist); }
+.hero__copy .eyebrow {
+  display: block; color: #185f9b; font-weight: 650; font-size: .78rem;
+  letter-spacing: .11em; line-height: 1.3; text-wrap: balance;
+}
+.hero__copy .eyebrow::before { content: none; }
+.growth-lines { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.motion-toggle:not([hidden]) {
+  position: absolute; right: clamp(.75rem,2vw,2.2rem); bottom: .85rem;
+  width: 2.375rem; height: 2.375rem; border-radius: 50%;
+  display: grid; place-items: center; background: #ffffffed;
+  color: var(--blue); border: 1px solid #c8dbec;
+}
+.motion-toggle .icon { width: 1rem; height: 1rem; }
+.motion-toggle.is-paused .motion-pause, .motion-toggle:not(.is-paused) .motion-play { display: none; }
+.motion-toggle:hover, .motion-toggle:focus-visible { background: var(--blue); color: white; border-color: var(--blue); }
+@media (max-width: 760px) {
+  .hero__inner { padding-bottom: 2.875rem; }
+  .hero__copy .eyebrow { max-width: 32ch; margin-inline: auto; }
+  .growth-lines { height: min(100%, 340px); }
+  .motion-toggle:not([hidden]) { bottom: .5rem; right: .75rem; }
+}
+@media print { .motion-toggle:not([hidden]), .growth-lines { display: none; } }
+
+/* The selected sections use the reference's type and accordion layout.
+   Keep the horizontal measure and service finder aligned with the draft. */
+#how-we-work, #about, [aria-labelledby="guides-title"], #faq {
+  --blue: #1e72b8; --blue-600: #185f9b; --ink: #0d2137;
+}
+#about .why__head { align-self: start; }
+#about .link-arrow { text-decoration: underline; text-underline-offset: .3em; }
+#about { padding-bottom: calc(var(--section)*.78); }
+#testimonials { padding-top: 0; }
+#testimonials .reviews-home { padding-top: calc(var(--section)*.78); position: relative; }
+#testimonials .reviews-home::before {
+  content: ""; position: absolute; top: 0; left: var(--gutter-l); right: var(--gutter-r); border-top: 1px solid var(--line);
+}
+.faq-home__head a[href^="tel:"] { white-space: nowrap; }

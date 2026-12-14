@@ -1,0 +1,80 @@
+# Homepage sections only. Review quotations and guide records stay in their original sources.
+steps:
+- title: Free consultation
+  text: We learn about your situation, income sources, business activity, deadlines, and what type of support you need.
+- title: Clear next steps and pricing
+  text: We explain what's needed, what documents to gather, and how pricing will be determined.
+- title: Secure document collection
+  text: You upload documents through the secure portal, and we follow up if anything is missing or unclear.
+- title: Preparation, review, or setup
+  text: We prepare the return, organize the books, review the notice, set up payroll support, or complete the agreed service.
+- title: Review and final steps
+  text: We review the results with you, explain balances or refunds when applicable, and guide you on e-filing, payment
+    options, or next steps.
+why_intro: You work with the same tax preparer from your first consultation through filing and follow-up, year after year.
+  Whether you have a question about your books, payroll or a tax notice, you won’t have to explain your situation all over
+  again.
+reasons:
+- icon: messages-square
+  title: You will understand your own numbers
+  text: We walk you through your return and explain what changed, why you owe tax or expect a refund, and what to plan for
+    next year.
+- icon: receipt
+  title: Clear pricing before work begins
+  text: During the consultation, we review your situation and provide clear pricing before work begins.
+- icon: landmark
+  title: Federal and California, together
+  text: We explain where California’s rules differ from federal rules and what those differences mean for your return.
+- icon: file-stack
+  title: Taxes, books and payroll in one place
+  text: Your preparer can use the books and payroll records we maintain to prepare your return. You don’t have to coordinate
+    between firms.
+- icon: laptop
+  title: A secure remote process
+  text: We work with clients across California through secure document upload, video calls, and email.
+- icon: calendar-days
+  title: Year-round support
+  text: Quarterly estimates, withholding reviews, and year-end projections keep you ahead of federal and California deadlines.
+guide_slugs:
+- rsus-stock-sales-explained
+- 2026-tax-documents-to-gather-before-filing-in-2027
+- w4-de4-withholding-guide-california
+faqs:
+- q: What areas do you serve?
+  a:
+  - Blooming Financial is proud of its Bay Area roots, with a strong presence in Cupertino, San Jose, Mountain View, Sunnyvale,
+    Palo Alto, San Francisco, Berkeley, and surrounding communities.
+  - At the same time, we understand that modern businesses need flexibility. That is why we provide fully remote bookkeeping,
+    payroll, tax, and consulting services to clients anywhere in California, including Los Angeles, Sacramento, San Diego,
+    and beyond. No matter where you are located, our team delivers the same level of personalized attention, expertise,
+    and professionalism as if you were right down the street.
+- q: How much do your services cost?
+  a:
+  - Our fees vary depending on the scope and complexity of your needs, such as monthly transaction volume, number of employees,
+    specialized reporting, and any additional consulting or cleanup work. During your free consultation, we’ll review your
+    requirements and provide a transparent, custom quote that fits your budget.
+- q: What accounting software do you work with?
+  a:
+  - We work daily in QuickBooks Online, Xero, FreshBooks, and Wave, and we’re comfortable adapting to most other cloud accounting
+    tools. If you’re already on a platform you love, we’ll integrate with it, with no need to migrate unless you want to.
+- q: Can you clean up previous years’ books?
+  a:
+  - Catch-up and clean-up projects are a core part of our service. We’ll import your historical bank and credit-card data,
+    recategorize transactions, reconcile every account, and correct any posting or sales-tax errors. Once the books are
+    up to date, we’ll generate year-end financial statements and hand you tidy, audit-ready records that are ready for tax
+    filing or lender requests. Whether you’re a few months behind or several years, we can get you current and keep you
+    current going forward.
+- q: How often will I receive financial reports?
+  a:
+  - Standard clients receive monthly financial reports including profit & loss statements, balance sheets, and cash flow
+    reports. We can customize reporting frequency based on your needs. All reports are delivered electronically with clear
+    explanations to help you understand your financial position.
+- q: Do you handle tax preparation?
+  a:
+  - Yes. We offer full-service tax preparation for businesses and individuals, including planning strategies to help minimize
+    liabilities while ensuring compliance with federal and state regulations.
+- q: Is my financial data secure with you?
+  a:
+  - Absolutely. We use bank-level 256-bit encryption, secure cloud storage with multi-factor authentication, and routine
+    encrypted backups. Access is limited to authorized team members who receive regular data-privacy training. We’re happy
+    to sign NDAs, and you retain full ownership of your data at all times.

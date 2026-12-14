@@ -1,0 +1,600 @@
+[
+  {
+    "slug": "startup-tax-deductions",
+    "meta": {
+      "title": "5 Tax Deductions Every Startup Should Know (California Edition) | Blooming Financial",
+      "description": "A practical, founder-friendly guide to the top 5 startup tax deductions, with California specifics, examples, and checklists so you keep more cash in the business.",
+      "og_title": "5 Tax Deductions Every Startup Should Know (California Edition)",
+      "og_description": "Founder-friendly guide to the top 5 startup tax deductions, with California specifics, examples, and checklists.",
+      "og_type": "article",
+      "jsonld": []
+    },
+    "kicker": [
+      "Tax",
+      "Nov 10 2024",
+      "~8 min read"
+    ],
+    "reviewed": "2026-10-08",
+    "reviewed_label": "October 8, 2026",
+    "h1": "5 tax deductions and credits for California startups",
+    "h1_note": "",
+    "subtitle": "Reduce your tax bill with founder-friendly write-offs, examples, and California call-outs, so more of your cash stays in the business.",
+    "toc": [
+      {
+        "id": "startup-costs",
+        "label": "Start-up & organizational costs"
+      },
+      {
+        "id": "home-office",
+        "label": "Home office deduction"
+      },
+      {
+        "id": "equipment",
+        "label": "Equipment & software (Section 179, bonus, de minimis)"
+      },
+      {
+        "id": "rd-credit",
+        "label": "Research & development (R&D) credit"
+      },
+      {
+        "id": "health-insurance",
+        "label": "Health insurance premiums (self-employed)"
+      },
+      {
+        "id": "bonus-deductions",
+        "label": "Bonus write-offs to consider"
+      },
+      {
+        "id": "california-taxes",
+        "label": "California taxes every startup should plan for"
+      },
+      {
+        "id": "faq",
+        "label": "FAQ"
+      },
+      {
+        "id": "sources",
+        "label": "Official sources"
+      }
+    ],
+    "related_services": [
+      {
+        "href": "/services/business-tax-preparation/",
+        "name": "Business Tax Preparation",
+        "text": "Schedule C, LLC, partnership, and S-corp returns with deduction review."
+      },
+      {
+        "href": "/services/business-consulting/",
+        "name": "Business Consulting",
+        "text": "Startup financial setup, bookkeeping systems, and entity-choice decisions."
+      }
+    ],
+    "words": 1936
+  },
+  {
+    "slug": "payroll-compliance-checklist-california",
+    "meta": {
+      "title": "Payroll Compliance Checklist for California Employers | Blooming Financial",
+      "description": "Review California payroll compliance: employee withholding, employer taxes, deposit schedules, quarterly filings, worker classification, and year-end tasks.",
+      "og_title": "Payroll Compliance Checklist for California Employers",
+      "og_description": "California aware payroll checklist with setup steps, deposit schedules, quarterly filings, and year end tasks.",
+      "og_type": "article",
+      "jsonld": []
+    },
+    "kicker": [
+      "Payroll",
+      "Jan 15 2025",
+      "~8 min read"
+    ],
+    "reviewed": "2026-10-08",
+    "reviewed_label": "October 8, 2026",
+    "h1": "Payroll Compliance Checklist for California Employers",
+    "h1_note": "",
+    "subtitle": "A practical guide to setup, employee withholding, employer taxes, deposit deadlines, filings, and year-end tasks.",
+    "toc": [
+      {
+        "id": "setup",
+        "label": "Before you run payroll: setup checklist"
+      },
+      {
+        "id": "each-pay",
+        "label": "Every pay period tasks"
+      },
+      {
+        "id": "monthly",
+        "label": "Monthly reminders"
+      },
+      {
+        "id": "quarterly",
+        "label": "Quarterly filings"
+      },
+      {
+        "id": "year-end",
+        "label": "Year end checklist"
+      },
+      {
+        "id": "california",
+        "label": "California call outs"
+      },
+      {
+        "id": "pitfalls",
+        "label": "Common pitfalls"
+      },
+      {
+        "id": "faq",
+        "label": "FAQ"
+      },
+      {
+        "id": "sources",
+        "label": "Official sources"
+      }
+    ],
+    "related_services": [
+      {
+        "href": "/services/payroll/",
+        "name": "Payroll",
+        "text": "Payroll setup, recurring payroll support, contractor payments, and year-end W-2 / 1099 reporting."
+      }
+    ],
+    "words": 928
+  },
+  {
+    "slug": "top-tax-credits-california-families",
+    "meta": {
+      "title": "Top Tax Credits California Families Shouldn't Miss | Blooming Financial",
+      "description": "Clear guide to California and federal tax credits for families, including CalEITC, Young Child Tax Credit, Foster Youth Tax Credit, child and dependent care, renter credit, education credits, and health coverage credit tips.",
+      "og_title": "Top Tax Credits California Families Shouldn't Miss",
+      "og_description": "A family-friendly overview of California and federal credits that can lower your tax bill or boost your refund.",
+      "og_type": "article",
+      "jsonld": []
+    },
+    "kicker": [
+      "Individuals",
+      "Feb 4 2025",
+      "~7 min read"
+    ],
+    "reviewed": "2026-10-08",
+    "reviewed_label": "October 8, 2026",
+    "h1": "Top Tax Credits California Families Shouldn't Miss",
+    "h1_note": "",
+    "subtitle": "Credits reduce tax dollar for dollar. Use this guide to review the California and federal credits most families look at before filing.",
+    "toc": [
+      {
+        "id": "california-credits",
+        "label": "California credits to review"
+      },
+      {
+        "id": "federal-credits",
+        "label": "Important federal credits"
+      },
+      {
+        "id": "coordination-tips",
+        "label": "Coordination tips"
+      },
+      {
+        "id": "checklist",
+        "label": "What to gather"
+      },
+      {
+        "id": "faq",
+        "label": "FAQ"
+      },
+      {
+        "id": "sources",
+        "label": "Official sources"
+      }
+    ],
+    "related_services": [
+      {
+        "href": "/services/individual-tax-preparation/",
+        "name": "Individual Tax Preparation",
+        "text": "Federal and California family returns with full credit and dependent review."
+      }
+    ],
+    "words": 976
+  },
+  {
+    "slug": "llc-s-corp-c-corp-california",
+    "meta": {
+      "title": "The Smart Business Owner's Guide to LLCs, S Corps, and C Corps (California) | Blooming Financial",
+      "description": "Clear, California-aware guide to choosing between an LLC, S corporation, and C corporation: taxes, liability, state fees, and when each structure fits best.",
+      "og_title": "The Smart Business Owner's Guide to LLCs, S Corps, and C Corps (California)",
+      "og_description": "A California-aware guide to taxes, liability, state fees, and how to choose the right structure for growth.",
+      "og_type": "article",
+      "jsonld": []
+    },
+    "kicker": [
+      "Entity Choice",
+      "Jul 27 2025",
+      "~9 min read"
+    ],
+    "reviewed": "2026-10-08",
+    "reviewed_label": "October 8, 2026",
+    "h1": "The Smart Business Owner's Guide to LLCs, S Corps, and C Corps",
+    "h1_note": "",
+    "subtitle": "A California-aware guide to taxes, liability, state fees, and how to choose the right structure for growth.",
+    "toc": [
+      {
+        "id": "overview",
+        "label": "Overview"
+      },
+      {
+        "id": "comparison",
+        "label": "Quick comparison table"
+      },
+      {
+        "id": "llc",
+        "label": "LLC"
+      },
+      {
+        "id": "s-corp",
+        "label": "S corporation"
+      },
+      {
+        "id": "c-corp",
+        "label": "C corporation"
+      },
+      {
+        "id": "california",
+        "label": "California fees and taxes to plan for"
+      },
+      {
+        "id": "owner-pay",
+        "label": "Owner pay: salary, draws, and distributions"
+      },
+      {
+        "id": "switching",
+        "label": "Switching from LLC to S corp: the clean way"
+      },
+      {
+        "id": "decision",
+        "label": "Decision framework"
+      },
+      {
+        "id": "faq",
+        "label": "FAQ"
+      },
+      {
+        "id": "sources",
+        "label": "Official sources"
+      }
+    ],
+    "related_services": [
+      {
+        "href": "/services/business-tax-preparation/",
+        "name": "Business Tax Preparation",
+        "text": "LLC, partnership, and S-corp returns coordinated with your personal return."
+      },
+      {
+        "href": "/services/business-consulting/",
+        "name": "Business Consulting",
+        "text": "Entity choice analysis, S-corp election modeling, and startup planning."
+      }
+    ],
+    "words": 1350
+  },
+  {
+    "slug": "w4-de4-withholding-guide-california",
+    "meta": {
+      "title": "How to Adjust Your W-4 in 2026 (Plus California DE 4) | Blooming Financial",
+      "description": "A practical 2026 guide for individuals and families on updating federal W-4 and California DE 4 withholding. Includes multiple jobs, working spouse, bonuses/RSUs, and simple steps to avoid owing or overwithholding.",
+      "og_title": "How to Adjust Your W-4 in 2026 (Plus California DE 4)",
+      "og_description": "Set your paycheck withholding on purpose. Step-by-step W-4 help plus California DE 4 tips for common family scenarios.",
+      "og_type": "article",
+      "jsonld": []
+    },
+    "kicker": [
+      "Individuals",
+      "California",
+      "Jan 23 2026",
+      "~10 min read"
+    ],
+    "reviewed": "2026-10-08",
+    "reviewed_label": "October 8, 2026",
+    "h1": "How to Adjust Your W-4 in 2026",
+    "h1_note": "(Plus California DE 4)",
+    "subtitle": "Stop guessing on withholding. Use this guide to set federal and California withholding intentionally so tax time is less surprising.",
+    "toc": [
+      {
+        "id": "overview",
+        "label": "Overview: what W-4 and DE 4 control"
+      },
+      {
+        "id": "before-you-start",
+        "label": "Before you start: what to gather"
+      },
+      {
+        "id": "w4-basics",
+        "label": "How Form W-4 affects your paycheck"
+      },
+      {
+        "id": "step-by-step",
+        "label": "Step-by-step: update your W-4 the simple way"
+      },
+      {
+        "id": "common-scenarios",
+        "label": "Common scenarios and what to do"
+      },
+      {
+        "id": "cheat-sheet",
+        "label": "Quick math cheat sheet: extra withholding per paycheck"
+      },
+      {
+        "id": "de4",
+        "label": "California DE 4: how state withholding works"
+      },
+      {
+        "id": "bonuses",
+        "label": "Bonuses, commissions, and RSUs: why you can still owe"
+      },
+      {
+        "id": "penalties",
+        "label": "Avoiding penalties: the practical version"
+      },
+      {
+        "id": "faq",
+        "label": "FAQ"
+      },
+      {
+        "id": "sources",
+        "label": "Official sources"
+      }
+    ],
+    "related_services": [
+      {
+        "href": "/services/tax-planning/",
+        "name": "Tax Planning",
+        "text": "Quarterly estimated taxes, W-4 and DE 4 withholding reviews, and year-end projections."
+      },
+      {
+        "href": "/services/payroll/",
+        "name": "Payroll",
+        "text": "Payroll setup and recurring payroll support for California small businesses."
+      }
+    ],
+    "words": 1850
+  },
+  {
+    "slug": "rsus-stock-sales-explained",
+    "meta": {
+      "title": "RSUs and Stock Sales Explained: How You're Taxed and How to Avoid Overpaying | Blooming Financial",
+      "description": "A beginner-friendly guide to RSU taxes and stock sales: what happens at vesting, how withholding shows up on your paycheck, why people think they're taxed twice, and how to report 1099-B cost basis correctly.",
+      "og_title": "RSUs and Stock Sales Explained: How You're Taxed and How to Avoid Overpaying",
+      "og_description": "Vesting vs selling, W-2 vs 1099-B, cost basis, and the mistakes that lead to overpaying. Beginner-friendly and California-aware.",
+      "og_type": "article",
+      "jsonld": []
+    },
+    "kicker": [
+      "Individuals",
+      "Stock Compensation",
+      "Jan 24 2026",
+      "~12 min read"
+    ],
+    "reviewed": "2026-10-08",
+    "reviewed_label": "October 8, 2026",
+    "h1": "RSUs and Stock Sales Explained",
+    "h1_note": "",
+    "subtitle": "How vesting is taxed, how sales are taxed, why it can feel like you were taxed twice, and how to report it correctly so you do not overpay.",
+    "toc": [
+      {
+        "id": "one-minute",
+        "label": "RSUs in one minute"
+      },
+      {
+        "id": "timeline",
+        "label": "The RSU timeline: grant, vest, sell"
+      },
+      {
+        "id": "paycheck",
+        "label": "How RSUs are taxed on your paycheck"
+      },
+      {
+        "id": "twice",
+        "label": "Are you taxed twice?"
+      },
+      {
+        "id": "forms",
+        "label": "Forms you will see: W-2, 1099-B, 8949"
+      },
+      {
+        "id": "basis",
+        "label": "The big mistake: cost basis and overpaying"
+      },
+      {
+        "id": "scenarios",
+        "label": "Common scenarios: sell-to-cover, same-day sale, holding"
+      },
+      {
+        "id": "gains",
+        "label": "Capital gains basics and California notes"
+      },
+      {
+        "id": "wash-sales",
+        "label": "How wash sales affect your stock losses"
+      },
+      {
+        "id": "planning",
+        "label": "Planning tips: withholding and estimated taxes"
+      },
+      {
+        "id": "checklist",
+        "label": "What to gather at tax time"
+      },
+      {
+        "id": "faq",
+        "label": "FAQ"
+      },
+      {
+        "id": "sources",
+        "label": "Official sources"
+      }
+    ],
+    "related_services": [
+      {
+        "href": "/services/individual-tax-preparation/",
+        "name": "Individual Tax Preparation",
+        "text": "We prepare returns with RSUs, ESPP, ISO/NSO, and stock sales, including cost-basis reconciliation."
+      },
+      {
+        "href": "/services/tax-planning/",
+        "name": "Tax Planning",
+        "text": "We model withholding, estimated payments, and capital-gain timing so RSU income doesn't lead to a surprise balance."
+      }
+    ],
+    "words": 1921
+  },
+  {
+    "slug": "2025-tax-law-changes",
+    "meta": {
+      "title": "Navigating Your 2025 Taxes: Key Changes You Need to Know | Blooming Financial",
+      "description": "An easy guide to major 2025 federal tax changes from the One, Big, Beautiful Bill Act: higher standard deduction, bigger SALT cap, child tax credit update, tip and overtime deductions, car loan interest, seniors deduction, and Trump Accounts (with California notes).",
+      "og_title": "Navigating Your 2025 Taxes: Key Changes You Need to Know",
+      "og_description": "A beginner-friendly overview of major 2025 tax law changes, including updated standard deductions, qualified tip and overtime deductions, and Trump Accounts.",
+      "og_type": "article",
+      "jsonld": []
+    },
+    "kicker": [
+      "Individuals",
+      "Federal Tax",
+      "Feb 22 2026",
+      "~12 min read"
+    ],
+    "reviewed": "2026-10-08",
+    "reviewed_label": "October 8, 2026",
+    "h1": "Navigating Your 2025 Taxes: Key Changes You Need to Know",
+    "h1_note": "",
+    "subtitle": "A beginner-friendly overview of major 2025 federal tax changes, including a higher standard deduction, bigger SALT cap, tip and overtime deductions, car loan interest, and Trump Accounts.",
+    "toc": [
+      {
+        "id": "why-2025",
+        "label": "Why 2025 looks different"
+      },
+      {
+        "id": "standard-deduction",
+        "label": "New standard deduction amounts"
+      },
+      {
+        "id": "salt",
+        "label": "Bigger SALT cap for itemizers"
+      },
+      {
+        "id": "ctc",
+        "label": "Child Tax Credit update"
+      },
+      {
+        "id": "schedule-1a",
+        "label": "New Schedule 1-A deductions (tips, overtime, car loan interest, seniors)"
+      },
+      {
+        "id": "trump-accounts",
+        "label": "Trump Accounts: what they are and what is next"
+      },
+      {
+        "id": "california",
+        "label": "California notes (important)"
+      },
+      {
+        "id": "checklist",
+        "label": "What to do now"
+      },
+      {
+        "id": "faq",
+        "label": "FAQ"
+      },
+      {
+        "id": "sources",
+        "label": "Sources"
+      }
+    ],
+    "related_services": [
+      {
+        "href": "/services/individual-tax-preparation/",
+        "name": "Individual Tax Preparation",
+        "text": "Federal and California individual returns reflecting the latest law changes."
+      },
+      {
+        "href": "/services/business-tax-preparation/",
+        "name": "Business Tax Preparation",
+        "text": "Business returns that apply the new rules to your specific situation."
+      }
+    ],
+    "words": 2118
+  },
+  {
+    "slug": "2026-tax-documents-to-gather-before-filing-in-2027",
+    "meta": {
+      "title": "2026 Tax Document Checklist for Filing in 2027 | Blooming Financial",
+      "description": "Gather your 2026 tax documents for filing in 2027, including W-2s, RSU records, business expenses, health coverage forms and California tax payments.",
+      "og_title": "2026 tax documents to gather before filing in 2027",
+      "og_description": "Gather your 2026 tax documents for filing in 2027, including W-2s, RSU records, business expenses, health coverage forms and California tax payments.",
+      "og_type": "article",
+      "jsonld": []
+    },
+    "kicker": [
+      "Filing checklist",
+      "Dec 14 2026",
+      "~3 min read"
+    ],
+    "reviewed": null,
+    "reviewed_label": "",
+    "h1": "2026 tax documents to gather before filing in 2027",
+    "h1_note": "",
+    "subtitle": "Start with your 2025 return. Make a list of the employers, banks and brokers you still used in 2026. Add any new accounts, jobs or sources of income. As forms arrive, check them off and flag anything missing.",
+    "toc": [
+      {
+        "id": "household",
+        "label": "Household and payments"
+      },
+      {
+        "id": "paychecks",
+        "label": "Paychecks and income"
+      },
+      {
+        "id": "family",
+        "label": "Family and health coverage"
+      },
+      {
+        "id": "rsus",
+        "label": "RSUs and stock sales"
+      },
+      {
+        "id": "business",
+        "label": "Freelance and business income"
+      },
+      {
+        "id": "digital-assets",
+        "label": "Digital assets"
+      },
+      {
+        "id": "vehicle",
+        "label": "Vehicle financing"
+      },
+      {
+        "id": "sharing",
+        "label": "Sharing your documents"
+      },
+      {
+        "id": "sources",
+        "label": "Official sources"
+      }
+    ],
+    "related_services": [
+      {
+        "href": "/services/individual-tax-preparation/",
+        "name": "Individual Tax Preparation",
+        "text": "Bring your income forms, investment statements and family records together for your return."
+      },
+      {
+        "href": "/services/bookkeeping/",
+        "name": "Bookkeeping",
+        "text": "Match income and expenses to your records before you file."
+      },
+      {
+        "href": "/services/business-tax-preparation/",
+        "name": "Business Tax Preparation",
+        "text": "Prepare your business return using your financial statements and supporting documents."
+      }
+    ],
+    "words": 606
+  }
+]

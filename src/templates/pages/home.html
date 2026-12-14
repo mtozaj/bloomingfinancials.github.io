@@ -1,0 +1,189 @@
+{% extends 'base.html' %}
+{% from 'partials/macros.html' import stars, faq_list, consult, steps, guide_card with context %}
+
+{% block main %}
+<section class="hero" id="home" aria-labelledby="home-headline">
+  <canvas class="growth-lines" data-backdrop="hero" aria-hidden="true"></canvas>
+  <noscript>{% include 'partials/growth-still.html' %}</noscript>
+  <div class="wrap hero__inner">
+    <div class="hero__copy">
+      <p class="eyebrow">California tax preparation, bookkeeping and payroll</p>
+      <h1 class="display" id="home-headline">Your taxes and books,<br><em class="accent">carefully handled.</em></h1>
+      <p class="lead">Tax preparation, bookkeeping, and payroll for individuals and small businesses. Get clear answers and a quote before we start.</p>
+      <div class="hero-actions">
+        <a class="btn btn--primary btn--lg" href="#consultation" data-start>{{ icon('calendar-days') }}Request a free consultation</a>
+        <a class="hero-phone" href="tel:{{ site.phone_e164 }}">{{ icon('phone') }}{{ site.phone_display }}</a>
+      </div>
+      <a class="hero__proof" href="{{ url('/reviews/') }}">{{ stars() }}<span>5-star reviews on Google and Yelp</span></a>
+    </div>
+  </div>
+  <button type="button" class="motion-toggle" aria-label="Pause background motion" hidden>{{ icon('pause','motion-pause') }}{{ icon('play','motion-play') }}</button>
+</section>
+<aside class="assurances" aria-label="Our credentials and client services">
+  <div class="wrap">
+    <a href="{{ url('/about/') }}#cred-title">{{ icon('badge-check') }}<span><strong>CTEC Registered</strong>Tax Preparer</span></a>
+    <a href="{{ url('/about/') }}#cred-title">{{ icon('file-check-2') }}<span><strong>Authorized IRS</strong>e-file Provider</span></a>
+    <a href="{{ url('/pricing/') }}">{{ icon('receipt-text') }}<span><strong>Upfront pricing</strong>Before work begins</span></a>
+    <a href="{{ site.portal }}" target="_blank" rel="noopener noreferrer">{{ icon('shield-check') }}<span><strong>Secure client portal</strong>Upload documents</span></a>
+  </div>
+</aside>
+
+<section class="section" id="services" aria-labelledby="situations-title">
+  <div class="wrap">
+    <div class="intro finder-heading" id="situations">
+      <div>
+        <p class="eyebrow">Our services</p>
+        <h2 id="situations-title">How can we help you?</h2>
+      </div>
+      <a class="link-arrow" href="{{ url('/services/') }}">View all services</a>
+    </div>
+    <noscript><ul class="checks">{% for s in services %}<li><a href="{{ url(s.path) }}">{{ s.name }}</a></li>{% endfor %}</ul></noscript>
+    <div class="finder" data-finder>
+      {% for s in situations %}
+      <div class="finder__item">
+        <button type="button" class="finder__tab" id="finder-tab-{{ s.id }}" aria-expanded="{{ 'true' if loop.first else 'false' }}" aria-controls="finder-{{ s.id }}">
+          <span class="finder__icon">{{ icon(s.icon) }}</span><span class="finder__label">{{ s.label }}</span>{{ icon('chevron-right', 'finder__chev') }}
+        </button>
+        <div class="finder__panel" id="finder-{{ s.id }}" role="region" aria-labelledby="finder-tab-{{ s.id }}"{% if not loop.first %} hidden{% endif %}>
+          <span class="finder-symbol">{{ icon(s.icon) }}</span>
+          <h3 class="finder__title">{{ s.title }}</h3>
+          <p class="finder__text">{{ s.text }}</p>
+          <ul class="checks">
+            {% for p in s.points %}
+            <li>{{ icon('check') }}<span>{{ p }}</span></li>
+            {% endfor %}
+          </ul>
+          <div class="finder__actions">
+            <a class="btn btn--primary" href="#consultation" data-intake-preset='{{ s.preset|tojson }}'>Request a consultation</a>
+            <a class="link-arrow" href="{{ url(s.link.path) }}">{{ s.link.label }}</a>
+          </div>
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section rule-top" id="how-we-work" aria-labelledby="how-title">
+  <div class="wrap">
+    <div class="intro intro--split">
+      <div>
+        <p class="eyebrow">How we work</p>
+        <h2 id="how-title">Five clear steps, from first call to filed return.</h2>
+      </div>
+      <p class="intro__text">Every engagement follows the same path, so you always know what happens next and what we need from you.</p>
+    </div>
+    {{ steps(homepage.steps, 'steps--row') }}
+  </div>
+</section>
+
+<section class="section bg-mist" id="about" aria-labelledby="why-title">
+  <div class="wrap why">
+    <div class="why__head" id="about-title">
+      <p class="eyebrow">Why clients choose us</p>
+      <h2 id="why-title">Careful work, explained clearly.</h2>
+      <p>{{ homepage.why_intro }}</p>
+      <a class="link-arrow" href="{{ url('/about/') }}">About Blooming Financial</a>
+    </div>
+    <ul class="why__grid">
+      {% for reason in homepage.reasons %}
+      <li class="why__item">
+        <span class="why__icon">{{ icon(reason.icon) }}</span>
+        <h3>{{ reason.title }}</h3>
+        <p>{{ reason.text }}</p>
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
+
+<section class="section bg-mist" id="testimonials" aria-labelledby="reviews-title">
+  <div class="wrap reviews-home">
+    <div class="reviews-home__head">
+      <p class="eyebrow">Client reviews</p>
+      <h2 id="reviews-title">What our clients say</h2>
+      <p>Reviews from individuals and business owners across California.</p>
+      <div class="cluster">
+        <a class="btn btn--outline" href="{{ url('/reviews/') }}">Read all reviews</a>
+        <a class="link-arrow" href="{{ site.yelp }}" target="_blank" rel="noopener noreferrer">Yelp</a>
+        <a class="link-arrow" href="{{ site.google_maps }}" target="_blank" rel="noopener noreferrer">Google</a>
+      </div>
+    </div>
+    <div class="reviews-home__list">
+      {% for r in reviews if r.featured %}
+      <figure class="review">
+        {{ stars() }}
+        <blockquote><p>“{{ r.quote }}”</p></blockquote>
+        <figcaption><span class="review__name">{{ r.name }}</span><span class="review__meta">{{ r.place }}</span><span class="review__source">{{ r.source }} review</span></figcaption>
+      </figure>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section bg-navy yearband" aria-labelledby="year-title">
+  <div class="wrap">
+    <div class="intro intro--split">
+      <div>
+        <p class="eyebrow eyebrow--light">The tax year at a glance</p>
+        <h2 id="year-title">What’s due next?</h2>
+      </div>
+      <p class="intro__text">Explore federal and California deadlines for the next 12 months. Open the calendar to filter by filing situation or save a date.</p>
+    </div>
+    <div class="yearline" data-yearline data-calendar="{{ url('/tools/tax-calendar/') }}" hidden>
+      <ol class="yearline__months" data-yearline-months></ol>
+      <div class="yearline__track" data-yearline-track></div>
+    </div>
+    <div class="yearband__next nextup" data-next-deadline>
+      <div class="yearband__date">
+        <span class="yearband__month" data-next="month">{{ next_deadline.month }}</span>
+        <span class="yearband__day" data-next="day">{{ next_deadline.day }}</span>
+      </div>
+      <div class="yearband__body">
+        <p class="yearband__count">Next date on our calendar · <span data-next="date">{{ next_deadline.label }}</span><span class="cal-next__count" data-next="count"></span></p>
+        <h3 data-next="title">{{ next_deadline.title }}</h3>
+        <p data-next="detail">{{ next_deadline.detail }}</p>
+      </div>
+      <div class="yearband__actions">
+        <a class="btn btn--gold" href="{{ url('/tools/tax-calendar/') }}">Open the tax calendar</a>
+        <a class="link-arrow" href="{{ url('/tools/document-checklist/') }}">Build a document checklist</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="section" aria-labelledby="guides-title">
+  <div class="wrap">
+    <div class="intro intro--split">
+      <div>
+        <p class="eyebrow">Tax guides</p>
+        <h2 id="guides-title">Guides to federal and California taxes.</h2>
+      </div>
+      <p class="intro__text">Each guide lists its official sources and the date it was last reviewed. <a href="{{ url('/blogs/') }}">Browse all guides</a></p>
+    </div>
+    <div class="grid-3">
+      {% for slug in homepage.guide_slugs %}
+      {{ guide_card(guides | selectattr('slug', 'equalto', slug) | first) }}
+      {% endfor %}
+    </div>
+  </div>
+</section>
+<section class="section bg-mist" id="faq" aria-labelledby="faq-title">
+  <div class="wrap faq-home">
+    <div class="faq-home__head">
+      <p class="eyebrow">Questions</p>
+      <h2 id="faq-title">Frequently asked questions</h2>
+      <p>Answers to common questions about our services. If yours is not here, call <a href="tel:{{ site.phone_e164 }}">{{ site.phone_display }}</a> or <a href="{{ url('/contact/') }}">send us a message</a>.</p>
+    </div>
+    {{ faq_list(faqs) }}
+  </div>
+</section>
+
+
+{{ consult('What would you like to discuss?', "Whether you’re filing a return, catching up on bookkeeping, or looking at a letter from the IRS, we’ll help you decide where to start.", form_heading="Request a free consultation") }}
+{% endblock %}
+
+{% block data %}
+<script type="application/json" id="deadline-data">{{ deadline_data|tojson }}</script>
+{% endblock %}

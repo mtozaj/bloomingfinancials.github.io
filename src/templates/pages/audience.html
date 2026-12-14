@@ -1,0 +1,95 @@
+{% extends 'base.html' %}
+{% from 'partials/macros.html' import page_hero, faq_list, consult, pull_quote, guide_mini with context %}
+
+{% block main %}
+{{ page_hero(audience.eyebrow, audience.h1, audience.lead, crumbs) }}
+
+<div class="section">
+  <div class="wrap">
+    <section class="row" aria-labelledby="sit-title">
+      <div class="row__head">
+        <h2 id="sit-title">{{ audience.situations_heading }}</h2>
+      </div>
+      <div class="row__body">
+        <ul class="checks checks--2">
+          {% for item in audience.situations %}
+          <li>{{ icon('check') }}<span>{{ item }}</span></li>
+          {% endfor %}
+        </ul>
+      </div>
+    </section>
+
+    <section class="row" aria-labelledby="help-title">
+      <div class="row__head">
+        <h2 id="help-title">How we help</h2>
+        <p>Each part links to the service that covers it.</p>
+      </div>
+      <div class="row__body">
+        <ul class="helps">
+          {% for h in audience.helps %}
+          {% set svc = audience_services|selectattr('slug', 'equalto', h.service)|first %}
+          <li class="help">
+            <span class="help__icon">{{ icon(svc.icon) }}</span>
+            <h3>{{ h.title }}</h3>
+            <p>{{ h.text }}</p>
+            <a class="link-arrow" href="{{ url(svc.path) }}">{{ svc.name }}</a>
+          </li>
+          {% endfor %}
+        </ul>
+      </div>
+    </section>
+
+    <section class="row" aria-labelledby="facts-title">
+      <div class="row__head">
+        <h2 id="facts-title">{{ audience.facts_heading }}</h2>
+        <p><a class="link-arrow" href="{{ url(audience.facts_source.path) }}">{{ audience.facts_source.label }}</a></p>
+      </div>
+      <div class="row__body">
+        <dl class="facts">
+          {% for f in audience.facts %}
+          <div class="fact"><dt>{{ f.label }}</dt><dd>{{ f.text }}</dd></div>
+          {% endfor %}
+        </dl>
+      </div>
+    </section>
+
+    <section class="row" aria-label="Client reviews">
+      <div class="row__head">
+        <h2>What clients say</h2>
+        <p><a class="link-arrow" href="{{ url('/reviews/') }}">Read all reviews</a></p>
+      </div>
+      <div class="row__body stack-lg">
+        {{ pull_quote(audience.review_obj) }}
+        {% if audience.second_review_obj %}
+        {{ pull_quote(audience.second_review_obj) }}
+        {% endif %}
+      </div>
+    </section>
+
+    <section class="row" aria-labelledby="faq-title">
+      <div class="row__head">
+        <h2 id="faq-title">Questions</h2>
+      </div>
+      <div class="row__body">
+        {{ faq_list(audience.faqs) }}
+      </div>
+    </section>
+
+    <section class="row" aria-labelledby="guides-title">
+      <div class="row__head">
+        <h2 id="guides-title">Guides to read next</h2>
+        <p><a class="link-arrow" href="{{ url('/tools/document-checklist/') }}">Build your document checklist</a></p>
+      </div>
+      <div class="row__body">
+        <ul class="guide-minis">
+          {% for g in audience_guides %}
+          <li>{{ guide_mini(g) }}</li>
+          {% endfor %}
+        </ul>
+      </div>
+    </section>
+  </div>
+</div>
+
+{{ consult(audience.cta_heading, preset=page.preset) }}
+{% endblock %}

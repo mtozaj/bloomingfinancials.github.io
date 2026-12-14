@@ -1,0 +1,20 @@
+{% extends 'base.html' %}
+{% from 'partials/macros.html' import crumbs as crumbs_nav, cta_band with context %}
+
+{% block main %}
+<header class="phero phero--plain">
+  <div class="wrap wrap--narrow phero__inner">
+    {{ crumbs_nav(crumbs) }}
+    <h1>{{ legal_name }}</h1>
+  </div>
+</header>
+<div class="section">
+  <div class="wrap wrap--narrow prose prose--legal">
+    {{ legal_body }}
+    {% if legal_key == 'privacy' %}
+    <p><button type="button" class="btn btn--outline btn--sm" data-privacy-reset>Reset cookie preferences</button></p>
+    {% endif %}
+  </div>
+</div>
+{{ cta_band('Questions about this page?', 'Call or email us and we will be glad to help.') }}
+{% endblock %}

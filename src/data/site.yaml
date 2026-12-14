@@ -1,0 +1,62 @@
+name: Blooming Financial
+description: "Blooming Financial provides bookkeeping, tax preparation, payroll, tax planning, and business consulting services for individuals and small businesses across California."
+# Homepage title
+home_title: "California Tax Preparation, Bookkeeping & Payroll | Blooming Financial"
+
+phone_display: "(408) 365-4671"
+phone_e164: "+14083654671"
+phone_e164_dashed: "+1-408-365-4671"
+email: info@bloomingfinancials.com
+portal: https://portal.bloomingfinancials.com
+instagram: https://www.instagram.com/bloomingfinancial/
+instagram_handle: "@bloomingfinancial"
+yelp: https://www.yelp.com/biz/blooming-financial-cupertino
+google_maps: https://maps.app.goo.gl/M9mnPVoVzsPRMNb89
+
+hours:
+  - {days: "Monday to Friday", short: "Mon–Fri", time: "8am–7pm"}
+  - {days: "Saturday", short: "Sat", time: "8am–4pm"}
+  - {days: "Sunday", short: "Sun", time: "Closed"}
+
+forms:
+  consultation: https://formspree.io/f/xjkwzerg
+  contact: https://formspree.io/f/mrbqvadb
+
+credentials:
+  - {icon: badge-check, line1: "CTEC Registered", line2: "Tax Preparer"}
+  - {icon: file-check-2, line1: "Authorized IRS", line2: "e-file Provider"}
+  - {icon: lock, line1: "Secure client", line2: "portal"}
+
+# The five steps every engagement follows (services hub wording).
+steps_short:
+  - Free consultation
+  - Clear next steps and pricing
+  - Secure document collection
+  - Preparation, review, or setup
+  - Review and final steps
+
+menu_groups:
+  - id: taxes
+    label: Taxes
+  - id: operations
+    label: Books, payroll and advice
+
+why:
+  - icon: messages-square
+    title: You will understand your own numbers
+    text: "We walk you through your return so you know why you owe tax or expect a refund."
+  - icon: receipt
+    title: Clear pricing before work begins
+    text: "During the consultation, we review your situation and provide clear pricing before work begins."
+  - icon: landmark
+    title: Federal and California, together
+    text: "We explain when California treats an item differently from the IRS and how that affects your return."
+  - icon: file-stack
+    title: One team for taxes, books and payroll
+    text: "If you use us for both, the people preparing your return can follow up directly with the team keeping your books."
+  - icon: laptop
+    title: A secure remote process
+    text: "We work with clients across California through secure document upload, video calls, and email."
+  - icon: calendar-days
+    title: Support throughout the year
+    text: "Quarterly estimates, withholding reviews, and year-end projections keep you ahead of federal and California deadlines."

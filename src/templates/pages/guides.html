@@ -1,0 +1,60 @@
+{% extends 'base.html' %}
+{% from 'partials/macros.html' import page_hero, consult, guide_card with context %}
+
+{% block main %}
+{{ page_hero('Resources', 'California tax guides for individuals and small businesses', 'See how federal and California rules affect your paycheck, stock sales and business expenses. Each guide links to official sources.', crumbs, actions=false) }}
+
+<section class="section" aria-labelledby="list-title">
+  <div class="wrap">
+    <h2 id="list-title" class="sr-only">All guides</h2>
+    <div class="guides-bar">
+      <form id="blogSearchForm" class="search" role="search">
+        <label for="blogSearch" class="sr-only">Search guides</label>
+        {{ icon('search') }}
+        <input id="blogSearch" type="search" placeholder="Search guides" autocomplete="off">
+      </form>
+      <div class="filters" id="blogFilters" role="group" aria-label="Filter guides">
+        <button type="button" class="filter is-on" aria-pressed="true" data-cat="all">All</button>
+        <button type="button" class="filter" aria-pressed="false" data-cat="individual">Individuals</button>
+        <button type="button" class="filter" aria-pressed="false" data-cat="business">Business</button>
+      </div>
+    </div>
+    <p id="blogSearchCount" class="guides-count" aria-live="polite" hidden></p>
+    <div class="grid-3 guides-grid" id="postGrid">
+      {% for g in featured_guides %}
+      {{ guide_card(g, 'h3') }}
+      {% endfor %}
+    </div>
+    <div id="noResults" class="guides-empty" hidden>
+      <p><strong>No guides match that search.</strong> Try a different keyword, or ask us directly.</p>
+      <a class="btn btn--outline" href="#consultation">Request a free consultation</a>
+    </div>
+    <p class="guides-note">These guides are general education, not advice for your specific situation. Tax years and figures are stated in each article.</p>
+  </div>
+</section>
+
+<section class="section bg-mist" aria-labelledby="tools-title">
+  <div class="wrap">
+    <div class="intro">
+      <p class="eyebrow">Free tools</p>
+      <h2 id="tools-title">Two tools that save a phone call.</h2>
+    </div>
+    <div class="grid-2">
+      <a class="tool-card" href="{{ url('/tools/tax-calendar/') }}">
+        <span class="tool-card__icon">{{ icon('calendar-days') }}</span>
+        <h3>Tax calendar</h3>
+        <p>Federal and California dates for individuals, the self-employed, business owners and employers, with the next calendar date highlighted.</p>
+        <span class="link-arrow">Open the calendar</span>
+      </a>
+      <a class="tool-card" href="{{ url('/tools/document-checklist/') }}">
+        <span class="tool-card__icon">{{ icon('list-checks') }}</span>
+        <h3>Document checklist</h3>
+        <p>Tick what applies to you and get a personalized list of what to gather before your return is prepared.</p>
+        <span class="link-arrow">Build your checklist</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+{{ consult('Have a question a guide did not answer?', "Request a free consultation and we'll walk through your situation and next steps.") }}
+{% endblock %}

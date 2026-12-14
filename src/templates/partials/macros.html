@@ -1,0 +1,294 @@
+{#- Shared building blocks. Import with context so url() and cta_href resolve:
+    {% from 'partials/macros.html' import intake, consult with context %} -#}
+
+{% macro stars() -%}
+<span class="stars" role="img" aria-label="5 out of 5 stars">{% for i in range(5) %}{{ icon('star') }}{% endfor %}</span>
+{%- endmacro %}
+
+{% macro crumbs(items) %}
+<nav class="crumbs" aria-label="Breadcrumb">
+  <ol>
+    {% for name, path in items %}
+    {% if loop.last %}
+    <li aria-current="page">{{ name }}</li>
+    {% else %}
+    <li><a href="{{ url(path) }}">{{ name }}</a></li>
+    {% endif %}
+    {% endfor %}
+  </ol>
+</nav>
+{% endmacro %}
+
+{% macro creds() %}
+<ul class="creds">
+  {% for c in site.credentials %}
+  <li class="cred"><span class="cred__seal">{{ icon(c.icon) }}</span><span class="cred__text">{{ c.line1 }}<br>{{ c.line2 }}</span></li>
+  {% endfor %}
+</ul>
+{% endmacro %}
+
+{#- The guided consultation request. One per page. -#}
+{% macro intake(preset={}, heading='Request a free consultation') %}
+<div class="intake-shell" id="consultation" data-intake-shell>
+  <div id="formContainer">
+    <div class="intake-head">
+      <p class="eyebrow">Free 30-minute consultation</p>
+      <h2 id="consultHeading" class="intake-title">{{ heading }}</h2>
+      <p class="intake-sub">Answer a few questions and we’ll contact you to schedule a call.</p>
+      {% if not forms_live %}<p class="form-preview">Preview only. This form won’t send a request.</p>{% endif %}
+      {% if page.path in ['/services/', '/services/irs-ftb-notice-support/', '/who-we-help/behind-on-taxes/'] %}
+      <p class="intake-sub"{% if page.path != '/services/irs-ftb-notice-support/' %} data-notice-call hidden{% endif %}>If a response is due soon, <a href="tel:{{ site.phone_e164 }}">call {{ site.phone_display }}</a>.</p>
+      {% endif %}
+      <ol class="intake-progress" data-intake-progress aria-label="Request stages" hidden>
+        <li data-intake-phase="1" class="is-reached" aria-current="step">1. Request</li>
+        <li data-intake-phase="2">2. Details</li>
+        <li data-intake-phase="3">3. Contact</li>
+      </ol>
+    </div>
+    <p class="sr-only" aria-live="polite" data-intake-status></p>
+    <form id="consultationForm" class="intake-form"{% if forms_live %} action="{{ site.forms.consultation }}" method="POST"{% else %} data-preview method="dialog"{% endif %} data-preset-client="{{ preset.client_type|default('') }}" data-preset-service="{{ preset.service|default('') }}"{% if preset.flow|default('') == 'catchup' %} data-catchup{% endif %}>
+      {#- Short native fallback, replaced only after intake.js initializes. -#}
+      <div data-intake-fallback class="intake-fallback">
+        <div>
+          <label for="intakeClient" class="intake-label">Who needs assistance?</label>
+          <select id="intakeClient" name="Client type" class="intake-input" required>
+            <option value="">Select an option</option>
+            <option>Individual or household</option>
+            <option>Business</option>
+            <option>Individual and business</option>
+            <option>Not sure</option>
+          </select>
+        </div>
+        <div>
+          {% if preset.flow|default('') == 'catchup' %}
+          <label for="intakeService" class="intake-label">What do you need help with?</label>
+          <select id="intakeService" name="Service" class="intake-input" required>
+            <option value="">Select an option</option>
+            <option>File a missing return</option>
+            <option>Respond to a notice</option>
+            <option value="File a missing return and respond to a notice">Both</option>
+            <option>I’m not sure</option>
+          </select>
+          {% else %}
+          <label for="intakeService" class="intake-label">Which service would you like to discuss?</label>
+          <select id="intakeService" name="Service" class="intake-input" required>
+            <option value="">Select a service</option>
+            <option>Tax preparation</option>
+            <option>Amend a filed return</option>
+            <option>Bookkeeping</option>
+            <option>Payroll</option>
+            <option>Tax planning</option>
+            <option>IRS or state tax notice</option>
+            <option>Business consulting</option>
+            <option>Something else / Not sure</option>
+          </select>
+          {% endif %}
+        </div>
+      </div>
+      <div data-intake-history></div>
+      <div data-intake-question></div>
+      <div data-intake-contact class="intake-question">
+        <h3 id="intakeContactHeading" class="intake-question-title" tabindex="-1">How can we reach you?</h3>
+        <p class="intake-helper">We’ll use these details to arrange your call. All three fields are required.</p>
+        <div class="intake-fields">
+          <div>
+            <label for="name" class="intake-label">Full name</label>
+            <input type="text" id="name" name="name" autocomplete="name" maxlength="150" class="intake-input" aria-describedby="nameError" required>
+            <p id="nameError" class="intake-field-error" aria-live="polite" hidden><span class="intake-error-icon" aria-hidden="true">!</span><span data-field-error-text></span></p>
+          </div>
+          <div>
+            <label for="email" class="intake-label">Email address</label>
+            <input type="email" id="email" name="email" autocomplete="email" maxlength="254" class="intake-input" aria-describedby="emailError" required>
+            <p id="emailError" class="intake-field-error" aria-live="polite" hidden><span class="intake-error-icon" aria-hidden="true">!</span><span data-field-error-text></span></p>
+          </div>
+          <div>
+            <label for="phone" class="intake-label">Phone number</label>
+            <input type="tel" id="phone" name="phone" autocomplete="tel" maxlength="40" class="intake-input" aria-describedby="phoneError" required>
+            <p id="phoneError" class="intake-field-error" aria-live="polite" hidden><span class="intake-error-icon" aria-hidden="true">!</span><span data-field-error-text></span></p>
+          </div>
+        </div>
+        <details class="intake-details">
+          <summary>Add details or another service <span>(optional)</span></summary>
+          <label for="intakeNotes" class="intake-label">Anything else you would like us to know?</label>
+          <textarea id="intakeNotes" name="notes" rows="3" maxlength="3000" class="intake-input" placeholder="Other services, a deadline, or a question."></textarea>
+        </details>
+        <div id="intakeError" class="intake-error" role="alert" tabindex="-1" hidden>
+          <p data-intake-error-text></p>
+          <p><a href="tel:{{ site.phone_e164 }}">Call {{ site.phone_display }}</a> or email <a href="mailto:{{ site.email }}">{{ site.email }}</a>.</p>
+        </div>
+        <button type="submit" id="submitBtn" class="intake-primary">Request a free consultation</button>
+        <p class="intake-note">{{ icon('lock') }}<span>Please leave tax documents and sensitive numbers for our secure client portal. See our <a href="{{ url('/privacy/') }}">Privacy Policy</a>.</span></p>
+      </div>
+      <input type="hidden" name="_subject" value="New consultation request from website">
+      <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" class="intake-trap" aria-hidden="true">
+    </form>
+  </div>
+  <div id="thank-you" class="intake-thanks" hidden>
+    <div class="intake-thanks__mark" aria-hidden="true">{{ icon('check') }}</div>
+    <h2 id="thankYouHeading" class="intake-title" tabindex="-1">Thank you for your inquiry.</h2>
+    <p>{% if forms_live %}We’ve received your request. We’ll contact you to arrange your consultation.{% else %}Here’s what happens after a live request.{% endif %}</p>
+    <p class="intake-thanks__preview" data-intake-preview-note hidden>This is a preview of the website, so nothing was sent.</p>
+    <ol class="intake-next">
+      <li><strong>We contact you</strong> to arrange your free 30-minute consultation.</li>
+      <li><strong>We explain what's needed</strong>, what documents to gather, and how pricing will be determined.</li>
+      <li><strong>You upload documents</strong> through the secure portal when you are ready to begin.</li>
+    </ol>
+    <button type="button" id="intakeReset" class="intake-text-button">Submit another request</button>
+  </div>
+</div>
+{% endmacro %}
+
+{#- The closing section on most pages: reassurance on the left, the request form on the right. -#}
+{% macro consult(heading='Ready to get started?', text="Tell us a little about your situation. We’ll follow up to arrange a call.", preset={}, form_heading='Request a free consultation') %}
+<section class="consult bg-navy"{% if page.path == '/' %} id="contact"{% endif %} aria-labelledby="consult-title">
+  <div class="wrap consult__inner">
+    <div class="consult__copy">
+      <p class="eyebrow eyebrow--light">Next step</p>
+      <h2 id="consult-title">{{ heading }}</h2>
+      <p class="consult__lead">{{ text }}</p>
+      <ul class="consult__points">
+        <li>{{ icon('check') }}<span>A free 30-minute consultation</span></li>
+        <li>{{ icon('check') }}<span>Clear pricing before work begins</span></li>
+        <li>{{ icon('check') }}<span>No documents or sensitive numbers needed to ask</span></li>
+      </ul>
+      <dl class="consult__contact">
+        <div><dt>Call</dt><dd><a href="tel:{{ site.phone_e164 }}">{{ site.phone_display }}</a></dd></div>
+        <div><dt>Email</dt><dd><a href="mailto:{{ site.email }}">{{ site.email }}</a></dd></div>
+        <div><dt>Hours</dt><dd>Mon–Fri 8am–7pm · Sat 8am–4pm PT</dd></div>
+      </dl>
+    </div>
+    <div class="consult__form">
+      {{ intake(preset, heading=form_heading) }}
+    </div>
+  </div>
+</section>
+{% endmacro %}
+
+{#- A short closing band for pages that do not carry the form. -#}
+{% macro cta_band(heading, text) %}
+<section class="cta-band bg-navy">
+  <div class="wrap cta-band__inner">
+    <div>
+      <h2>{{ heading }}</h2>
+      <p>{{ text }}</p>
+    </div>
+    <div class="cta-band__actions">
+      <a class="btn btn--gold btn--lg" href="{{ cta_href }}">Request a free consultation</a>
+      <a class="btn btn--ghost-light btn--lg" href="tel:{{ site.phone_e164 }}">{{ icon('phone') }}Call {{ site.phone_display }}</a>
+    </div>
+  </div>
+</section>
+{% endmacro %}
+
+{% macro review_card(r, cls='') %}
+<figure class="review {{ cls }}" data-kind="{{ r.kind }}">
+  {{ stars() }}
+  <blockquote><p>“{{ r.quote }}”</p></blockquote>
+  <figcaption>
+    <span class="review__name">{{ r.name }}</span>
+    <span class="review__meta">{{ r.role }}, {{ r.place }}</span>
+    <span class="review__source">{{ r.source }} review</span>
+  </figcaption>
+</figure>
+{% endmacro %}
+
+{#- One client's words set large, for inner pages. -#}
+{% macro pull_quote(r, text='') %}
+<figure class="pullquote">
+  <blockquote><p>“{{ text or r.highlight }}”</p></blockquote>
+  <figcaption>{{ stars() }}<span><strong>{{ r.name }}</strong>, {{ r.role }}, {{ r.place }}</span><span class="review__source">{{ r.source }} review</span></figcaption>
+</figure>
+{% endmacro %}
+
+{% macro faq_list(faqs) %}
+<div class="faqs">
+  {% for f in faqs %}
+  <details class="faq">
+    <summary><span>{{ f.q }}</span>{{ icon('plus') }}</summary>
+    <div class="faq__a">
+      {% for p in f.a %}
+      <p>{{ p }}</p>
+      {% endfor %}
+    </div>
+  </details>
+  {% endfor %}
+</div>
+{% endmacro %}
+
+{% macro steps(items, cls='') %}
+<ol class="steps {{ cls }}">
+  {% for s in items %}
+  <li class="step">
+    <span class="step__n" aria-hidden="true">{{ loop.index }}</span>
+    <div class="step__body">
+      <h3>{{ s.title }}</h3>
+      <p>{{ s.text }}</p>
+    </div>
+  </li>
+  {% endfor %}
+</ol>
+{% endmacro %}
+
+{% macro guide_card(g, heading='h3') %}
+<article class="guide-card" data-cat="{{ g.cat }}"{% if page.path == '/blogs/' %} data-topics="{{ g.search }}"{% endif %}>
+  <a class="guide-card__media" href="{{ url(g.path) }}" tabindex="-1" aria-hidden="true">
+    <img src="{{ url(g.image_path) }}" alt="" width="1536" height="1024" loading="lazy" decoding="async">
+  </a>
+  <div class="guide-card__body">
+    <p class="guide-card__meta"><span>{{ g.topic }}</span><span aria-hidden="true">·</span><time datetime="{{ g.date_iso }}">{{ g.date_label }}</time></p>
+    <{{ heading }} class="guide-card__title"><a href="{{ url(g.path) }}">{{ g.title }}</a></{{ heading }}>
+    <p class="guide-card__text">{{ g.excerpt }}</p>
+    <p class="guide-card__foot">{{ g.read_time }}</p>
+  </div>
+</article>
+{% endmacro %}
+
+{#- A compact guide link: small picture, topic, title. -#}
+{% macro guide_mini(g) %}
+<a class="guide-mini" href="{{ url(g.path) }}">
+  <img src="{{ url(g.image_path) }}" alt="" width="1536" height="1024" loading="lazy" decoding="async">
+  <span><span class="guide-mini__meta">{{ g.topic }}</span><span class="guide-mini__title">{{ g.title }}</span><span class="guide-mini__foot">{{ g.read_time }}</span></span>
+</a>
+{% endmacro %}
+
+{% macro service_row(s) %}
+<a class="svc" href="{{ url(s.path) }}">
+  <span class="svc__icon">{{ icon(s.icon) }}</span>
+  <span class="svc__body">
+    <span class="svc__name">{{ s.name }}</span>
+    <span class="svc__text">{{ s.short }}</span>
+  </span>
+  
+</a>
+{% endmacro %}
+
+{#- Inner page opener. -#}
+{% macro page_hero(eyebrow, title, lead, items, actions=true, note='') %}
+{% set photo = photographs.get(page.path) %}
+<header class="phero phero--art{% if not actions %} phero--compact{% endif %}">
+  <div class="wrap phero__layout">
+    <div class="phero__inner">
+    {{ crumbs(items) }}
+    <p class="eyebrow">{{ eyebrow }}</p>
+    <h1>{{ title }}</h1>
+    <p class="lead">{{ lead }}</p>
+    {% if actions %}
+    <div class="phero__actions">
+      <a class="btn btn--primary btn--lg" href="{{ cta_href }}">Request a free consultation</a>
+      <a class="btn btn--outline btn--lg" href="tel:{{ site.phone_e164 }}">{{ icon('phone') }}Call {{ site.phone_display }}</a>
+    </div>
+    <p class="phero__proof">{{ stars() }}<span>{% if page.path == '/reviews/' %}Reviews from Google and Yelp{% else %}<a href="{{ url('/reviews/') }}">5-star reviews on Google and Yelp</a>{% endif %}</span></p>
+    {% endif %}
+    {% if note %}<p class="phero__note">{{ note }}</p>{% endif %}
+    </div>
+    {% if photo %}
+    <div class="spot" aria-hidden="true">
+      <picture>
+        <source media="(max-width: 899px)" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==">
+        <img alt="" src="{{ url(photo ~ '-384.webp') }}" srcset="{{ url(photo ~ '-384.webp') }} 384w, {{ url(photo ~ '-768.webp') }} 768w" sizes="(max-width:1199px) 32vw, 384px" width="384" height="288" decoding="async">
+      </picture>
+    </div>
+    {% endif %}
+  </div>
+</header>
+{% endmacro %}

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-labelledby="cover">
+<title id="cover">2026 tax documents</title>
+<rect width="600" height="400" fill="#afe1f7"/>
+<g stroke-linejoin="round" stroke-linecap="round">
+<path fill="#164d91" d="M112 145q0-17 17-17h97q10 0 17 8l20 21h182q18 0 18 18v139q0 16-16 16H128q-16 0-16-16z"/>
+<g transform="rotate(-7 236 147)" font-family="Arial, Helvetica, sans-serif">
+<rect x="149" y="59" width="166" height="216" rx="9" fill="#fff" stroke="#14508f" stroke-width="6"/>
+<text x="170" y="107" font-weight="700" font-size="36" fill="#0a3d78">W-2</text>
+<path d="M171 128h122m-122 21h122m-122 21h80" stroke="#70aadb" stroke-width="6"/>
+<rect x="265" y="82" width="28" height="23" rx="4" fill="#c8e9fd"/>
+</g>
+<g transform="rotate(7 372 148)" font-family="Arial, Helvetica, sans-serif">
+<rect x="285" y="66" width="165" height="221" rx="9" fill="white" stroke="#14508f" stroke-width="6"/>
+<text x="306" y="112" font-weight="700" font-size="36" fill="#0a3d78">1099</text>
+<path d="M307 133h120m-120 21h76m-76 21h120" stroke="#70aadb" stroke-width="6"/>
+</g>
+<path d="M108 212q-2-17 15-17h104q10 0 19-9l14-13q8-8 19-8h185q18 0 16 18l-18 133q-2 17-20 17H140q-16 0-18-16Z" fill="#276fb8"/>
+<path fill="#3986ce" d="M108 212q-2-17 15-17h104q10 0 19-9l14-13q8-8 19-8h185q18 0 16 18l-17 125q-2 16-18 16H140q-16 0-18-16Z"/>
+<text x="280" y="281" text-anchor="middle" font-size="84" font-weight="700" font-family="Arial, Helvetica, sans-serif" fill="white">2026</text>
+<circle cx="449" cy="290" r="60" fill="#e89d0a"/>
+<circle cx="449" cy="285" r="59" fill="#ffce42"/>
+<path d="m422 286 18 18 36-41" stroke="#113f73" stroke-width="13" fill="none"/>
+</g></svg>

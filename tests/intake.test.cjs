@@ -4,14 +4,19 @@ const fs = require('node:fs');
 const path = require('node:path');
 const { JSDOM } = require('jsdom');
 
+// These are the consultation-form checks from the current site, run against
+// the pages this project builds, plus checks for what is new here: page
+// presets, preset links, and builds whose forms only simulate a submission.
+// Run `python3 build.py && python3 build.py --staging` first (npm test does).
 const root = path.resolve(__dirname, '..');
-const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
-const script = fs.readFileSync(path.join(root, 'assets/intake.js'), 'utf8');
+const read = rel => fs.readFileSync(path.join(root, rel), 'utf8');
+const html = read('dist/index.html');
+const script = read('src/assets/js/intake.js');
 const settle = () => new Promise(resolve => setImmediate(resolve));
 
 function setup(t, options = {}) {
   // No external resources or real requests are loaded by this harness.
-  const dom = new JSDOM(html, { runScripts: 'outside-only', url: 'https://www.bloomingfinancials.com/' });
+  const dom = new JSDOM(options.html || html, { runScripts: 'outside-only', url: 'https://www.bloomingfinancials.com/' });
   t.after(() => dom.window.close());
   const w = dom.window;
   const d = w.document;
@@ -253,7 +258,7 @@ test('successful payload includes honeypot and notes, while analytics excludes p
   assert.equal(f.events.filter(e => e.type === 'event' && e.params.step === 2).length, 1);
   assert.equal(f.events.filter(e => e.type === 'event' && e.params.step === 3).length, 1);
   const lead = f.events.find(e => e.type === 'lead');
-  assert.equal(lead.params.services, 'tax_individual,tax_business');
+  assert.equal(Object.keys(lead.params).length, 0, 'never send service or client type to trackers');
   assert.doesNotMatch(JSON.stringify(f.events), /example@example.com|Example Visitor|private detail|trap/);
   f.d.getElementById('intakeReset').click();
   assert.equal(f.form.elements.name.value, '');
@@ -285,4 +290,127 @@ test('native fallback remains a usable short POST form without JavaScript', t =>
   assert.equal(f.form.elements.email.required, true);
   assert.equal(f.form.elements.phone.required, true);
   assert.equal(f.form.querySelectorAll('select').length, 2);
+});
+
+// ---------------------------------------------------------------- new here
+
+test('a service page starts the request at that service', async t => {
+  const f = setup(t, { html: read('dist/services/payroll/index.html') });
+  const answered = Array.from(f.form.querySelectorAll('.intake-summary-value'), node => node.textContent);
+  assert.deepEqual(answered, ['Business', 'Payroll']);
+  assert.match(f.active().textContent, /What do you need help with/);
+  assert.equal(f.events.length, 0, 'a stage reached by a page preset is not reported as a visitor step');
+  f.choose('setup'); f.validContact(); f.submit(); await settle();
+  assert.equal(f.requests[0].fields['Payroll needs'], 'Set up payroll');
+  assert.equal(f.requests[0].fields['Client type'], 'Business');
+});
+
+test('a service-only preset waits for the client type, then applies if it fits', t => {
+  const f = setup(t, { html: read('dist/services/irs-ftb-notice-support/index.html') });
+  assert.match(f.active().textContent, /Who needs assistance/);
+  f.choose('individual');
+  assert.match(f.active().textContent, /Who sent the notice/);
+  assert.doesNotMatch(f.active().textContent, /California EDD/);
+});
+
+test('a preset can always be changed by the visitor', t => {
+  const f = setup(t, { html: read('dist/services/bookkeeping/index.html') });
+  f.change('client_type'); f.choose('individual');
+  assert.match(f.active().textContent, /Which service would you like to discuss/);
+  assert.doesNotMatch(f.active().textContent, /Bookkeeping/);
+});
+
+test('a link with a preset fills in the request and can be replaced by another', t => {
+  const f = setup(t);
+  const click = preset => {
+    const link = f.d.createElement('a');
+    link.setAttribute('data-intake-preset', JSON.stringify(preset));
+    f.d.body.appendChild(link);
+    link.dispatchEvent(new f.w.MouseEvent('click', { bubbles: true }));
+  };
+  click({ client_type: 'business', service: 'payroll' });
+  assert.match(f.active().textContent, /What do you need help with/);
+  click({ client_type: 'individual', service: 'tax' });
+  assert.match(f.active().textContent, /Which tax year/);
+  click({ client_type: 'individual', service: 'payroll' });
+  assert.match(f.active().textContent, /Which service would you like to discuss/, 'a service that does not fit the client type is ignored');
+});
+
+test('the payload names the page the request came from', async t => {
+  const f = setup(t);
+  f.choose('unsure'); f.validContact(); f.submit(); await settle();
+  assert.match(f.requests[0].fields.Page, /Blooming Financial/);
+});
+
+test('a staging build never sends a request or records a lead', async t => {
+  const f = setup(t, { html: read('staging/index.html') });
+  f.w.setTimeout = fn => { fn(); return 0; };
+  f.choose('unsure'); f.validContact(); f.submit(); await settle(); await settle();
+  assert.equal(f.requests.length, 0);
+  assert.equal(f.d.getElementById('thank-you').hidden, false);
+  assert.equal(f.form.closest('[data-intake-shell]').querySelector('[data-intake-preview-note]').hidden, false);
+  assert.equal(f.events.filter(e => e.type === 'lead').length, 0);
+});
+
+const behindPage = read('dist/who-we-help/behind-on-taxes/index.html');
+const behind = t => setup(t, { html: behindPage, date: '2026-12-13T18:00:00Z' });
+
+for (const [client, service, details, urgent] of [
+  ['individual', 'tax', ['years'], false],
+  ['business', 'notice', ['edd', '2_weeks'], true],
+  ['individual', 'notice', ['ftb', 'later'], false],
+  ['both', 'both', ['years', 'irs', 'passed'], true],
+  ['business', 'both', ['years', 'ftb', '2_weeks'], true],
+  ['unsure', 'unsure', [], false],
+  ['individual', 'unsure', [], false]
+]) {
+  test('Behind on taxes, ' + [client, service, details.at(-1)].join(' / '), async t => {
+    const f = behind(t);
+    f.choose(client);
+    assert.equal(f.active().querySelector('legend').textContent, 'What do you need help with?');
+    assert.deepEqual([...f.active().querySelectorAll('button')].map(b=>b.dataset.intakeValue), ['tax','notice','both','unsure']);
+    f.choose(service);
+    for (const detail of details) {
+      if (detail === 'years') {
+        assert.doesNotMatch(f.active().textContent, /2026|notice/i);
+        f.check('2025'); f.check('2024'); f.active().querySelector('button').click();
+      } else f.choose(detail);
+    }
+    assert.equal(f.form.querySelector('[data-intake-contact]').hidden, false);
+    f.validContact(); f.submit(); await settle();
+    assert.equal(f.requests.length, 1);
+    const data = f.requests[0].fields;
+    assert.equal(data['Tax years'], details.includes('years') ? '2025, 2024' : undefined);
+    const hasNotice = ['notice','both'].includes(service);
+    assert.equal(f.d.querySelector('[data-notice-call]').hidden, !hasNotice);
+    assert.equal('Notice agency' in data, hasNotice);
+    assert.equal('Notice deadline' in data, hasNotice);
+    assert.equal(data._subject.startsWith('URGENT notice:'), urgent);
+    if (service === 'both') assert.match(data.Service, /missing return and respond to a notice/i);
+  });
+}
+
+test('Behind on taxes drops old notice details and urgency after a visitor changes their request', async t => {
+  const f = behind(t);
+  f.choose('individual'); f.choose('both'); f.years(); f.choose('irs'); f.choose('passed');
+  assert.equal(f.d.querySelector('[data-notice-call]').hidden, false);
+  f.change('service'); f.choose('tax');
+  assert.equal(f.d.querySelector('[data-notice-call]').hidden, true);
+  f.check('earlier'); f.active().querySelector('button').click();
+  f.validContact(); f.submit(); await settle();
+  const data = f.requests[0].fields;
+  assert.equal(data['Tax years'], '2023 or earlier');
+  assert.doesNotMatch(data.Summary, /notice|agency|deadline|2025/i);
+  assert.doesNotMatch(data._subject, /URGENT/);
+});
+
+test('Behind on taxes drops years on switching to a notice alone and accepts unknown deadline', async t => {
+  const f = behind(t);
+  f.choose('individual'); f.choose('tax'); f.years();
+  f.change('service'); f.choose('notice'); f.choose('unsure'); f.choose('unsure');
+  f.validContact(); f.submit(); await settle();
+  const data = f.requests[0].fields;
+  assert.equal(data['Tax years'], undefined);
+  assert.equal(data['Notice deadline'], 'Not sure');
+  assert.doesNotMatch(data._subject, /URGENT/);
 });

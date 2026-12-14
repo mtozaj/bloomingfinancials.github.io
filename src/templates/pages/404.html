@@ -1,0 +1,32 @@
+{% extends 'base.html' %}
+{% from 'partials/macros.html' import cta_band with context %}
+
+{% block main %}
+<section class="phero notfound">
+  <div class="wrap phero__inner">
+    <p class="eyebrow">Error 404</p>
+    <h1>We can't find that page.</h1>
+    <p class="lead">The link may be out of date, or the address may have a typo. These links will help you find what you need.</p>
+    <div class="phero__actions">
+      <a class="btn btn--primary btn--lg" href="{{ url('/') }}">Go to Homepage</a>
+      <a class="btn btn--outline btn--lg" href="{{ url('/consultation/') }}">Request a free consultation</a>
+    </div>
+  </div>
+</section>
+<section class="section" aria-labelledby="pop-title">
+  <div class="wrap">
+    <h2 id="pop-title">Popular pages</h2>
+    <ul class="notfound__links">
+      {% for s in services %}
+      <li><a href="{{ url(s.path) }}">{{ s.name }}</a></li>
+      {% endfor %}
+      <li><a href="{{ url('/services/') }}">All Services</a></li>
+      <li><a href="{{ url('/blogs/') }}">Tax guides</a></li>
+      <li><a href="{{ url('/tools/tax-calendar/') }}">Tax calendar</a></li>
+      <li><a href="{{ url('/pricing/') }}">Pricing</a></li>
+      <li><a href="{{ url('/contact/') }}">Contact</a></li>
+    </ul>
+    <p class="notfound__help">Still can't find it? Call <a href="tel:{{ site.phone_e164 }}">{{ site.phone_display }}</a> or email <a href="mailto:{{ site.email }}">{{ site.email }}</a>.</p>
+  </div>
+</section>
+{% endblock %}

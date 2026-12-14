@@ -1,0 +1,236 @@
+# "Who we help" pages. Every claim here is drawn from the service pages, FAQs
+# and guides on the current site. faq_refs point at existing questions as
+# [source, index] so the answers stay word for word (source is a service slug
+# or "hub" for the services overview page).
+
+- slug: tech-employees-rsus
+  nav: Tech employees with RSUs
+  icon: chart-no-axes-combined
+  title: "RSU and Stock Compensation Tax Help in California | Blooming Financial"
+  description: "Tax preparation and planning for Bay Area tech employees with RSUs, ESPP, stock options and stock sales: cost-basis reconciliation, withholding reviews and estimated payments."
+  eyebrow: For tech employees
+  h1: "Tax help for RSUs, stock options and stock sales"
+  lead: "We work with Bay Area tech employees regularly. We confirm the RSU income already on your W-2, reconcile your broker's cost basis, and plan your withholding so a large vest does not become a surprise balance."
+  card: "RSUs, ESPP, stock options and stock sales, with cost basis reconciled so you are not taxed twice."
+  situations_heading: This page is for you if
+  situations:
+    - RSUs vested this year and your W-2 looks larger than your salary
+    - "Your 1099-B shows a cost basis of $0, or a basis that does not match the vest value"
+    - Your tax software shows a big gain even though you sold right after vesting
+    - You owed more than expected after a year with large vests
+    - You moved into or out of California while your grants were vesting
+    - You have ESPP shares or stock options alongside your RSUs
+  helps:
+    - title: Cost-basis reconciliation
+      text: "Cost-basis on broker 1099-Bs often understates what you've already paid tax on. We reconcile the supplemental statement so you don't pay tax twice on the same dollar."
+      service: individual-tax-preparation
+    - title: Every sale reported correctly
+      text: "We confirm RSU income already on your W-2 and report short- and long-term gains correctly on Schedule D and Form 8949."
+      service: individual-tax-preparation
+    - title: Withholding and estimated payments
+      text: "Employers may use an optional 22% federal flat withholding method for eligible supplemental wages, which can be below your marginal tax rate. We project the full year and recommend withholding adjustments or estimated payments when needed."
+      service: tax-planning
+    - title: Multi-state and part-year returns
+      text: "We prepare federal, California, and other state returns for clients who moved during the year or work remotely across state lines."
+      service: individual-tax-preparation
+  facts_heading: RSUs in one minute
+  facts_source: {label: "From our guide: RSUs and Stock Sales Explained", path: "/blogs/rsus-stock-sales-explained.html"}
+  facts:
+    - label: At vesting
+      text: "For RSUs that deliver shares at vesting, the value at vesting is generally treated as wages and appears on your W-2."
+    - label: At selling
+      text: "You are taxed only on the change in value after vesting (capital gain or loss)."
+    - label: The most common problem
+      text: "Incorrect cost basis on your 1099-B can make it look like you had extra gains, which can lead to overpaying."
+  review: Evan S.
+  faq_refs: [[individual-tax-preparation, 0], [tax-planning, 1], [individual-tax-preparation, 1], [hub, 6]]
+  services: [individual-tax-preparation, tax-planning]
+  guides: [rsus-stock-sales-explained, w4-de4-withholding-guide-california, 2025-tax-law-changes]
+  preset: {client_type: individual, service: tax}
+  cta_heading: "Have RSUs or stock sales this year?"
+
+- slug: self-employed
+  nav: Self-employed and freelancers
+  icon: laptop
+  title: "Tax Help for Self-Employed Californians and Freelancers | Blooming Financial"
+  description: "Schedule C returns, quarterly estimated taxes, bookkeeping and 1099 support for self-employed professionals, freelancers and consultants across California."
+  eyebrow: For the self-employed
+  h1: "Taxes and bookkeeping for the self-employed"
+  lead: "Schedule C returns, quarterly estimated payments, and books that are ready when tax season arrives, for freelancers, consultants and 1099 contractors across California."
+  card: "Schedule C returns, quarterly estimates and tax-ready books for freelancers, consultants and 1099 contractors."
+  situations_heading: This page is for you if
+  situations:
+    - You are paid on a 1099-NEC or 1099-K and nothing is withheld
+    - You are not sure how much to set aside for quarterly estimated payments
+    - Your income and expenses live in bank statements, not in books
+    - You owed unexpectedly last year
+    - You are wondering whether an LLC or an S corporation election makes sense
+    - You pay contractors and need to issue 1099-NEC forms
+  helps:
+    - title: Your return, with the business included
+      text: "Schedule C for eligible sole-proprietor and disregarded LLC business activity, prepared together with your federal and California individual return."
+      service: business-tax-preparation
+    - title: Quarterly estimated taxes
+      text: "We calculate federal and California estimated payments, plan for self-employment tax, and re-check the projection late in the year."
+      service: tax-planning
+    - title: Catch-up and monthly bookkeeping
+      text: "We categorize transactions, reconcile accounts, and follow up on anything unclear, so year-end books arrive as a tax-ready package."
+      service: bookkeeping
+    - title: Entity questions, answered with your numbers
+      text: "Whether to form an LLC or elect S corp depends on profit, services performed by owners, and administrative costs. An S election does not guarantee overall tax savings."
+      service: business-consulting
+  facts_heading: Estimated taxes at a glance
+  facts_source: {label: "From our Tax Planning service", path: "/services/tax-planning/"}
+  facts:
+    - label: Federal
+      text: "Estimates are generally needed if you expect to owe at least $1,000 after withholding and refundable credits and will not meet a prepayment safe harbor."
+    - label: California
+      text: "California generally uses 30%, 40%, 0%, and 30% installments."
+    - label: Safe harbors
+      text: "A safe harbor can avoid an underpayment penalty while still leaving a balance due at filing."
+  review: Silas S.
+  faq_refs: [[tax-planning, 0], [tax-planning, 3], [business-tax-preparation, 2], [business-consulting, 0]]
+  services: [business-tax-preparation, tax-planning, bookkeeping, business-consulting]
+  guides: [startup-tax-deductions, llc-s-corp-c-corp-california, w4-de4-withholding-guide-california]
+  preset: {client_type: individual, service: tax}
+  cta_heading: "Self-employed? Let's take taxes off your plate."
+
+- slug: small-business-owners
+  nav: Small business owners
+  icon: store
+  title: "Tax, Bookkeeping and Payroll for California Small Business Owners | Blooming Financial"
+  description: "One coordinated team for LLC, partnership and S corporation returns, bookkeeping, payroll support and owner tax planning for California small businesses."
+  eyebrow: For small business owners
+  h1: "One team for your business taxes, books and payroll"
+  lead: "Federal and California business returns for sole proprietors, LLCs, partnerships, and S corporations, coordinated with your personal return, bookkeeping, and estimated taxes."
+  card: "LLC, partnership and S corporation returns coordinated with your books, payroll and personal return."
+  situations_heading: This page is for you if
+  situations:
+    - Your business return and your personal return are prepared separately and do not line up
+    - Your books are behind and tax season is close
+    - You run payroll, or need to start, and want it tied to the books
+    - You are an S-corp owner and unsure about reasonable compensation
+    - "You want the $800 California minimum tax and the LLC fee explained"
+    - You want reports you can actually use to run the business
+  helps:
+    - title: Business and personal returns, prepared together
+      text: "K-1s from pass-through entities flow directly to your personal return, and we prepare both together so the numbers line up and estimated taxes are planned correctly."
+      service: business-tax-preparation
+    - title: Books that roll into the return
+      text: "Because we also prepare your tax return, year-end books are delivered as a tax-ready package, with no separate hand-off to a different firm."
+      service: bookkeeping
+    - title: Payroll that ties out
+      text: "Payroll touches reasonable compensation, W-2s and 1099s, business deductions, and year-end reporting. We coordinate it with your bookkeeping and tax return so nothing falls through the cracks."
+      service: payroll
+    - title: A clearer picture of the business
+      text: "Budgeting and cash-flow review, profitability review, and year-end tax readiness for owners planning their next year."
+      service: business-consulting
+  facts_heading: California business taxes at a glance
+  facts_source: {label: "From our Business Tax Preparation service", path: "/services/business-tax-preparation/"}
+  facts:
+    - label: LLCs
+      text: "We review the applicable $800 annual LLC tax or corporate minimum tax, first-year exceptions, and the separate LLC fee beginning at $250,000 of California-attributable total income."
+    - label: S corporations
+      text: "The general 1.5% California tax is subject to an $800 minimum where applicable; the minimum is not added on top of the percentage tax."
+    - label: Owner pay
+      text: "An S-corp shareholder who performs services must receive reasonable compensation before non-wage distributions for that work."
+  review: Mahmoud T.
+  faq_refs: [[business-tax-preparation, 0], [business-tax-preparation, 1], [business-tax-preparation, 3], [business-tax-preparation, 4], [bookkeeping, 2]]
+  services: [business-tax-preparation, bookkeeping, payroll, business-consulting]
+  guides: [llc-s-corp-c-corp-california, payroll-compliance-checklist-california, startup-tax-deductions]
+  preset: {client_type: business}
+  cta_heading: "Ready for one team on your business finances?"
+
+- slug: new-businesses
+  nav: New businesses
+  icon: sprout
+  title: "Starting a Business in California: Tax and Bookkeeping Setup | Blooming Financial"
+  description: "Entity choice, bookkeeping setup, payroll versus contractor decisions and first-year tax planning for new California businesses."
+  eyebrow: For new businesses
+  h1: "Start your business with the tax side set up right"
+  lead: "We help you think through entity choice, bookkeeping setup, payroll versus contractor decisions, and what to expect in your first tax year so you don't get surprised."
+  card: "Entity choice, bookkeeping setup and first-year tax planning before the paperwork piles up."
+  situations_heading: This page is for you if
+  situations:
+    - "You are choosing between a sole proprietorship, LLC, S corporation or C corporation"
+    - You are about to hire your first employee or pay your first contractor
+    - You have start-up costs and want to know how they are treated
+    - You need a bookkeeping system before transactions pile up
+    - You want to know what California will expect in your first year
+  helps:
+    - title: Entity choice, explained
+      text: "We help business owners understand the tax and bookkeeping side of entity choices and coordinate with legal professionals when formation documents or legal advice are needed."
+      service: business-consulting
+    - title: Bookkeeping from day one
+      text: "Bookkeeping system setup, income and expense categorization, and reports you can use to run the business."
+      service: bookkeeping
+    - title: First payroll and contractors
+      text: "We set up or transition payroll, including employee onboarding, contractor records, and pay schedule."
+      service: payroll
+    - title: Your first business return
+      text: "Federal and California business returns, coordinated with your personal return, bookkeeping, and estimated taxes."
+      service: business-tax-preparation
+  facts_heading: Good to know before you start
+  facts_source: {label: "From our Business Consulting and Payroll services", path: "/services/business-consulting/"}
+  facts:
+    - label: LLC or S corp
+      text: "It depends on profit, services performed by owners, and administrative costs. An S election does not guarantee overall tax savings."
+    - label: Contractors
+      text: "Worker classification needs a separate review under the applicable California and federal rules; a contract or Form 1099 alone does not establish contractor status."
+    - label: Legal documents
+      text: "We coordinate with legal professionals when formation documents or legal advice are needed. We do not provide investment advice."
+  review: S. L.
+  faq_refs: [[business-consulting, 0], [business-consulting, 1], [payroll, 1], [business-consulting, 2]]
+  services: [business-consulting, bookkeeping, payroll, business-tax-preparation]
+  guides: [llc-s-corp-c-corp-california, startup-tax-deductions, payroll-compliance-checklist-california]
+  preset: {client_type: business, service: consulting}
+  cta_heading: "Starting something new?"
+
+- slug: behind-on-taxes
+  nav: Behind on taxes or got a notice
+  icon: life-buoy
+  title: "Unfiled Tax Returns and IRS or FTB Notices: Help in California | Blooming Financial"
+  description: "Help catching up on unfiled federal and California returns, prior-year and amended filings, balance-due notices and payment plan options."
+  eyebrow: For catching up
+  h1: "Behind on taxes? Let's get you current."
+  lead: "We help clients catch up on unfiled federal and California returns, review what records are available, request transcripts when needed, and prepare prior-year and amended returns so accounts can be brought current."
+  card: "Unfiled returns, prior years, amended returns and agency letters, handled calmly and step by step."
+  situations_heading: This page is for you if
+  situations:
+    - You have one or more years of unfiled returns
+    - A letter arrived from the IRS or the California Franchise Tax Board
+    - Your refund was reduced or delayed and you do not know why
+    - You owe a balance and need to understand your payment options
+    - Documents from earlier years are missing
+    - "Your books were never finished, so the return was never filed"
+  helps:
+    - title: Start with the notice
+      text: "Tell us which agency sent the notice and when a response is due. Once you have portal access, upload every page there. Please keep tax documents out of email and website forms. We review the issue, confirm what the agency is asking for, gather supporting records, and help determine the next steps."
+      service: irs-ftb-notice-support
+    - title: Prior-year and amended returns
+      text: "We prepare prior-year federal and California returns, review available records, request IRS or FTB transcripts when documents are missing, and file the returns needed to bring your account current."
+      service: individual-tax-preparation
+    - title: Books first, when they are the blocker
+      text: "We import historical bank and credit-card data, categorize transactions, reconcile accounts, and prepare year-end statements so the business return can be filed cleanly."
+      service: bookkeeping
+    - title: Payment plans, explained
+      text: "We explain IRS and FTB payment-plan options and help with the request when appropriate."
+      service: irs-ftb-notice-support
+  facts_heading: What to expect
+  facts_source: {label: "From our IRS & FTB Notice Support service", path: "/services/irs-ftb-notice-support/"}
+  facts:
+    - label: Timing
+      text: "Contact us promptly so there is time to review any payment, response, or appeal deadline."
+    - label: Amended returns
+      text: "A notice response does not always require an amended return."
+    - label: Balances
+      text: "Interest and applicable penalties generally continue until the balance is paid. The agency determines the outcome and processing time."
+    - label: Our scope
+      text: "If your issue requires representation or legal advice beyond our scope, we will let you know and recommend involving the appropriate licensed professional."
+  review: Crystal M.
+  second_review: Sahara T.
+  faq_refs: [[hub, 2], [hub, 3], [irs-ftb-notice-support, 0], [irs-ftb-notice-support, 1], [irs-ftb-notice-support, 3]]
+  services: [irs-ftb-notice-support, individual-tax-preparation, bookkeeping, tax-planning]
+  guides: [2025-tax-law-changes, w4-de4-withholding-guide-california]
+  preset: {flow: catchup}
+  cta_heading: "Have a letter or an unfiled year?"

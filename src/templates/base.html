@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{{ page.title }}</title>
+{% if mode == 'preview' %}
+<meta name="robots" content="noindex">
+{% if page.path == '/blogs/' %}
+<meta name="description" content="{{ page.description }}">
+<meta property="og:description" content="{{ page.og_description }}">
+<meta name="twitter:description" content="{{ page.og_description }}">
+{% endif %}
+<link rel="icon" sizes="any" type="image/svg+xml" href="{{ url('/favicon.svg') }}">
+<style>{{ css_inline }}</style>
+{% else %}
+<meta name="description" content="{{ page.description }}">
+{% if page.noindex or staging %}
+<meta name="robots" content="noindex">
+{% endif %}
+{% if not page.noindex %}
+<link rel="canonical" href="{{ canonical }}">
+{% endif %}
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="theme-color" content="#0f2a4a">
+<meta http-equiv="Content-Security-Policy" content="{{ csp }}">
+<meta property="og:type" content="{{ page.og_type }}">
+<meta property="og:title" content="{{ page.og_title }}">
+<meta property="og:description" content="{{ page.og_description }}">
+<meta property="og:url" content="{{ canonical }}">
+<meta property="og:site_name" content="{{ site.name }}">
+<meta property="og:image" content="{{ origin }}/og-image.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:alt" content="Blooming Financial, California tax preparation, bookkeeping and payroll">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{ page.og_title }}">
+<meta name="twitter:description" content="{{ page.og_description }}">
+<meta name="twitter:image" content="{{ origin }}/og-image.png">
+<meta name="twitter:image:alt" content="Blooming Financial, California tax preparation, bookkeeping and payroll">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png">
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/android-chrome-192x192.png">
+<link rel="icon" type="image/svg+xml" sizes="any" href="/favicon.svg">
+<link rel="mask-icon" href="/safari-pinned-tab.svg" color="#1569b5">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="Blooming Financial">
+<meta name="application-name" content="Blooming Financial">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/public-sans-latin-wght-normal.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/cormorant-garamond-latin-wght-normal.woff2" crossorigin>
+{% if page.nav == 'home' %}
+<link rel="preload" as="font" type="font/woff2" href="/assets/fonts/cormorant-garamond-latin-wght-italic.woff2" crossorigin>
+{% endif %}
+<link rel="stylesheet" href="{{ css_url }}">
+{% for src in script_urls %}
+<script src="{{ src }}" defer></script>
+{% endfor %}
+{% for block in page.jsonld %}
+<script type="application/ld+json">{{ block|tojson }}</script>
+{% endfor %}
+{% endif %}
+{% if page.path == '/' %}
+<style>{{ homepage_css }}</style>
+{% endif %}
+</head>
+<body>
+<div class="page" data-env="{{ 'live' if forms_live else 'preview' }}">
+<a class="skip" href="#main">Skip to main content</a>
+{% include 'partials/header.html' %}
+{% if forms_live and not page.noindex %}
+<aside class="usage-choice" aria-label="Optional analytics" data-usage-choice hidden>
+  <div class="wrap usage-choice__row">
+    <p>May we use Google Analytics to understand how visitors use this site? You can change your choice anytime.</p>
+    <div class="usage-choice__buttons">
+      <button class="btn btn--outline btn--sm" type="button" data-measure="allow">Allow analytics</button>
+      <button class="btn btn--outline btn--sm" type="button" data-measure="decline">Decline</button>
+      <button type="button" class="usage-choice__more" data-privacy-choices>Options</button>
+    </div>
+  </div>
+</aside>
+{% endif %}
+<main id="main" tabindex="-1">
+<span id="main-content" tabindex="-1" style="display:block"></span>
+{% block main %}{% endblock %}
+</main>
+{% include 'partials/footer.html' %}
+</div>
+{% if page.has_intake %}
+<dialog class="request-dialog" aria-label="Request a free consultation">
+  <div class="request-dialog__bar">
+    <span>{{ icon('calendar-days') }} Free 30-minute consultation</span>
+    <button type="button" aria-label="Close consultation" data-close-dialog>{{ icon('x') }}</button>
+  </div>
+  <div data-dialog-content></div>
+</dialog>
+{% endif %}
+{% block data %}{% endblock %}
+{% if mode == 'preview' %}
+<script>{{ js_inline }}</script>
+{% endif %}
+</body>
+</html>

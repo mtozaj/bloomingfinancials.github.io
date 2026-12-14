@@ -1,0 +1,96 @@
+{% extends 'base.html' %}
+{% from 'partials/macros.html' import page_hero, consult with context %}
+
+{% block main %}
+{{ page_hero('Tax calendar', 'California tax calendar', 'Filter common federal and California deadlines by filing situation. Save individual dates to your calendar. Check for disaster relief and other exceptions that may apply to you.', crumbs, actions=false) }}
+
+<section class="section" aria-labelledby="cal-title">
+  <div class="wrap">
+    <div class="cal-bar">
+      <div class="filters" role="group" aria-label="Show deadlines for" data-cal-filters>
+        <button type="button" class="filter is-on" aria-pressed="true" data-who="all">Everyone</button>
+        {% for g in deadlines.groups %}
+        <button type="button" class="filter" aria-pressed="false" data-who="{{ g.id }}">{{ g.label }}</button>
+        {% endfor %}
+      </div>
+      <label class="cal-past" data-cal-past-label hidden><input type="checkbox" id="calShowPast" data-cal-past> <span>Show past dates</span></label>
+    </div>
+
+    <div class="cal-next" data-next-deadline aria-live="polite">
+      <div class="yearband__date">
+        <span class="yearband__month" data-next="month">{{ next_deadline.month }}</span>
+        <span class="yearband__day" data-next="day">{{ next_deadline.day }}</span>
+        <span class="cal-year-number" data-next="year">{{ next_deadline.date_year }}</span>
+      </div>
+      <div class="cal-next__body">
+        <p class="eyebrow">Next date on our calendar<span class="cal-next__count" data-next="count"></span></p>
+        <h2 id="cal-title" data-next="title">{{ next_deadline.title }}</h2>
+        <p data-next="detail">{{ next_deadline.detail }}</p>
+      </div>
+      <a class="btn btn--gold" href="#consultation">Get help before it is due</a>
+    </div>
+
+    {# Built with the dates that were upcoming on build day, so the page is
+       complete without scripts. calendar.js then draws the list again from
+       today's date, which is what keeps it current between builds. #}
+    <ol class="cal" data-cal>
+      {% for d in deadline_items %}
+      <li class="cal__item"{% if loop.changed(d.date) %} id="d-{{ d.date }}"{% endif %} data-date="{{ d.date }}" data-who="{{ d.who|join(' ') }}">
+        <div class="cal__date">
+          <span class="cal__month">{{ d.month }}</span>
+          <span class="cal__day">{{ d.day }}</span>
+          <span class="cal__year">{{ d.weekday[:3] }}, {{ d.date_year }}</span>
+        </div>
+        <div class="cal__body">
+          <h3>{{ d.title }}</h3>
+          <p>{{ d.detail }}</p>
+          <ul class="cal__meta">
+            <li class="cal__scope">{{ d.scope }}</li>
+            {% for w in d.who %}
+            <li>{{ group_labels[w] }}</li>
+            {% endfor %}
+          </ul>
+        </div>
+        <a class="cal__link link-arrow" href="{{ url(service_by_slug[d.service].path) }}">{{ service_by_slug[d.service].name }}</a>
+      </li>
+      {% endfor %}
+    </ol>
+    <template data-cal-template>
+      <li class="cal__item">
+        <div class="cal__date">
+          <span class="cal__month"></span>
+          <span class="cal__day"></span>
+          <span class="cal__year"></span>
+        </div>
+        <div class="cal__body">
+          <h3></h3>
+          <p></p>
+          <ul class="cal__meta"><li class="cal__scope"></li></ul>
+        </div>
+        <a class="cal__link link-arrow" href="{{ url('/services/') }}"></a>
+      </li>
+    </template>
+    <p class="cal-empty" data-cal-empty hidden>No upcoming dates for this group. Turn on “Show past dates” to see earlier ones.</p>
+
+    <div class="cal-foot">
+      <div class="note note--scope">
+        <p><strong>Check your own dates.</strong> This calendar covers common deadlines for calendar-year filers and does not list every form. Fiscal-year entities, payroll deposit schedules, disaster relief and other situations can change a date. Confirm against the official sources or ask us. Downloaded calendar dates are a snapshot and won’t update automatically.</p>
+      </div>
+      <div>
+        <h2 class="cal-foot__title">Official sources</h2>
+        <ul class="sources">
+          {% for s in deadlines.sources %}
+          <li><a href="{{ s.url }}" target="_blank" rel="noopener noreferrer">{{ s.label }}</a></li>
+          {% endfor %}
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+{{ consult('Want these dates handled for you?', "Request a free consultation and we'll walk through your situation and next steps.") }}
+{% endblock %}
+
+{% block data %}
+<script type="application/json" id="deadline-data">{{ deadline_data|tojson }}</script>
+{% endblock %}

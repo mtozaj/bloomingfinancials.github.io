@@ -1,0 +1,51 @@
+{% extends 'base.html' %}
+{% from 'partials/macros.html' import page_hero, consult, guide_card with context %}
+
+{% block main %}
+{{ page_hero('Free tools', 'Tools that make tax season easier.', 'Find the next date on our tax calendar and build a checklist of documents to gather for your situation.', crumbs, actions=false) }}
+
+<section class="section" aria-labelledby="tools-title">
+  <div class="wrap">
+    <h2 id="tools-title" class="sr-only">Tools</h2>
+    <div class="grid-2">
+      <a class="tool-card tool-card--lg" href="{{ url('/tools/tax-calendar/') }}">
+        <span class="tool-card__icon">{{ icon('calendar-days') }}</span>
+        <h3>Tax calendar</h3>
+        <p>Federal and California dates for individuals, the self-employed, business owners and employers.</p>
+        <p class="tool-card__next" data-next-deadline>Next date on our calendar · <strong data-next="date">{{ next_deadline.label }}</strong> · <span data-next="title">{{ next_deadline.title }}</span></p>
+        <span class="link-arrow">Open the calendar</span>
+      </a>
+      <a class="tool-card tool-card--lg" href="{{ url('/tools/document-checklist/') }}">
+        <span class="tool-card__icon">{{ icon('list-checks') }}</span>
+        <h3>Document checklist</h3>
+        <p>Tick what applies to you, from W-2 income to RSUs, rentals or a business, and get a personalized list of what to gather.</p>
+        <p class="tool-card__next">{{ checklist.groups|length }} situations covered</p>
+        <span class="link-arrow">Build your checklist</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="section bg-mist" aria-labelledby="guides-title">
+  <div class="wrap">
+    <div class="intro intro--split">
+      <div>
+        <p class="eyebrow">Tax guides</p>
+        <h2 id="guides-title">Read up before you file.</h2>
+      </div>
+      <p class="intro__text"><a class="link-arrow" href="{{ url('/blogs/') }}">Browse all guides</a></p>
+    </div>
+    <div class="grid-3">
+      {% for g in featured_guides[:3] %}
+      {{ guide_card(g) }}
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+{{ consult('Prefer to hand it over?', "Request a free consultation and we'll walk through your situation and next steps.") }}
+{% endblock %}
+
+{% block data %}
+<script type="application/json" id="deadline-data">{{ deadline_data|tojson }}</script>
+{% endblock %}

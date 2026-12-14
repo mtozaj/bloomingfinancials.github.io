@@ -1,0 +1,61 @@
+{% extends 'base.html' %}
+{% from 'partials/macros.html' import page_hero, faq_list, consult, pull_quote with context %}
+{% set crystal = reviews|selectattr('name', 'equalto', 'Crystal M.')|first %}
+{% set victor = reviews|selectattr('name', 'equalto', 'Victor L.')|first %}
+
+{% block main %}
+{{ page_hero('Pricing', 'How we price our services', "We’ll review the work with you during a free 30-minute consultation and quote the fee before you decide.", crumbs) }}
+
+<div class="section">
+  <div class="wrap">
+    <section class="row" aria-labelledby="quote-title">
+      <div class="row__head">
+        <h2 id="quote-title">Request a quote for your situation</h2>
+        <p>Choose a service to start a request with that service selected. No documents needed.</p>
+      </div>
+      <div class="row__body">
+        <ul class="quote-list">
+          {% for slug, hint in [
+            ('individual-tax-preparation', 'Which states and years are involved? Let us know about self-employment, stock sales or rentals.'),
+            ('business-tax-preparation', 'What type of business do you have? How many owners and states are involved, and are the books current?'),
+            ('bookkeeping', 'How many accounts and monthly transactions do you have? We can separate catch-up work from the ongoing monthly fee.'),
+            ('payroll', 'How many employees do you pay, how often, and in which states? Tell us if you need setup or ongoing support.'),
+            ('irs-ftb-notice-support', 'Which agency sent the letter and when is a reply due? Keep the actual notice for the secure portal.'),
+            ('tax-planning', 'What changed this year? A new job, stock sale or business decision can change the work needed for a projection.'),
+            ('business-consulting', 'What decision are you weighing? Tell us whether you’re starting a business, choosing a structure or reviewing cash flow.')
+          ] %}
+          {% set svc = service_by_slug[slug] %}
+          <li>
+            <a href="#consultation" data-intake-preset='{{ svc.preset|tojson }}'>
+              {{ icon(svc.icon) }}<span><strong>{{ svc.name }}</strong><span>{{ hint }}</span></span><span class="quote-link">Request a quote</span>
+            </a>
+          </li>
+          {% endfor %}
+        </ul>
+      </div>
+    </section>
+
+    <section class="row" aria-label="Client reviews">
+      <div class="row__head">
+        <h2>What clients say</h2>
+        <p><a class="link-arrow" href="{{ url('/reviews/') }}">Read all reviews</a></p>
+      </div>
+      <div class="row__body stack-lg">
+        {{ pull_quote(crystal, 'I appreciated the upfront costs and attentive support.') }}
+        {{ pull_quote(victor) }}
+      </div>
+    </section>
+
+    <section class="row" aria-labelledby="faq-title">
+      <div class="row__head">
+        <h2 id="faq-title">Questions</h2>
+      </div>
+      <div class="row__body">
+        {{ faq_list([imported.home.faqs[1], imported.hub.faqs[1], imported.hub.faqs[4]]) }}
+      </div>
+    </section>
+  </div>
+</div>
+
+{{ consult('Want a price for your situation?', "Request a free consultation. We'll review your situation and provide clear pricing before work begins.") }}
+{% endblock %}

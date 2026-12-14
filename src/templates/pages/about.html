@@ -1,0 +1,97 @@
+{% extends 'base.html' %}
+{% from 'partials/macros.html' import page_hero, consult, review_card, creds with context %}
+{% set about = imported.home.about %}
+{% set faqs = imported.home.faqs %}
+
+{% block main %}
+{{ page_hero('About us', 'A California firm built on clear answers.', about[0], crumbs) }}
+
+<div class="section">
+  <div class="wrap">
+    <section class="row" aria-labelledby="mission-title">
+      <div class="row__head">
+        <h2 id="mission-title">Our mission</h2>
+      </div>
+      <div class="row__body stack-lg">
+        <p class="lead">Whether you need to file a return or make sense of a notice, we start by asking what happened and what’s due next.</p>
+        <p>For example, if you changed jobs and sold company stock, we’ll compare your pay records with the brokerage statement. We’ll show you which income your employer already reported and how the sale affects your return.</p>
+        <a class="link-arrow" href="{{ url('/who-we-help/tech-employees-rsus/') }}">How we review stock sales</a>
+      </div>
+    </section>
+
+    <section class="row" aria-labelledby="expect-title">
+      <div class="row__head">
+        <h2 id="expect-title">What you can expect</h2>
+      </div>
+      <div class="row__body">
+        <ul class="why__grid">
+          {% for w in site.why %}
+          <li class="why__item">
+            <span class="why__icon">{{ icon(w.icon) }}</span>
+            <h3>{{ w.title }}</h3>
+            <p>{{ w.text }}</p>
+          </li>
+          {% endfor %}
+        </ul>
+      </div>
+    </section>
+
+    <section class="row" aria-labelledby="cred-title">
+      <div class="row__head">
+        <h2 id="cred-title">Credentials and security</h2>
+      </div>
+      <div class="row__body stack-lg">
+        {{ creds() }}
+        <p>Use the <a href="{{ site.portal }}" target="_blank" rel="noopener noreferrer">client portal</a> to send tax returns, IDs, bank statements, and letters from the IRS or FTB.</p>
+        <p class="note">Keep Social Security numbers and financial details out of email and website forms. If you need portal access, <a href="{{ url('/contact/') }}">contact us</a> and we’ll help you get started.</p>
+      </div>
+    </section>
+
+    <section class="row" aria-labelledby="area-title" id="service-area">
+      <div class="row__head">
+        <h2 id="area-title">Where we work</h2>
+      </div>
+      <div class="row__body stack-lg">
+        {% for p in faqs[0].a %}
+        <p>{{ p }}</p>
+        {% endfor %}
+        <dl class="about-home__facts">
+          <div><dt>Bay Area roots</dt><dd>Cupertino, San Jose, Mountain View, Sunnyvale, Palo Alto, San Francisco, Berkeley</dd></div>
+          <div><dt>Statewide, remotely</dt><dd>Los Angeles, Sacramento, San Diego, and beyond</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="row" aria-labelledby="tools-title">
+      <div class="row__head">
+        <h2 id="tools-title">Software we work in</h2>
+      </div>
+      <div class="row__body stack-lg">
+        <p>{{ faqs[2].a[0] }}</p>
+        <ul class="tags">
+          <li class="tag">QuickBooks Online</li>
+          <li class="tag">Xero</li>
+          <li class="tag">FreshBooks</li>
+          <li class="tag">Wave</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="row" aria-labelledby="people-title">
+      <div class="row__head">
+        <h2 id="people-title">Clients know us by name</h2>
+        <p>Reviewers often mention the person who helped them. <a href="{{ url('/reviews/') }}">Read all reviews</a></p>
+      </div>
+      <div class="row__body">
+        <div class="grid-2">
+          {% for r in reviews if r.name in ['Silas S.', 'Victor L.', 'Sally T.', 'Evan S.'] %}
+          {{ review_card(r) }}
+          {% endfor %}
+        </div>
+      </div>
+    </section>
+  </div>
+</div>
+
+{{ consult('Work with a team that explains things.', "Request a free consultation and we'll walk through your situation and next steps.") }}
+{% endblock %}

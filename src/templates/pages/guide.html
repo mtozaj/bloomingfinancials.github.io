@@ -1,0 +1,79 @@
+{% extends 'base.html' %}
+{% from 'partials/macros.html' import crumbs as crumbs_nav, consult, guide_card with context %}
+
+{% block main %}
+<div class="progress" aria-hidden="true"><span data-reading-progress></span></div>
+<article class="guide">
+  <header class="guide__head">
+    <div class="wrap guide__head-inner">
+      <div class="guide__intro">
+      {{ crumbs_nav([('Home', '/'), ('Guides', '/blogs/'), (guide.topic, guide.path)]) }}
+      <p class="guide__kicker"><span>{{ guide.topic }}</span><span aria-hidden="true">·</span><time datetime="{{ guide.date_iso }}">{{ guide.date_label }}</time><span aria-hidden="true">·</span><span>{{ guide.read_time }}</span></p>
+      <h1>{{ guide.h1 }}{% if guide.h1_note %} <span class="guide__h1-note">{{ guide.h1_note }}</span>{% endif %}</h1>
+      <p class="lead">{{ guide.subtitle }}</p>
+      {% if guide.reviewed %}
+      <p class="guide__reviewed">{{ icon('badge-check') }}<span>Tax content reviewed <time datetime="{{ guide.reviewed }}">{{ guide.reviewed_label }}</time></span></p>
+      {% endif %}
+      </div>
+      <figure class="guide__figure">
+        <img src="{{ url(guide.image_path) }}" alt="" width="1536" height="1024" decoding="async" fetchpriority="high">
+      </figure>
+    </div>
+  </header>
+
+  <div class="wrap guide__layout">
+    <aside class="guide__aside">
+      <nav class="toc" aria-label="In this guide">
+        <details open data-toc>
+          <summary class="toc__title">In this guide{{ icon('chevron-down') }}</summary>
+          <ol>
+            {% for t in guide.toc %}
+            <li><a href="#{{ t.id }}">{{ t.label }}</a></li>
+            {% endfor %}
+          </ol>
+        </details>
+      </nav>
+      <div class="guide__help">
+        <p><strong>Want this handled for you?</strong></p>
+        <p>Request a free consultation and we'll walk through your situation.</p>
+        <a class="btn btn--primary btn--sm btn--block" href="#consultation">Request a free consultation</a>
+      </div>
+    </aside>
+
+    <div class="guide__main">
+      <div class="prose">
+        {{ guide_body }}
+      </div>
+
+      {% if guide_services %}
+      <section class="guide__services" aria-labelledby="gs-title">
+        <p class="eyebrow">Related services</p>
+        <h2 id="gs-title">Need help with this in practice?</h2>
+        <ul class="rel-services">
+          {% for s in guide_services %}
+          <li><a class="rel-service" href="{{ url(s.path) }}"><span class="rel-service__icon">{{ icon(s.icon) }}</span><span><strong>{{ s.name }}</strong><span>{{ s.blurb }}</span></span></a></li>
+          {% endfor %}
+        </ul>
+      </section>
+      {% endif %}
+      <p class="guide__back"><a class="link-arrow link-arrow--back" href="{{ url('/blogs/') }}">Back to all guides</a></p>
+    </div>
+  </div>
+</article>
+
+<section class="section bg-mist" aria-labelledby="more-title">
+  <div class="wrap">
+    <div class="intro">
+      <p class="eyebrow">Keep reading</p>
+      <h2 id="more-title">You might also like</h2>
+    </div>
+    <div class="grid-3">
+      {% for g in more_guides %}
+      {{ guide_card(g) }}
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+{{ consult('Questions about your own situation?', "Request a free consultation and we'll walk through your situation and next steps.", preset=page.preset) }}
+{% endblock %}

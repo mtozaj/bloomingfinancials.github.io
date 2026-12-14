@@ -1,0 +1,122 @@
+# Document checklist builder. Items are drawn from the "what to gather" lists
+# in the current guides and the document steps on the service pages. The tool
+# never asks for the documents themselves: those go through the client portal.
+
+intro_items:
+  title: Start here, as applicable
+  items:
+    - Government-issued photo IDs for you and your spouse, if filing jointly
+    - Social Security numbers or ITINs and birth dates for everyone on the return
+    - Your most recent federal and state returns, including any carryforward schedules
+    - Current IRS Identity Protection PINs for anyone on the return who has one
+    - Dates and amounts of federal and state estimated payments, extension payments and refunds applied from last year
+    - Income records for the year, including income you received without a tax form
+
+groups:
+  - id: w2
+    label: I have a W-2 job
+    icon: user-round-check
+    title: W-2 employment
+    items:
+      - "Your W-2 (and spouse W-2 if filing jointly)"
+      - "Your most recent paystub, if you want your withholding reviewed"
+
+  - id: stock
+    label: I have RSUs or sold stock
+    icon: chart-no-axes-combined
+    title: RSUs and stock sales
+    items:
+      - "Your brokerage 1099 package, including the detailed gain/loss statement"
+      - "Your stock plan release statements showing vest dates, share counts, and fair market value at vest"
+      - "Any notes about sales that were sell-to-cover or same-day sales"
+      - "Transfer statements and cost basis details, if you have multiple brokers or transferred shares"
+
+  - id: self
+    label: I'm self-employed or freelance
+    icon: laptop
+    title: Self-employment
+    items:
+      - 1099-NEC and 1099-K forms
+      - Income and expense records for the year
+      - Bank and credit-card statements for the business
+      - Mileage records kept during the year
+      - Home-office square footage and utility totals
+      - Receipts for equipment and prior depreciation schedules
+
+  - id: investments
+    label: I have interest, dividends or retirement income
+    icon: wallet
+    title: Investments and retirement
+    items:
+      - "1099-INT, 1099-DIV, 1099-B and 1099-R forms"
+
+  - id: rental
+    label: I own rental property
+    icon: house
+    title: Rental property
+    items:
+      - Rent received, operating expenses and the dates each property was available for rent or used personally
+      - Mortgage interest statements, property tax bills, insurance and management fees
+      - Purchase or sale closing statements and prior depreciation schedules
+      - Repair receipts and a separate list of improvements with costs and dates placed in service
+
+  - id: family
+    label: I have children or education costs
+    icon: users
+    title: Family and education
+    items:
+      - "Childcare provider name, address, and taxpayer ID, plus receipts"
+      - School billing statements and Form 1098-T for education credits
+      - Student loan interest statements and records of scholarships or other assistance
+
+  - id: home
+    label: I rent or own my home
+    icon: key-round
+    title: Your home
+    items:
+      - Lease or rent receipts if you want us to check the California renter’s credit
+      - Mortgage interest statements (Form 1098), property tax records and any purchase or sale closing statements
+
+  - id: deductions
+    label: I may itemize deductions
+    icon: receipt-text
+    title: Deduction records
+    items:
+      - Donation receipts and written acknowledgments
+      - Unreimbursed medical and dental expenses, with insurance reimbursements listed separately
+      - State and local tax payment records
+
+  - id: marketplace
+    label: I have Covered California coverage
+    icon: shield-check
+    title: Marketplace health coverage
+    items:
+      - Form 1095-A for exchange health coverage
+
+  - id: moved
+    label: I moved or worked in another state
+    icon: map
+    title: Multi-state
+    items:
+      - "Residency and work-location records for the year, with the dates you moved"
+      - W-2s or other income statements from each state
+
+  - id: business
+    label: I own a business
+    icon: store
+    title: Business owners
+    items:
+      - Profit and loss statement, balance sheet and bank and credit card statements
+      - Payroll reports and prior business returns with depreciation schedules
+      - Formation records, ownership changes and any tax election confirmation letters
+      - Owner contributions, distributions, reimbursements, loans and basis records
+      - Contractor payment records for 1099-NEC reporting
+      - "Schedule K-1s you received, if any"
+
+  - id: notice
+    label: I received an IRS or FTB notice
+    icon: file-warning
+    title: Notices
+    items:
+      - "All pages of the notice, including explanation codes and response deadlines"
+      - Prior returns and supporting records for the year in question

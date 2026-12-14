@@ -1,0 +1,28 @@
+{% extends 'base.html' %}
+{% from 'partials/macros.html' import page_hero, consult, review_card, pull_quote with context %}
+
+{% block main %}
+{{ page_hero('Client reviews', 'What clients say about our work', 'Read selected Google and Yelp reviews from individuals and business owners across California.', crumbs) }}
+
+<section class="section" aria-labelledby="all-title">
+  <div class="wrap">
+    <div class="reviews-bar">
+      <h2 id="all-title" class="sr-only">All reviews</h2>
+      <div class="filters" role="group" aria-label="Show reviews from" data-review-filters>
+        <button type="button" class="filter is-on" aria-pressed="true" data-kind="all">All reviews</button>
+        <button type="button" class="filter" aria-pressed="false" data-kind="individual">Individuals</button>
+        <button type="button" class="filter" aria-pressed="false" data-kind="business">Business owners</button>
+      </div>
+      <p class="reviews-bar__links">Read more on <a href="{{ site.yelp }}" target="_blank" rel="noopener noreferrer">Yelp</a> and <a href="{{ site.google_maps }}" target="_blank" rel="noopener noreferrer">Google</a></p>
+    </div>
+    <div class="reviews-wall" data-review-wall>
+      {% for r in reviews %}
+      {{ review_card(r) }}
+      {% endfor %}
+    </div>
+    <p class="reviews-note">These reviews are quoted from the firm's public Yelp and Google profiles and show the reviewer's first name and last initial.</p>
+  </div>
+</section>
+
+{{ consult('See what working with us is like.', "Request a free consultation and we'll walk through your situation and next steps.") }}
+{% endblock %}

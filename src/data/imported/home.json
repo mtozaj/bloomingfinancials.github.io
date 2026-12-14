@@ -1,0 +1,220 @@
+{
+  "meta": {
+    "title": "Blooming Financial | Bookkeeping, Tax & Payroll Services in California – Bay Area, Los Angeles, San Diego & Beyond",
+    "description": "Professional bookkeeping, tax preparation, payroll, and consulting services for individuals and small businesses across California. Serving Cupertino, San Jose, San Francisco, Los Angeles, San Diego, Sacramento, and statewide with personalized financial care.",
+    "og_title": "Blooming Financial | Bookkeeping, Tax & Payroll Services in California",
+    "og_description": "Bookkeeping, tax preparation, payroll, and consulting for individuals and small businesses across California.",
+    "og_type": "website",
+    "twitter_title": "Blooming Financial | California Tax, Bookkeeping & Payroll",
+    "twitter_description": "Tax, bookkeeping, payroll, and consulting for individuals and small businesses across California.",
+    "jsonld": [
+      {
+        "@context": "https://schema.org",
+        "@type": "AccountingService",
+        "name": "Blooming Financial",
+        "url": "https://www.bloomingfinancials.com/",
+        "logo": "https://www.bloomingfinancials.com/apple-touch-icon.png",
+        "image": "https://www.bloomingfinancials.com/apple-touch-icon.png",
+        "description": "Blooming Financial provides bookkeeping, tax preparation, payroll, tax planning, and business consulting services for individuals and small businesses across California.",
+        "telephone": "+1-408-365-4671",
+        "email": "info@bloomingfinancials.com",
+        "priceRange": "$$",
+        "areaServed": {
+          "@type": "State",
+          "name": "California"
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday"
+            ],
+            "opens": "08:00",
+            "closes": "19:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": "Saturday",
+            "opens": "08:00",
+            "closes": "16:00"
+          }
+        ],
+        "sameAs": [
+          "https://www.instagram.com/bloomingfinancial/",
+          "https://www.yelp.com/biz/blooming-financial-cupertino",
+          "https://maps.app.goo.gl/M9mnPVoVzsPRMNb89"
+        ]
+      }
+    ]
+  },
+  "cards": [
+    {
+      "name": "Individual Tax Preparation",
+      "text": "Federal and California returns for W-2 employees, self-employed, RSU and stock sales, rentals, multi-state, prior-year, and amended returns.",
+      "bullets": [
+        "Federal & California filings",
+        "RSU & stock sale reporting",
+        "Multi-state & part-year",
+        "Prior-year & amended returns"
+      ],
+      "href": "/services/individual-tax-preparation/"
+    },
+    {
+      "name": "Business Tax Preparation",
+      "text": "Schedule C, LLCs, partnerships, S corporations, and California small-business filings, coordinated with your individual return.",
+      "bullets": [
+        "Schedule C, LLC, S-Corp",
+        "Partnership returns",
+        "California LLC tax & fee guidance",
+        "Coordinated with individual return"
+      ],
+      "href": "/services/business-tax-preparation/"
+    },
+    {
+      "name": "Bookkeeping",
+      "text": "Accurate financial records to keep your business or personal finances compliant and informed.",
+      "bullets": [
+        "Data entry & reconciliation",
+        "Financial reporting",
+        "Tax preparation support",
+        "Accounts payable/receivable"
+      ],
+      "href": "/services/bookkeeping/"
+    },
+    {
+      "name": "Payroll Services",
+      "text": "Reliable payroll processing so you can focus on your business.",
+      "bullets": [
+        "Recurring payroll processing",
+        "Contractor payments",
+        "Tax filings & compliance",
+        "Direct deposit setup"
+      ],
+      "href": "/services/payroll/"
+    },
+    {
+      "name": "Business Consulting",
+      "text": "Strategic guidance to help your business thrive.",
+      "bullets": [
+        "Budgeting & cash flow analysis",
+        "Financial strategy development",
+        "Systems setup & optimization",
+        "Business growth planning"
+      ],
+      "href": "/services/business-consulting/"
+    }
+  ],
+  "about": [
+    "Founded in 2024, Blooming Financial is dedicated to providing personalized financial services to individuals and small businesses across California.",
+    "Our mission is to help entrepreneurs, small business owners, and individuals navigate the complexities of financial management so they can focus on what they do best: growing their business or achieving their personal financial goals.",
+    "While we are proud to serve clients throughout California, we maintain strong roots in local communities. From Cupertino and the Bay Area to Los Angeles, San Diego, Sacramento, and beyond, we combine statewide reach with the personal attention of a neighborhood firm. Whether you are an individual looking for clear personal tax guidance or a business aiming to streamline bookkeeping, payroll, and financial planning, we bring the same integrity, professionalism, and commitment to helping our clients thrive.",
+    "\"We don't just crunch numbers - we build relationships and help our clients understand their financial position to make informed financial decisions.\"",
+    "Customized packages to fit your budget"
+  ],
+  "reviews": [
+    {
+      "name": "Mahmoud T.",
+      "quote": "Working with Ajlin and Blooming Financial was a great experience. They made what could have been a complicated tax situation feel manageable and straightforward. My return included bonus depreciation and multiple business entities, yet they guided me through every step and were always available to answer questions.",
+      "role": "Business Tax Client",
+      "place": "San Jose, CA",
+      "source": "Yelp"
+    },
+    {
+      "name": "Sahara T.",
+      "quote": "I'm so grateful I found Blooming Financial. They are exceptional, genuinely kind, patient, and very easy to work with. I felt supported, never judged, and they made something stressful like bookkeeping feel simple and manageable.",
+      "role": "Business Owner",
+      "place": "San Diego, CA",
+      "source": "Yelp"
+    },
+    {
+      "name": "Crystal M.",
+      "quote": "Blooming Financial was very responsive and thorough. This was the only company that listened to my somewhat difficult case and reassured me they could take care of my financial obligations. I appreciated the upfront costs and attentive support.",
+      "role": "Individual Tax Client",
+      "place": "Oakland, CA",
+      "source": "Yelp"
+    },
+    {
+      "name": "Evan S.",
+      "quote": "Working with Ajlin was a great experience. She was highly responsive, engaged throughout the process, and incredibly easy to work with. They handled my return with diligence and speed without sacrificing attention to detail.",
+      "role": "Individual Tax Client",
+      "place": "Lathrop, CA",
+      "source": "Google"
+    },
+    {
+      "name": "Silas S.",
+      "quote": "Ajlin was very helpful during this stressful time. She took the time to explain everything to me and thoroughly answer any questions that I had during the process. I will be going back to Ajlin for next year's tax season.",
+      "role": "Individual Tax Client",
+      "place": "Fairfield, CA",
+      "source": "Google"
+    },
+    {
+      "name": "Victor L.",
+      "quote": "Gabriela helped me file my 2025 taxes and it was the best, simplest and quickest way. The value is perfect for the speed, accuracy and professionalism. I will be seeing them again for next year.",
+      "role": "Individual Tax Client",
+      "place": "San Diego, CA",
+      "source": "Yelp"
+    },
+    {
+      "name": "Sally T.",
+      "quote": "Meiling is the best. She is very organized and knowledgeable. She explains everything and helps me in every way. She is also professional and, best of all, kind. I am referring her to friends.",
+      "role": "Individual Tax Client",
+      "place": "Petaluma, CA",
+      "source": "Yelp"
+    },
+    {
+      "name": "S. L.",
+      "quote": "I found Blooming Financial recently and decided to give them a shot. I was looking for a bookkeeper as a new business owner, and I'm really glad I did. They've been easy to work with, organized, patient, and genuinely care about getting things right.",
+      "role": "Business Owner",
+      "place": "San Francisco, CA",
+      "source": "Google"
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What areas do you serve?",
+      "a": [
+        "We’re based in Cupertino and work remotely with clients throughout California, including San Jose, San Francisco, Los Angeles, San Diego and Sacramento. We meet by phone or video and exchange documents through a secure portal."
+      ]
+    },
+    {
+      "q": "How much do your services cost?",
+      "a": [
+        "The first 30-minute consultation is free. We’ll discuss your income sources, states and tax years, or the size and condition of your books. You’ll get a quote before you decide to proceed."
+      ]
+    },
+    {
+      "q": "What accounting software do you work with?",
+      "a": [
+        "We work with QuickBooks Online, Xero, FreshBooks and Wave. If you use another system, tell us which one so we can review your options."
+      ]
+    },
+    {
+      "q": "Can you clean up previous years’ books?",
+      "a": [
+        "Yes. We review your bank and credit card statements, correct transaction categories, reconcile accounts, and prepare financial statements. We can discuss both the catch-up work and ongoing monthly bookkeeping."
+      ]
+    },
+    {
+      "q": "How often will I receive financial reports?",
+      "a": [
+        "Monthly bookkeeping clients typically receive a profit and loss statement, balance sheet and cash flow report. We’ll agree on the reports and delivery schedule with you in advance."
+      ]
+    },
+    {
+      "q": "Do you handle tax preparation?",
+      "a": [
+        "Yes. We prepare federal and California returns for individuals and small businesses, including prior-year and amended returns. We can also review estimated payments and withholding."
+      ]
+    },
+    {
+      "q": "How do I send documents securely?",
+      "a": [
+        "Use the secure client portal for tax returns, IDs and statements. Keep Social Security numbers, bank details and documents out of email and the website forms. Call us if you need help accessing your portal."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{% extends 'base.html' %}
+{% from 'partials/macros.html' import page_hero, steps, faq_list, consult, pull_quote, guide_mini with context %}
+
+{% block main %}
+{{ page_hero(service.eyebrow, service.h1, service.lead, crumbs, note=(service.hero_notes[0]|safe if service.hero_notes else '')) }}
+
+{% set nd = next_by_service.get(service.slug) %}
+{% if nd %}
+<section class="nextup" data-next-deadline data-next-service="{{ service.slug }}" aria-label="Next date for this service">
+  <div class="wrap nextup__inner">
+    <p class="nextup__label">{{ icon('calendar-days') }}Next date for this service</p>
+    <p class="nextup__what"><strong data-next="date">{{ nd.label }}</strong><span data-next="title">{{ nd.title }}</span></p>
+    <p class="nextup__count" data-next="count"></p>
+    <a class="link-arrow" href="{{ url('/tools/tax-calendar/') }}">See the full calendar</a>
+  </div>
+</section>
+{% endif %}
+
+<div class="section">
+  <div class="wrap">
+    <section class="row" aria-labelledby="who-title">
+      <div class="row__head">
+        <h2 id="who-title">Who this is for</h2>
+      </div>
+      <div class="row__body stack-lg">
+        {% if service.who_intro %}<p class="lead">{{ service.who_intro }}</p>{% endif %}
+        {% if service.who %}
+        <ul class="checks checks--2">
+          {% for item in service.who %}
+          <li>{{ icon('check') }}<span>{{ item }}</span></li>
+          {% endfor %}
+        </ul>
+        {% endif %}
+      </div>
+    </section>
+
+    <section class="row" aria-labelledby="inc-title">
+      <div class="row__head">
+        <h2 id="inc-title">What's included</h2>
+      </div>
+      <div class="row__body stack-lg">
+        <ul class="checks checks--2">
+          {% for item in service.included %}
+          <li>{{ icon('check') }}<span>{{ item }}</span></li>
+          {% endfor %}
+        </ul>
+        {% if service.included_notes %}
+        <div>
+          {% for n in service.included_notes %}
+          <p class="note{% if n.kind == 'scope' %} note--scope{% endif %}">{{ n.html|safe }}</p>
+          {% endfor %}
+        </div>
+        {% endif %}
+        <div class="tagrow">
+          <p class="tagrow__label">{{ service.tags_label }}</p>
+          <ul class="tags">
+            {% for t in service.tags %}
+            <li class="tag">{{ t }}</li>
+            {% endfor %}
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="row" aria-labelledby="how-title">
+      <div class="row__head">
+        <h2 id="how-title">How we work</h2>
+        <p>The same five steps for every client, so you always know what comes next.</p>
+      </div>
+      <div class="row__body">
+        {{ steps(service.steps) }}
+      </div>
+    </section>
+
+    <section class="row" aria-labelledby="price-title">
+      <div class="row__head">
+        <h2 id="price-title">Pricing approach</h2>
+      </div>
+      <div class="row__body stack">
+        {% for p in service.pricing %}
+        <p>{{ p }}</p>
+        {% endfor %}
+        <p><a class="link-arrow" href="{{ url('/pricing/') }}">How our pricing works</a></p>
+      </div>
+    </section>
+
+    <section class="row" aria-label="A client review">
+      <div class="row__head">
+        <h2>What clients say</h2>
+        <p><a class="link-arrow" href="{{ url('/reviews/') }}">Read all reviews</a></p>
+      </div>
+      <div class="row__body">
+        {{ pull_quote(service.review_obj) }}
+      </div>
+    </section>
+
+    <section class="row" aria-labelledby="faq-title">
+      <div class="row__head">
+        <h2 id="faq-title">Questions</h2>
+      </div>
+      <div class="row__body">
+        {{ faq_list(service.faqs) }}
+      </div>
+    </section>
+
+    <section class="row" aria-labelledby="rel-title">
+      <div class="row__head">
+        <h2 id="rel-title">Related</h2>
+        <p>Guides on this topic and other services that may help.</p>
+      </div>
+      <div class="row__body stack-lg">
+        <ul class="guide-minis guide-minis--2">
+          {% for g in service_guides %}
+          <li>{{ guide_mini(g) }}</li>
+          {% endfor %}
+        </ul>
+        <ul class="rel-services">
+          {% for r in related %}
+          <li><a class="rel-service" href="{{ url(r.path) }}"><span class="rel-service__icon">{{ icon(r.icon) }}</span><span><strong>{{ r.name }}</strong><span>{{ r.blurb }}</span></span></a></li>
+          {% endfor %}
+        </ul>
+      </div>
+    </section>
+  </div>
+</div>
+
+{{ consult(service.cta, preset=page.preset) }}
+{% endblock %}
+
+{% block data %}
+{% if next_by_service.get(service.slug) %}
+<script type="application/json" id="deadline-data">{{ deadline_data|tojson }}</script>
+{% endif %}
+{% endblock %}

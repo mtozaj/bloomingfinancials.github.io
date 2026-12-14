@@ -1,0 +1,87 @@
+# Presentation fields for each service. The page copy itself (who it is for,
+# what is included, steps, pricing and FAQs) is imported word for word from
+# the current site into data/imported/services.json.
+
+- slug: individual-tax-preparation
+  cta: "Ready to file with confidence?"
+  name: Individual Tax Preparation
+  menu_group: taxes
+  icon: user-round-check
+  blurb: Federal and California personal returns
+  short: "W-2s, 1099s, RSUs, stock sales, rentals, multi-state, prior-year, and amended returns."
+  tags_label: Forms we work with
+  tags: ["Form 1040-X", "California Schedule X", "Schedule D", "Form 8949", "Form 8962", "Form 1095-A", "W-2", "1099-B", "1099-NEC", "1099-K", "1099-INT", "1099-DIV", "1099-R"]
+  preset: {client_type: individual, service: tax}
+  review: Evan S.
+
+- slug: business-tax-preparation
+  cta: "Ready to get your business return done right?"
+  name: Business Tax Preparation
+  menu_group: taxes
+  icon: briefcase-business
+  blurb: Schedule C, LLC, partnership and S corp returns
+  short: "Schedule C, LLCs, partnerships, S corporations, business deductions, California filings, and year-end tax support."
+  tags_label: Forms we work with
+  tags: ["Schedule C", "Form 1065", "California Form 568", "Form 1120-S", "California Form 100S", "Schedule K-1", "1099-NEC"]
+  preset: {client_type: business, service: tax}
+  review: Mahmoud T.
+
+- slug: tax-planning
+  cta: "Stop guessing at what you'll owe."
+  name: Tax Planning
+  menu_group: taxes
+  icon: chart-line
+  blurb: Estimated taxes and withholding reviews
+  short: "Quarterly estimates, withholding reviews, RSU planning, self-employment, and year-end projections."
+  tags_label: What we review
+  tags: ["Form W-4", "California DE 4", "Federal estimated payments", "California estimated payments", "Year-end projections"]
+  preset: {service: planning}
+  review: Silas S.
+
+- slug: irs-ftb-notice-support
+  cta: "Got a notice? Don't wait it out."
+  name: "IRS & FTB Notice Support"
+  menu_group: taxes
+  icon: file-warning
+  blurb: Letters, balances due and payment plans
+  short: "IRS and FTB notices, refund issues, balance-due letters, transcript review, payment options, and amended-return review."
+  tags_label: What we review
+  tags: ["IRS notices", "California FTB notices", "Account transcripts", "Payment plans", "Amended returns"]
+  preset: {service: notice}
+  review: Crystal M.
+
+- slug: bookkeeping
+  cta: "Let's get your books in order."
+  name: Bookkeeping
+  menu_group: operations
+  icon: calculator
+  blurb: Monthly, catch-up and clean-up
+  short: "Monthly bookkeeping, catch-up, clean-up, reconciliations, and financial reports."
+  tags_label: What you receive
+  tags: ["Profit and loss reports", "Balance sheet reports", "Account reconciliation", "Year-end tax-ready books"]
+  preset: {client_type: business, service: bookkeeping}
+  review: Sahara T.
+
+- slug: payroll
+  cta: "Make payroll one less thing to worry about."
+  name: Payroll
+  menu_group: operations
+  icon: banknote
+  blurb: Setup, recurring support and year-end forms
+  short: "Payroll setup, recurring payroll support, contractor payments, payroll-tax filing support, and year-end reporting."
+  tags_label: What we support
+  tags: ["W-2 reporting", "1099-NEC reporting", "Payroll-tax filings", "Direct deposit setup", "Contractor payments"]
+  preset: {client_type: business, service: payroll}
+  review: S. L.
+
+- slug: business-consulting
+  cta: "Let's map out your next move."
+  name: Business Consulting
+  menu_group: operations
+  icon: trending-up
+  blurb: Entity choice, cash flow and growth
+  short: "Entity discussion, S-corp election, startup planning, systems setup, cash flow, profitability, and growth."
+  tags_label: Structures we discuss
+  tags: ["Sole proprietorship", "LLC", "S corporation", "C corporation"]
+  preset: {client_type: business, service: consulting}
+  review: S. L.

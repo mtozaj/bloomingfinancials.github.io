@@ -1,0 +1,129 @@
+<header class="header" data-header>
+  <div class="wrap header__inner">
+    <a class="brand" href="{{ url('/') }}" aria-label="Blooming Financial, home"><span>Blooming Financial</span></a>
+
+    <nav class="nav" aria-label="Main">
+      <div class="nav__item" data-menu>
+        <button type="button" class="nav__link{% if page.nav == 'services' %} is-current{% endif %}" aria-expanded="false" aria-controls="menu-services">Services{{ icon('chevron-down') }}</button>
+        <div class="menu menu--wide" id="menu-services">
+          <div class="menu__panel">
+            <div class="menu__cols">
+              {% for group in site.menu_groups %}
+              <div>
+                <p class="menu__label">{{ group.label }}</p>
+                <ul class="menu__list">
+                  {% for s in services if s.menu_group == group.id %}
+                  <li><a class="menu__link" href="{{ url(s.path) }}"><span class="menu__icon">{{ icon(s.icon) }}</span><span><span class="menu__name">{{ s.name }}</span><span class="menu__desc">{{ s.blurb }}</span></span></a></li>
+                  {% endfor %}
+                </ul>
+              </div>
+              {% endfor %}
+            </div>
+            <div class="menu__foot">
+              <a class="link-arrow" href="{{ url('/services/') }}">View all services</a>
+              <span>Not sure what you need? <a href="{{ cta_href }}">Start with a free consultation</a></span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="nav__item" data-menu>
+        <button type="button" class="nav__link{% if page.nav == 'who' %} is-current{% endif %}" aria-expanded="false" aria-controls="menu-who">Who we help{{ icon('chevron-down') }}</button>
+        <div class="menu" id="menu-who">
+          <div class="menu__panel">
+            <ul class="menu__list">
+              {% for a in audiences %}
+              <li><a class="menu__link" href="{{ url('/who-we-help/' ~ a.slug ~ '/') }}"><span class="menu__icon">{{ icon(a.icon) }}</span><span><span class="menu__name">{{ a.nav }}</span></span></a></li>
+              {% endfor %}
+            </ul>
+            <div class="menu__foot"><a class="link-arrow" href="{{ url('/who-we-help/') }}">See everyone we help</a></div>
+          </div>
+        </div>
+      </div>
+
+      <a class="nav__link{% if page.nav == 'pricing' %} is-current{% endif %}" href="{{ url('/pricing/') }}">Pricing</a>
+
+      <div class="nav__item" data-menu>
+        <button type="button" class="nav__link{% if page.nav == 'resources' %} is-current{% endif %}" aria-expanded="false" aria-controls="menu-resources">Resources{{ icon('chevron-down') }}</button>
+        <div class="menu" id="menu-resources">
+          <div class="menu__panel">
+            <ul class="menu__list">
+              <li><a class="menu__link" href="{{ url('/blogs/') }}"><span class="menu__icon">{{ icon('book-open') }}</span><span><span class="menu__name">Tax guides</span><span class="menu__desc">Federal and California taxes</span></span></a></li>
+              <li><a class="menu__link" href="{{ url('/tools/tax-calendar/') }}"><span class="menu__icon">{{ icon('calendar-days') }}</span><span><span class="menu__name">Tax calendar</span><span class="menu__desc">Federal and California dates</span></span></a></li>
+              <li><a class="menu__link" href="{{ url('/tools/document-checklist/') }}"><span class="menu__icon">{{ icon('list-checks') }}</span><span><span class="menu__name">Document checklist</span><span class="menu__desc">What to gather for your return</span></span></a></li>
+            </ul>
+            <div class="menu__foot"><a class="link-arrow" href="{{ url('/tools/') }}">All free tax tools</a></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="nav__item" data-menu>
+        <button type="button" class="nav__link{% if page.nav == 'about' %} is-current{% endif %}" aria-expanded="false" aria-controls="menu-about">About{{ icon('chevron-down') }}</button>
+        <div class="menu menu--end" id="menu-about">
+          <div class="menu__panel">
+            <ul class="menu__list">
+              <li><a class="menu__link" href="{{ url('/about/') }}"><span class="menu__icon">{{ icon('landmark') }}</span><span><span class="menu__name">About us</span></span></a></li>
+              <li><a class="menu__link" href="{{ url('/reviews/') }}"><span class="menu__icon">{{ icon('star') }}</span><span><span class="menu__name">Client reviews</span></span></a></li>
+              <li><a class="menu__link" href="{{ url('/contact/') }}"><span class="menu__icon">{{ icon('mail') }}</span><span><span class="menu__name">Contact</span></span></a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <div class="header__actions">
+      <a class="header__portal" href="{{ site.portal }}" target="_blank" rel="noopener noreferrer" aria-label="Client portal, opens in a new tab">{{ icon('lock-keyhole') }}<span><span class="portal-long">Client </span>Portal</span></a>
+      <a class="btn btn--primary btn--sm header__cta" href="{{ cta_href }}">Free consultation</a>
+      <a class="nav-fallback" href="#footer-links">Menu</a>
+      <button type="button" class="header__toggle" aria-expanded="false" aria-controls="sheet" aria-label="Open menu" data-sheet-toggle>{{ icon('menu', 'header__toggle-open') }}{{ icon('x', 'header__toggle-close') }}</button>
+    </div>
+  </div>
+</header>
+
+<div class="sheet" id="sheet" hidden>
+  <nav class="sheet__inner" aria-label="Menu">
+    <details class="sheet__group">
+      <summary>Services{{ icon('chevron-down') }}</summary>
+      <ul>
+        {% for s in services %}
+        <li><a href="{{ url(s.path) }}">{{ s.name }}</a></li>
+        {% endfor %}
+        <li><a class="sheet__all" href="{{ url('/services/') }}">View all services</a></li>
+      </ul>
+    </details>
+    <details class="sheet__group">
+      <summary>Who we help{{ icon('chevron-down') }}</summary>
+      <ul>
+        {% for a in audiences %}
+        <li><a href="{{ url('/who-we-help/' ~ a.slug ~ '/') }}">{{ a.nav }}</a></li>
+        {% endfor %}
+        <li><a class="sheet__all" href="{{ url('/who-we-help/') }}">See everyone we help</a></li>
+      </ul>
+    </details>
+    <a class="sheet__link" href="{{ url('/pricing/') }}">Pricing</a>
+    <details class="sheet__group">
+      <summary>Resources{{ icon('chevron-down') }}</summary>
+      <ul>
+        <li><a href="{{ url('/blogs/') }}">Tax guides</a></li>
+        <li><a href="{{ url('/tools/') }}">All tax tools</a></li>
+        <li><a href="{{ url('/tools/tax-calendar/') }}">Tax calendar</a></li>
+        <li><a href="{{ url('/tools/document-checklist/') }}">Document checklist</a></li>
+      </ul>
+    </details>
+    <details class="sheet__group">
+      <summary>About{{ icon('chevron-down') }}</summary>
+      <ul>
+        <li><a href="{{ url('/about/') }}">About us</a></li>
+        <li><a href="{{ url('/reviews/') }}">Client reviews</a></li>
+        <li><a href="{{ url('/contact/') }}">Contact</a></li>
+      </ul>
+    </details>
+    <a class="sheet__link" href="{{ url('/contact/') }}">Contact us</a>
+    <div class="sheet__foot">
+      <a class="btn btn--primary btn--block" href="{{ cta_href }}">Request a free consultation</a>
+      <a class="btn btn--outline btn--block" href="tel:{{ site.phone_e164 }}">{{ icon('phone') }}Call {{ site.phone_display }}</a>
+      <a class="sheet__portal" href="{{ site.portal }}" target="_blank" rel="noopener noreferrer">Client Portal</a>
+      <p>Mon–Fri 8am–7pm · Sat 8am–4pm PT</p>
+    </div>
+  </nav>
+</div>

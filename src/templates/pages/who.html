@@ -1,0 +1,80 @@
+{% extends 'base.html' %}
+{% from 'partials/macros.html' import page_hero, consult, review_card with context %}
+
+{% block main %}
+{{ page_hero('Who we help', 'Tax help for the way you earn a living', imported.hub.who, crumbs) }}
+
+<section class="section" aria-labelledby="aud-title">
+  <div class="wrap">
+    <div class="intro intro--split">
+      <div>
+        <p class="eyebrow">Common situations</p>
+        <h2 id="aud-title">Where would you like to start?</h2>
+      </div>
+      <p class="intro__text">Choose a situation to see what records to gather, what we’ll review, and what to ask on your first call.</p>
+    </div>
+    <ul class="aud-grid">
+      {% for a in audiences %}
+      <li>
+        <a class="aud-tile" href="{{ url('/who-we-help/' ~ a.slug ~ '/') }}">
+          <span class="aud-tile__icon">{{ icon(a.icon) }}</span>
+          <h3>{{ a.nav }}</h3>
+          <p>{{ a.card }}</p>
+          <span class="link-arrow">See how we help</span>
+        </a>
+      </li>
+      {% endfor %}
+      <li>
+        <a class="aud-tile aud-tile--ask" href="#consultation">
+          <span class="aud-tile__icon">{{ icon('messages-square') }}</span>
+          <h3>Something else?</h3>
+          <p>W-2 households, rental property owners, families with credit questions and many others work with us too.</p>
+          <span class="link-arrow">Request a free consultation</span>
+        </a>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="section bg-mist" aria-labelledby="split-title">
+  <div class="wrap">
+    <div class="intro">
+      <p class="eyebrow">By service</p>
+      <h2 id="split-title">Or go straight to a service.</h2>
+    </div>
+    <div class="catalog">
+      {% for group in site.menu_groups %}
+      <div class="catalog__col">
+        <h3 class="catalog__label">{{ group.label }}</h3>
+        {% for s in services if s.menu_group == group.id %}
+        <a class="svc" href="{{ url(s.path) }}">
+          <span class="svc__icon">{{ icon(s.icon) }}</span>
+          <span class="svc__body"><span class="svc__name">{{ s.name }}</span><span class="svc__text">{{ s.short }}</span></span>
+          
+        </a>
+        {% endfor %}
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="rev-title">
+  <div class="wrap">
+    <div class="intro intro--split">
+      <div>
+        <p class="eyebrow">Client reviews</p>
+        <h2 id="rev-title">Individuals and business owners, in their own words.</h2>
+      </div>
+      <p class="intro__text"><a class="link-arrow" href="{{ url('/reviews/') }}">Read all reviews</a></p>
+    </div>
+    <div class="grid-3">
+      {% for r in reviews if r.name in ['Crystal M.', 'S. L.', 'Silas S.'] %}
+      {{ review_card(r) }}
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+{{ consult('Not sure where you fit?', "Tell us what is going on. We'll walk through your situation and next steps.") }}
+{% endblock %}

@@ -1,0 +1,248 @@
+{
+  "meta": {
+    "title": "Services | Tax, Bookkeeping & Payroll in California | Blooming Financial",
+    "description": "Tax preparation, bookkeeping, payroll, tax planning, IRS & FTB notice support, and business consulting for individuals and small businesses across California.",
+    "og_title": "Services | Tax, Bookkeeping & Payroll in California | Blooming Financial",
+    "og_description": "Tax preparation, bookkeeping, payroll, tax planning, IRS & FTB notice support, and business consulting for individuals and small businesses across California.",
+    "og_type": "website",
+    "twitter_title": "Services | Blooming Financial",
+    "twitter_description": "Tax, bookkeeping, payroll, planning, IRS/FTB notice support, and consulting across California.",
+    "jsonld": [
+      {
+        "@context": "https://schema.org",
+        "@type": "AccountingService",
+        "name": "Blooming Financial",
+        "url": "https://www.bloomingfinancials.com/",
+        "logo": "https://www.bloomingfinancials.com/apple-touch-icon.png",
+        "image": "https://www.bloomingfinancials.com/apple-touch-icon.png",
+        "description": "Blooming Financial provides bookkeeping, tax preparation, payroll, tax planning, and business consulting services for individuals and small businesses across California.",
+        "telephone": "+1-408-365-4671",
+        "email": "info@bloomingfinancials.com",
+        "priceRange": "$$",
+        "areaServed": {
+          "@type": "State",
+          "name": "California"
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday"
+            ],
+            "opens": "08:00",
+            "closes": "19:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": "Saturday",
+            "opens": "08:00",
+            "closes": "16:00"
+          }
+        ],
+        "sameAs": [
+          "https://www.instagram.com/bloomingfinancial/",
+          "https://www.yelp.com/biz/blooming-financial-cupertino",
+          "https://maps.app.goo.gl/M9mnPVoVzsPRMNb89"
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://www.bloomingfinancials.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Services",
+            "item": "https://www.bloomingfinancials.com/services/"
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Do you work with clients remotely throughout California?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. We work with clients across California through secure document upload, video calls, and email. Whether you are in Cupertino, San Jose, San Francisco, Los Angeles, San Diego, Sacramento, or anywhere else in the state, you can work with us fully remotely."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can you handle both individual and business tax returns?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. We prepare individual returns, business returns, and combined situations where an owner needs both their personal and business returns coordinated together."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "I am behind on past tax returns. Can you still help?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. We help clients catch up on unfiled federal and California returns, review what records are available, request transcripts when needed, and prepare prior-year and amended returns so accounts can be brought current."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can you file prior-year tax returns?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. We prepare prior-year federal and California returns, review available records, request IRS or FTB transcripts when documents are missing, and file the returns needed to bring your account current. If amended returns are needed, we review those as well."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "My books are not ready for tax season. Can you help?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. We offer catch-up and clean-up bookkeeping so the year is organized before the return is prepared. This is one of the most common reasons clients come to us."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "We received an IRS or California FTB notice. What should we do?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Tell us which agency sent the notice and when a response is due. Once you have portal access, upload every page there. Please keep tax documents out of email and website forms. We review the issue, confirm what the agency is asking for, gather supporting records, and help determine the next steps. Depending on the situation, this may include an amended return, a payment plan, or a written response."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "I need to make estimated tax payments. Can you help me figure out how much to pay?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. We review federal and California estimated payments and withholding for self-employed individuals, business owners, and clients with stock sales, rentals, or large RSU awards. RSUs are generally wage compensation, while a later stock sale creates a separate capital gain or loss."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "h1": "Tax Preparation, Bookkeeping, Payroll & Business Services in California",
+  "lead": "Blooming Financial helps individuals and small business owners stay organized, compliant, and prepared throughout the year. We provide tax preparation, bookkeeping, payroll, tax planning, and business consulting services for clients across California, including Cupertino, the Bay Area, Los Angeles, San Diego, Sacramento, and surrounding communities.",
+  "badges": [
+    "Tax Preparation, Bookkeeping, Payroll & Business Services in California Blooming Financial helps individuals and small business owners stay organized, compliant, and prepared throughout the year. We provide tax preparation, bookkeeping, payroll, tax planning, and business consulting services for clients across California, including Cupertino, the Bay Area, Los Angeles, San Diego, Sacramento, and surrounding communities. Request Free Consultation"
+  ],
+  "services_intro": "Seven focused services for individuals, families, and California small businesses.",
+  "cards": [
+    {
+      "href": "/services/individual-tax-preparation/",
+      "name": "Individual Tax Preparation",
+      "text": "W-2s, 1099s, RSUs, stock sales, rentals, multi-state, prior-year, and amended returns."
+    },
+    {
+      "href": "/services/business-tax-preparation/",
+      "name": "Business Tax Preparation",
+      "text": "Schedule C, LLCs, partnerships, S corporations, business deductions, California filings, and year-end tax support."
+    },
+    {
+      "href": "/services/tax-planning/",
+      "name": "Tax Planning & Estimated Taxes",
+      "text": "Quarterly estimates, withholding reviews, RSU planning, self-employment, and year-end projections."
+    },
+    {
+      "href": "/services/bookkeeping/",
+      "name": "Bookkeeping Services",
+      "text": "Monthly bookkeeping, catch-up, clean-up, reconciliations, and financial reports."
+    },
+    {
+      "href": "/services/payroll/",
+      "name": "Payroll Services",
+      "text": "Payroll setup, recurring payroll support, contractor payments, payroll-tax filing support, and year-end reporting."
+    },
+    {
+      "href": "/services/irs-ftb-notice-support/",
+      "name": "IRS & FTB Notice Support",
+      "text": "IRS and FTB notices, refund issues, balance-due letters, transcript review, payment options, and amended-return review."
+    },
+    {
+      "href": "/services/business-consulting/",
+      "name": "Business Consulting",
+      "text": "Entity discussion, S-corp election, startup planning, systems setup, cash flow, profitability, and growth."
+    }
+  ],
+  "who": "We work with individuals, families, self-employed professionals, and small business owners across California. Our clients include W-2 employees, tech employees with RSUs or stock sales, freelancers, consultants, rental property owners, restaurant owners, service businesses, e-commerce sellers, contractors, health and wellness professionals, and growing businesses that need tax and bookkeeping support.",
+  "steps": [
+    {
+      "title": "Free consultation",
+      "text": "We learn about your situation, income sources, business activity, deadlines, and what type of support you need."
+    },
+    {
+      "title": "Clear next steps and pricing",
+      "text": "We explain what's needed, what documents to gather, and how pricing will be determined."
+    },
+    {
+      "title": "Secure document collection",
+      "text": "You upload documents through the secure portal, and we follow up if anything is missing or unclear."
+    },
+    {
+      "title": "Preparation, review, or setup",
+      "text": "We prepare the return, organize the books, review the notice, set up payroll support, or complete the agreed service."
+    },
+    {
+      "title": "Review and final steps",
+      "text": "We review the results with you, explain balances or refunds when applicable, and guide you on e-filing, payment options, or next steps."
+    }
+  ],
+  "pricing": [
+    "Pricing depends on the type of service, filing complexity, number of income sources, number of states, business activity, bookkeeping condition, payroll needs, and whether prior-year or amended filings are involved. During the consultation, we review your situation and provide clear pricing before work begins.",
+    "We work with common bookkeeping, payroll, and tax systems and can help organize your records into a tax-ready format. Our process also uses secure document collection and professional tax software for return preparation."
+  ],
+  "faqs": [
+    {
+      "q": "Do you work with clients remotely throughout California?",
+      "a": [
+        "Yes. We work with clients across California through secure document upload, video calls, and email. Whether you are in Cupertino, San Jose, San Francisco, Los Angeles, San Diego, Sacramento, or anywhere else in the state, you can work with us fully remotely."
+      ]
+    },
+    {
+      "q": "Can you handle both individual and business tax returns?",
+      "a": [
+        "Yes. We prepare individual returns, business returns, and combined situations where an owner needs both their personal and business returns coordinated together."
+      ]
+    },
+    {
+      "q": "I am behind on past tax returns. Can you still help?",
+      "a": [
+        "Yes. We help clients catch up on unfiled federal and California returns, review what records are available, request transcripts when needed, and prepare prior-year and amended returns so accounts can be brought current."
+      ]
+    },
+    {
+      "q": "Can you file prior-year tax returns?",
+      "a": [
+        "Yes. We prepare prior-year federal and California returns, review available records, request IRS or FTB transcripts when documents are missing, and file the returns needed to bring your account current. If amended returns are needed, we review those as well."
+      ]
+    },
+    {
+      "q": "My books are not ready for tax season. Can you help?",
+      "a": [
+        "Yes. We offer catch-up and clean-up bookkeeping so the year is organized before the return is prepared. This is one of the most common reasons clients come to us."
+      ]
+    },
+    {
+      "q": "We received an IRS or California FTB notice. What should we do?",
+      "a": [
+        "Tell us which agency sent the notice and when a response is due. Once you have portal access, upload every page there. Please keep tax documents out of email and website forms. We review the issue, confirm what the agency is asking for, gather supporting records, and help determine the next steps. Depending on the situation, this may include an amended return, a payment plan, or a written response."
+      ]
+    },
+    {
+      "q": "I need to make estimated tax payments. Can you help me figure out how much to pay?",
+      "a": [
+        "Yes. We review federal and California estimated payments and withholding for self-employed individuals, business owners, and clients with stock sales, rentals, or large RSU awards. RSUs are generally wage compensation, while a later stock sale creates a separate capital gain or loss."
+      ]
+    }
+  ]
+}

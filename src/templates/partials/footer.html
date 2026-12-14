@@ -1,0 +1,73 @@
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__top" id="footer-links">
+      <div class="footer__brand">
+        <a class="brand brand--light" href="{{ url('/') }}" aria-label="Blooming Financial, home"><span>Blooming Financial</span></a>
+        <p>Tax preparation, bookkeeping and payroll for individuals and small businesses across California.</p>
+        <ul class="footer__creds">
+          <li>{{ icon('badge-check') }}CTEC Registered Tax Preparer</li>
+          <li>{{ icon('file-check-2') }}Authorized IRS e-file Provider</li>
+        </ul>
+        <p class="footer__social">Find us on <a href="{{ site.instagram }}" target="_blank" rel="noopener noreferrer">Instagram</a>, <a href="{{ site.yelp }}" target="_blank" rel="noopener noreferrer">Yelp</a> and <a href="{{ site.google_maps }}" target="_blank" rel="noopener noreferrer">Google</a></p>
+      </div>
+      <nav class="footer__col" aria-label="Services">
+        <h2>Services</h2>
+        <ul>
+          {% for s in services %}
+          <li><a href="{{ url(s.path) }}">{{ s.name }}</a></li>
+          {% endfor %}
+        </ul>
+      </nav>
+      <nav class="footer__col" aria-label="Who we help">
+        <h2>Who we help</h2>
+        <ul>
+          {% for a in audiences %}
+          <li><a href="{{ url('/who-we-help/' ~ a.slug ~ '/') }}">{{ a.nav }}</a></li>
+          {% endfor %}
+        </ul>
+        <h2 class="footer__h2-gap">Resources</h2>
+        <ul>
+          <li><a href="{{ url('/blogs/') }}">Tax guides</a></li>
+          <li><a href="{{ url('/tools/') }}">All free tax tools</a></li>
+          <li><a href="{{ url('/tools/tax-calendar/') }}">Tax calendar</a></li>
+          <li><a href="{{ url('/tools/document-checklist/') }}">Document checklist</a></li>
+        </ul>
+      </nav>
+      <nav class="footer__col" aria-label="Company">
+        <h2>Company</h2>
+        <ul>
+          <li><a href="{{ url('/about/') }}">About us</a></li>
+          <li><a href="{{ url('/reviews/') }}">Client reviews</a></li>
+          <li><a href="{{ url('/pricing/') }}">Pricing</a></li>
+          <li><a href="{{ url('/contact/') }}">Contact</a></li>
+          <li><a href="{{ site.portal }}" target="_blank" rel="noopener noreferrer">Client Portal</a></li>
+        </ul>
+      </nav>
+      <div class="footer__col footer__contact">
+        <h2>Contact</h2>
+        <ul>
+          <li>{{ icon('phone') }}<a href="tel:{{ site.phone_e164 }}">{{ site.phone_display }}</a></li>
+          <li>{{ icon('mail') }}<a href="mailto:{{ site.email }}">{{ site.email }}</a></li>
+          <li>{{ icon('clock') }}<span>Mon–Fri: 8am–7pm PT<br>Sat: 8am–4pm PT<br>Sun: Closed</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-opt" data-option-note hidden>
+      <span>Optional analytics and ad measurement are off. You can use the site without them.</span>
+      <a href="{{ url('/privacy/') }}#cookies" data-privacy-choices>Manage my choices</a>
+    </div>
+    <div class="footer__bottom">
+      <p>© {{ year }} Blooming Financial. All rights reserved.</p>
+      <ul>
+        <li><a href="{{ url('/privacy/') }}">Privacy Policy</a></li>
+        <li><a href="{{ url('/terms/') }}">Terms of Service</a></li>
+        <li><a href="{{ url('/privacy/') }}#cookies" data-privacy-choices>Cookie Preferences</a></li>
+        <li><a href="{{ url('/privacy/') }}#do-not-sell" data-privacy-choices="dns">Do Not Sell or Share My Personal Information</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+<nav class="actionbar" aria-label="Quick actions" data-actionbar>
+  <a class="actionbar__call" href="tel:{{ site.phone_e164 }}">{{ icon('phone') }}<span>Call</span></a>
+  <a class="btn btn--primary actionbar__cta" href="{{ cta_href }}">Free consultation</a>
+</nav>

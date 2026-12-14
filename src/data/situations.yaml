@@ -1,0 +1,93 @@
+# The "Find your situation" explorer on the homepage. Text is taken from the
+# matching service page or FAQ on the current site; points come from each
+# service's "What's included" list.
+
+- id: personal-return
+  label: I need my personal taxes prepared
+  icon: user-round-check
+  title: Individual Tax Preparation
+  text: "We prepare returns for employees, freelancers, investors and rental property owners. We can also help if you moved states, missed a year or need to correct a return."
+  points: ["Federal and California return preparation", "Multi-state and part-year resident returns", "E-filing when eligible"]
+  link: {label: "About Individual Tax Preparation", path: "/services/individual-tax-preparation/"}
+  preset: {client_type: individual, service: tax}
+
+- id: rsus
+  label: I have RSUs or sold company stock
+  icon: chart-no-axes-combined
+  title: RSUs and stock sales
+  text: "Your brokerage statement may leave out income already reported on your W-2. We compare your stock plan records with your 1099-B and check the cost basis for each sale."
+  points: ["RSU and stock sale reporting", "Cost-basis review for brokerage statements", "RSU withholding review"]
+  link: {label: "Help for tech employees with RSUs", path: "/who-we-help/tech-employees-rsus/"}
+  preset: {client_type: individual, service: tax}
+
+- id: self-employed
+  label: I'm self-employed or freelance
+  icon: laptop
+  title: Self-employed and freelancers
+  text: "Schedule C returns, quarterly estimated payments, and books that are ready when tax season arrives, for freelancers, consultants and 1099 contractors across California."
+  points: ["Schedule C for eligible sole proprietors and single-member LLCs", "Quarterly estimated tax calculations", "Income and expense categorization"]
+  link: {label: "Help for the self-employed", path: "/who-we-help/self-employed/"}
+  preset: {client_type: individual, service: tax}
+
+- id: business
+  label: I own a small business
+  icon: store
+  title: Small business owners
+  text: "Federal and California business returns for sole proprietors, LLCs, partnerships, and S corporations, coordinated with your personal return, bookkeeping, and estimated taxes."
+  points: ["S-corporation returns (Form 1120-S and California Form 100S)", "Coordination of business and individual returns", "California $800 minimum tax and LLC fee guidance"]
+  link: {label: "Help for small business owners", path: "/who-we-help/small-business-owners/"}
+  preset: {client_type: business, service: tax}
+
+- id: books
+  label: My books are behind
+  icon: calculator
+  title: Catch-up and clean-up bookkeeping
+  text: "Tell us which month was last reconciled and how many accounts you use. We’ll work through missing records and correct entries before preparing your financial statements."
+  points: ["Catch-up bookkeeping", "Clean-up bookkeeping", "Year-end tax-ready books"]
+  link: {label: "About Bookkeeping", path: "/services/bookkeeping/"}
+  preset: {client_type: business, service: bookkeeping}
+
+- id: payroll
+  label: I need help with payroll
+  icon: banknote
+  title: Payroll
+  text: "Payroll setup, recurring payroll support, contractor payments, and year-end W-2 and 1099 reporting, coordinated with your bookkeeping and business tax return."
+  points: ["Payroll setup support", "Payroll-tax filing coordination", "W-2 and 1099 year-end reporting support"]
+  link: {label: "About Payroll", path: "/services/payroll/"}
+  preset: {client_type: business, service: payroll}
+
+- id: notice
+  label: I got an IRS or FTB notice
+  icon: file-warning
+  title: "IRS & FTB Notice Support"
+  text: "Have the response date handy. Once you have portal access, upload all pages of the notice there. We review the issue, confirm what the agency is asking for, gather supporting records, and help determine the next steps. Depending on the situation, this may include an amended return, a payment plan, or a written response."
+  points: ["Notice review", "Transcript review", "Payment-plan guidance"]
+  link: {label: "About IRS & FTB Notice Support", path: "/services/irs-ftb-notice-support/"}
+  preset: {service: notice}
+
+- id: unfiled
+  label: I haven't filed in a while
+  icon: history
+  title: Prior-year and unfiled returns
+  text: "We help clients catch up on unfiled federal and California returns, review what records are available, request transcripts when needed, and prepare prior-year and amended returns so accounts can be brought current."
+  points: ["Prior-year returns", "Amended returns (Form 1040-X and California Schedule X)", "IRS or FTB transcripts requested when documents are missing"]
+  link: {label: "Help getting current", path: "/who-we-help/behind-on-taxes/"}
+  preset: {}
+
+- id: owed
+  label: I owed more than I expected
+  icon: chart-line
+  title: Tax Planning
+  text: "We use current-year income projections, withholding, and credits alongside last year's return to recommend W-4/DE 4 changes or estimated payments. A safe harbor can avoid an underpayment penalty while still leaving a balance due at filing."
+  points: ["W-4 and California DE 4 withholding review", "Federal and California estimated payments", "Year-end tax projections"]
+  link: {label: "About Tax Planning", path: "/services/tax-planning/"}
+  preset: {service: planning}
+
+- id: starting
+  label: I'm starting a business
+  icon: sprout
+  title: New businesses
+  text: "We help you think through entity choice, bookkeeping setup, payroll versus contractor decisions, and what to expect in your first tax year so you don't get surprised."
+  points: ["Entity discussion (sole proprietorship, LLC, S corp, C corp)", "Bookkeeping system setup", "Payroll and contractor setup discussion"]
+  link: {label: "Help for new businesses", path: "/who-we-help/new-businesses/"}
+  preset: {client_type: business, service: consulting}

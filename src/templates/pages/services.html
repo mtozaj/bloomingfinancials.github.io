@@ -1,0 +1,102 @@
+{% extends 'base.html' %}
+{% from 'partials/macros.html' import page_hero, steps, faq_list, consult with context %}
+
+{% block main %}
+{{ page_hero('Services', hub.h1, hub.lead, crumbs) }}
+
+<section class="section" id="services-grid" aria-labelledby="svc-title">
+  <div class="wrap">
+    <div class="intro intro--split">
+      <div>
+        <p class="eyebrow">Our services</p>
+        <h2 id="svc-title">Seven services that work together.</h2>
+      </div>
+      <p class="intro__text">{{ hub.services_intro }}</p>
+    </div>
+    <ul class="svc-cards">
+      {% for s in services %}
+      <li>
+        <a class="svc-card" id="{{ s.slug }}" href="{{ url(s.path) }}">
+          <span class="svc-card__icon">{{ icon(s.icon) }}</span>
+          <h3>{{ s.name }}</h3>
+          <p>{{ s.short }}</p>
+          <span class="link-arrow">Learn more</span>
+        </a>
+      </li>
+      {% endfor %}
+      <li>
+        <a class="svc-card svc-card--ask" href="{{ cta_href }}">
+          <span class="svc-card__icon">{{ icon('circle-help') }}</span>
+          <h3>Not sure which one you need?</h3>
+          <p>Tell us what is going on and we will point you to the right service.</p>
+          <span class="link-arrow">Request a free consultation</span>
+        </a>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="section bg-mist" aria-labelledby="who-title">
+  <div class="wrap">
+    <div class="intro intro--split">
+      <div>
+        <p class="eyebrow">Who we help</p>
+        <h2 id="who-title">Individuals, families and small business owners across California.</h2>
+      </div>
+      <p class="intro__text">{{ hub.who }}</p>
+    </div>
+    <ul class="aud-cards">
+      {% for a in audiences %}
+      <li>
+        <a class="aud-card" href="{{ url('/who-we-help/' ~ a.slug ~ '/') }}">
+          <span class="aud-card__icon">{{ icon(a.icon) }}</span>
+          <span class="aud-card__body"><span class="aud-card__name">{{ a.nav }}</span><span class="aud-card__text">{{ a.card }}</span></span>
+          
+        </a>
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="how-title">
+  <div class="wrap">
+    <div class="intro intro--split">
+      <div>
+        <p class="eyebrow">How we work</p>
+        <h2 id="how-title">Five clear steps, from first call to filed return.</h2>
+      </div>
+      <p class="intro__text">Every engagement follows the same path, so you always know what happens next and what we need from you.</p>
+    </div>
+    {{ steps(hub.steps, 'steps--row') }}
+  </div>
+</section>
+
+<section class="section bg-mist" aria-labelledby="price-title">
+  <div class="wrap split">
+    <div class="split__head">
+      <p class="eyebrow">Pricing approach</p>
+      <h2 id="price-title">Clear pricing before work begins.</h2>
+    </div>
+    <div class="split__body stack">
+      {% for p in hub.pricing %}
+      <p>{{ p }}</p>
+      {% endfor %}
+      <p><a class="link-arrow" href="{{ url('/pricing/') }}">How our pricing works</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="faq-title">
+  <div class="wrap faq-home">
+    <div class="faq-home__head">
+      <p class="eyebrow">Questions</p>
+      <h2 id="faq-title">Frequently asked questions</h2>
+      <p>If yours is not here, call <a href="tel:{{ site.phone_e164 }}">{{ site.phone_display }}</a> or <a href="{{ url('/contact/') }}">send us a message</a>.</p>
+    </div>
+    {{ faq_list(hub.faqs) }}
+  </div>
+</section>
+
+{{ consult('Ready to get started?') }}
+{% endblock %}

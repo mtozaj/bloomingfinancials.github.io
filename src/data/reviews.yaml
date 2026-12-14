@@ -1,0 +1,36 @@
+# Extra fields for the reviews imported from the current homepage. Quotes,
+# names, places and sources are never edited here: they come straight from
+# data/imported/home.json. Add a new review to the site only when it is a real
+# one, with its source.
+- name: Mahmoud T.
+  kind: business
+  featured: true
+  highlight: "They made what could have been a complicated tax situation feel manageable and straightforward."
+- name: Sahara T.
+  kind: business
+  featured: true
+  highlight: "I felt supported, never judged, and they made something stressful like bookkeeping feel simple and manageable."
+- name: Crystal M.
+  kind: individual
+  featured: false
+  highlight: "This was the only company that listened to my somewhat difficult case and reassured me they could take care of my financial obligations."
+- name: Evan S.
+  kind: individual
+  featured: true
+  highlight: "They handled my return with diligence and speed without sacrificing attention to detail."
+- name: Silas S.
+  kind: individual
+  featured: false
+  highlight: "She took the time to explain everything to me and thoroughly answer any questions that I had during the process."
+- name: Victor L.
+  kind: individual
+  featured: false
+  highlight: "The value is perfect for the speed, accuracy and professionalism."
+- name: Sally T.
+  kind: individual
+  featured: false
+  highlight: "She explains everything and helps me in every way."
+- name: S. L.
+  kind: business
+  featured: false
+  highlight: "They've been easy to work with, organized, patient, and genuinely care about getting things right."

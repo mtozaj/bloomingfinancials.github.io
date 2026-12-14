@@ -1,0 +1,50 @@
+*, *::before, *::after { box-sizing: border-box; }
+body, h1, h2, h3, h4, p, figure, blockquote, dl, dd, ol, ul, fieldset, legend { margin: 0; padding: 0; }
+ul[class], ol[class] { list-style: none; }
+img, svg, canvas { display: block; max-width: 100%; }
+img { height: auto; }
+button, input, select, textarea { font: inherit; color: inherit; }
+button { background: none; border: 0; padding: 0; cursor: pointer; }
+fieldset { border: 0; min-width: 0; }
+table { border-collapse: collapse; }
+[hidden] { display: none !important; }
+
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}
+body {
+  background: var(--paper);
+  color: var(--ink-2);
+  font-family: var(--font-sans);
+  font-size: var(--fs-body);
+  line-height: 1.65;
+  font-kerning: normal;
+  font-variant-numeric: lining-nums;   /* form numbers and dates read better than old-style figures */
+  -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
+}
+/* Paints the band under a phone's status bar so nothing scrolls into it. */
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 60; background: var(--paper); }
+
+h1, h2, h3, h4 { color: var(--ink); text-wrap: balance; }
+h1, h2, .display { font-family: var(--font-display); font-weight: 500; letter-spacing: -.012em; line-height: 1.04; }
+h1 { font-size: var(--fs-h1); }
+h2 { font-size: var(--fs-h2); line-height: 1.08; }
+h3 { font-size: var(--fs-h3); font-weight: 650; line-height: 1.3; letter-spacing: -.005em; }
+h4 { font-size: 1rem; font-weight: 650; line-height: 1.35; }
+p { text-wrap: pretty; }
+strong { font-weight: 650; color: var(--ink); }
+a { color: var(--blue-600); text-decoration-thickness: 1px; text-underline-offset: .18em; }
+a:hover { color: var(--blue-700); }
+:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; border-radius: 4px; }
+::selection { background: #cfe3f6; color: var(--ink); }
+[id] { scroll-margin-top: calc(var(--header-h) + 20px); }
+[tabindex="-1"]:focus { outline: none; }
+
+.icon { width: 1.25em; height: 1.25em; flex: none; }
+
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+.skip { position: absolute; left: 12px; top: -60px; z-index: 100; background: var(--paper); color: var(--blue-700); padding: .7rem 1rem; border-radius: var(--r-sm); box-shadow: var(--shadow-md); font-weight: 600; }
+.skip:focus { top: calc(env(safe-area-inset-top, 0px) + 12px); }

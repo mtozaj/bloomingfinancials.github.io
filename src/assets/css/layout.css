@@ -1,0 +1,43 @@
+.wrap { max-width: var(--wrap); margin-inline: auto; padding-left: var(--gutter-l); padding-right: var(--gutter-r); }
+.wrap--narrow { max-width: 860px; }
+.wrap--mid { max-width: 1040px; }
+
+.section { padding-block: var(--section); }
+.section--tight { padding-block: calc(var(--section) * .62); }
+.section--flush-top { padding-top: 0; }
+.bg-mist { background: var(--mist); }
+.bg-sky { background: var(--sky); }
+.bg-navy { background: var(--navy); color: var(--on-navy); }
+.bg-navy h1, .bg-navy h2, .bg-navy h3, .bg-navy h4, .bg-navy strong { color: #fff; }
+.rule-top { border-top: 1px solid var(--line); }
+
+/* Section intro: heading on the left, supporting line beside it on wide screens. */
+.intro { display: grid; gap: 1rem 3rem; margin-bottom: clamp(2rem, 4vw, 3.25rem); }
+.intro__text { max-width: 60ch; color: var(--ink-2); font-size: var(--fs-lead); }
+@media (min-width: 900px) {
+  .intro--split { grid-template-columns: minmax(0, 1fr) minmax(0, .9fr); align-items: end; }
+}
+.intro--center { text-align: center; justify-items: center; }
+.intro--center .intro__text { margin-inline: auto; }
+
+/* Editorial rows used on inner pages: label column, content column. */
+.row { display: grid; gap: 1.5rem 4rem; padding-block: clamp(2.5rem, 5vw, 4.25rem); border-top: 1px solid var(--line); }
+.row:first-child { border-top: 0; padding-top: 0; }
+.row:last-child { padding-bottom: 0; }
+.row__head p { margin-top: .85rem; max-width: 34ch; color: var(--ink-3); font-size: var(--fs-small); }
+.row__body { min-width: 0; }
+@media (min-width: 900px) {
+  .row { grid-template-columns: minmax(0, 300px) minmax(0, 1fr); }
+  .row__head { position: sticky; top: calc(var(--header-h) + 28px); align-self: start; }
+}
+
+.grid-2, .grid-3, .grid-4 { display: grid; gap: 1.25rem; }
+@media (min-width: 700px) { .grid-2, .grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); } .grid-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1000px) { .grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); } .grid-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+
+.stack > * + * { margin-top: 1rem; }
+.stack-lg > * + * { margin-top: 1.75rem; }
+.cluster { display: flex; flex-wrap: wrap; gap: .75rem 1rem; align-items: center; }
+
+/* Keeps page content clear of the phone action bar. */
+@media (max-width: 1023px) { .page { padding-bottom: calc(68px + env(safe-area-inset-bottom, 0px)); } }

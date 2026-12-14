@@ -1,20 +1,20 @@
 {
-  "name": "bloomingfinancials.github.io",
-  "version": "1.0.0",
-  "description": "Static website for Blooming Financial, a tax preparation, bookkeeping, payroll, tax planning, and business consulting firm serving individuals and small businesses.",
-  "main": "index.js",
+  "name": "blooming-financial-website",
+  "version": "2.0.0",
+  "description": "Blooming Financial website: tax preparation, bookkeeping and payroll in California.",
   "scripts": {
-    "test": "node --test tests/*.test.cjs"
+    "build": "python3 build.py",
+    "build:staging": "python3 build.py --staging",
+    "build:preview": "python3 build.py --preview",
+    "test": "python3 build.py && python3 build.py --staging && node --test tests/*.test.cjs",
+    "qa": "node tools/qa.js dist && node tools/a11y.js dist && node tools/interact.js staging _shots && node tools/clock.js dist",
+    "serve": "python3 -m http.server 4173 --directory staging"
   },
-  "repository": {
-    "type": "git",
-    "url": "http://local_proxy@127.0.0.1:33905/git/mtozaj/bloomingfinancials.github.io"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
   "devDependencies": {
-    "jsdom": "26.1.0",
-    "tailwindcss": "^3.4.17"
-  }
+    "axe-core": "^4.14.0",
+    "jsdom": "^26.1.0",
+    "lucide-static": "^1.72.0",
+    "playwright": "^1.66.0"
+  },
+  "private": true
 }

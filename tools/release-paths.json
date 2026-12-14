@@ -1,0 +1,212 @@
+{
+  "paths": [
+    "/",
+    "/services/",
+    "/services/individual-tax-preparation/",
+    "/services/business-tax-preparation/",
+    "/services/tax-planning/",
+    "/services/irs-ftb-notice-support/",
+    "/services/bookkeeping/",
+    "/services/payroll/",
+    "/services/business-consulting/",
+    "/who-we-help/",
+    "/who-we-help/tech-employees-rsus/",
+    "/who-we-help/self-employed/",
+    "/who-we-help/small-business-owners/",
+    "/who-we-help/new-businesses/",
+    "/who-we-help/behind-on-taxes/",
+    "/pricing/",
+    "/about/",
+    "/reviews/",
+    "/consultation/",
+    "/contact/",
+    "/blogs/",
+    "/blogs/2026-tax-documents-to-gather-before-filing-in-2027.html",
+    "/blogs/2025-tax-law-changes.html",
+    "/blogs/rsus-stock-sales-explained.html",
+    "/blogs/w4-de4-withholding-guide-california.html",
+    "/blogs/llc-s-corp-c-corp-california.html",
+    "/blogs/top-tax-credits-california-families.html",
+    "/blogs/payroll-compliance-checklist-california.html",
+    "/blogs/startup-tax-deductions.html",
+    "/tools/",
+    "/tools/tax-calendar/",
+    "/tools/document-checklist/",
+    "/privacy/",
+    "/terms/"
+  ],
+  "anchors": {
+    "/": [
+      "about",
+      "consultation",
+      "contact",
+      "home",
+      "services",
+      "testimonials"
+    ],
+    "/blogs/": [
+      "main-content"
+    ],
+    "/blogs/2025-tax-law-changes.html": [
+      "california",
+      "checklist",
+      "ctc",
+      "faq",
+      "main-content",
+      "salt",
+      "schedule-1a",
+      "sources",
+      "standard-deduction",
+      "trump-accounts",
+      "why-2025"
+    ],
+    "/blogs/llc-s-corp-c-corp-california.html": [
+      "c-corp",
+      "california",
+      "comparison",
+      "decision",
+      "faq",
+      "llc",
+      "main-content",
+      "overview",
+      "owner-pay",
+      "s-corp",
+      "sources",
+      "switching"
+    ],
+    "/blogs/payroll-compliance-checklist-california.html": [
+      "california",
+      "each-pay",
+      "faq",
+      "main-content",
+      "monthly",
+      "pitfalls",
+      "quarterly",
+      "setup",
+      "sources",
+      "year-end"
+    ],
+    "/blogs/rsus-stock-sales-explained.html": [
+      "basis",
+      "checklist",
+      "faq",
+      "forms",
+      "gains",
+      "main-content",
+      "one-minute",
+      "paycheck",
+      "planning",
+      "scenarios",
+      "sources",
+      "timeline",
+      "twice",
+      "wash-sales"
+    ],
+    "/blogs/startup-tax-deductions.html": [
+      "bonus-deductions",
+      "california-taxes",
+      "equipment",
+      "faq",
+      "health-insurance",
+      "home-office",
+      "main-content",
+      "rd-credit",
+      "sources",
+      "startup-costs"
+    ],
+    "/blogs/top-tax-credits-california-families.html": [
+      "california-credits",
+      "checklist",
+      "coordination-tips",
+      "faq",
+      "federal-credits",
+      "main-content",
+      "sources"
+    ],
+    "/blogs/w4-de4-withholding-guide-california.html": [
+      "before-you-start",
+      "bonuses",
+      "cheat-sheet",
+      "common-scenarios",
+      "de4",
+      "faq",
+      "main-content",
+      "overview",
+      "penalties",
+      "sources",
+      "step-by-step",
+      "w4-basics"
+    ],
+    "/privacy/": [
+      "cookies",
+      "do-not-sell",
+      "main-content",
+      "retention",
+      "third-parties"
+    ],
+    "/services/": [
+      "main-content",
+      "services-grid",
+      "individual-tax-preparation",
+      "business-tax-preparation",
+      "tax-planning",
+      "bookkeeping",
+      "payroll",
+      "irs-ftb-notice-support",
+      "business-consulting"
+    ],
+    "/services/bookkeeping/": [
+      "main-content"
+    ],
+    "/services/business-consulting/": [
+      "main-content"
+    ],
+    "/services/business-tax-preparation/": [
+      "main-content"
+    ],
+    "/services/individual-tax-preparation/": [
+      "main-content"
+    ],
+    "/services/irs-ftb-notice-support/": [
+      "main-content"
+    ],
+    "/services/payroll/": [
+      "main-content"
+    ],
+    "/services/tax-planning/": [
+      "main-content"
+    ],
+    "/terms/": [
+      "main-content"
+    ]
+  },
+  "files": [
+    "/40cdcd4ea22243648258220d2ad3372c.txt",
+    "/BingSiteAuth.xml",
+    "/android-chrome-192x192.png",
+    "/android-chrome-512x512.png",
+    "/apple-touch-icon.png",
+    "/blooming-financial-logo.png",
+    "/blooming-financial-logo.svg",
+    "/favicon-16x16.png",
+    "/favicon-32x32.png",
+    "/favicon-48x48.png",
+    "/favicon-96x96.png",
+    "/favicon.ico",
+    "/favicon.svg",
+    "/maskable-512x512.png",
+    "/og-image.png",
+    "/safari-pinned-tab.svg",
+    "/site.webmanifest"
+  ],
+  "redirects": {
+    "/blogs/2026-tax-documents-to-gather-before-filing-in-2027": "/blogs/2026-tax-documents-to-gather-before-filing-in-2027.html",
+    "/blogs/2025-tax-law-changes": "/blogs/2025-tax-law-changes.html",
+    "/blogs/rsus-stock-sales-explained": "/blogs/rsus-stock-sales-explained.html",
+    "/blogs/w4-de4-withholding-guide-california": "/blogs/w4-de4-withholding-guide-california.html",
+    "/blogs/llc-s-corp-c-corp-california": "/blogs/llc-s-corp-c-corp-california.html",
+    "/blogs/top-tax-credits-california-families": "/blogs/top-tax-credits-california-families.html",
+    "/blogs/payroll-compliance-checklist-california": "/blogs/payroll-compliance-checklist-california.html",
+    "/blogs/startup-tax-deductions": "/blogs/startup-tax-deductions.html"
+  }
+}

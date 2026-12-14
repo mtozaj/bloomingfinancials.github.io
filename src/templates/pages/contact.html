@@ -1,0 +1,104 @@
+{% extends 'base.html' %}
+{% from 'partials/macros.html' import page_hero, cta_band with context %}
+
+{% block main %}
+{{ page_hero('Contact', 'Talk to us.', 'Call, email, or send a message. For a new tax, bookkeeping or payroll inquiry, the consultation request is the quickest way to get started.', crumbs, actions=false) }}
+
+<section class="section">
+  <div class="wrap contact">
+    <div class="contact__info">
+      <h2>Contact information</h2>
+      <dl class="contact__list">
+        <div>
+          <dt>{{ icon('phone') }}Phone</dt>
+          <dd><a href="tel:{{ site.phone_e164 }}">{{ site.phone_display }}</a></dd>
+        </div>
+        <div>
+          <dt>{{ icon('mail') }}Email</dt>
+          <dd><a href="mailto:{{ site.email }}">{{ site.email }}</a> <button type="button" class="copy" data-copy="{{ site.email }}"><span data-copy-label>Copy</span></button></dd>
+        </div>
+        <div>
+          <dt>{{ icon('clock') }}Hours</dt>
+          <dd>Monday–Friday: 8am–7pm PT<br>Saturday: 8am–4pm PT<br>Sunday: Closed</dd>
+        </div>
+        <div>
+          <dt>{{ icon('map-pin') }}Service area</dt>
+          <dd>Cupertino and the Bay Area, and clients anywhere in California by secure upload, video call and email. <a href="{{ site.google_maps }}" target="_blank" rel="noopener noreferrer">Find us on Google Maps</a></dd>
+        </div>
+        <div>
+          <dt>{{ icon('lock') }}Existing clients</dt>
+          <dd><a href="{{ site.portal }}" target="_blank" rel="noopener noreferrer">Open the secure client portal</a> to upload documents.</dd>
+        </div>
+        <div>
+          <dt>{{ icon('star') }}Follow and review</dt>
+          <dd><a href="{{ site.instagram }}" target="_blank" rel="noopener noreferrer">Instagram ({{ site.instagram_handle }})</a> · <a href="{{ site.yelp }}" target="_blank" rel="noopener noreferrer">Yelp</a> · <a href="{{ site.google_maps }}" target="_blank" rel="noopener noreferrer">Google</a></dd>
+        </div>
+      </dl>
+      <div class="panel panel--mist contact__new">
+        <p class="eyebrow">New here?</p>
+        <p>A consultation request tells us what you need, so the right person can call you back prepared.</p>
+        <a class="btn btn--primary" href="{{ url('/consultation/') }}">Request a free consultation</a>
+      </div>
+    </div>
+
+    <div class="contact__form intake-shell">
+      <div id="contactFormContainer">
+        <div class="intake-head">
+          <h2 class="intake-title">Send us a message</h2>
+          <p class="intake-sub">{% if forms_live %}For general questions only. Use the client portal for private tax details.{% else %}Preview only. No message will be sent.{% endif %}</p>
+        </div>
+        <form id="contactForm" class="intake-form"{% if forms_live %} action="{{ site.forms.contact }}" method="POST"{% else %} data-preview method="dialog"{% endif %}>
+          <div class="intake-fields">
+            <div>
+              <label for="contactName" class="intake-label">Your name</label>
+              <input type="text" id="contactName" name="name" autocomplete="name" maxlength="150" class="intake-input" aria-describedby="contactNameError" required>
+              <p id="contactNameError" class="intake-field-error" aria-live="polite" hidden><span class="intake-error-icon" aria-hidden="true">!</span><span data-field-error-text></span></p>
+            </div>
+            <div>
+              <label for="contactEmail" class="intake-label">Email address</label>
+              <input type="email" id="contactEmail" name="email" autocomplete="email" maxlength="254" class="intake-input" aria-describedby="contactEmailError" required>
+              <p id="contactEmailError" class="intake-field-error" aria-live="polite" hidden><span class="intake-error-icon" aria-hidden="true">!</span><span data-field-error-text></span></p>
+            </div>
+            <div>
+              <label for="contactPhone" class="intake-label">Phone number <span class="muted">(optional)</span></label>
+              <input type="tel" id="contactPhone" name="phone" autocomplete="tel" maxlength="40" class="intake-input">
+            </div>
+            <div>
+              <label for="contactSubject" class="intake-label">Subject</label>
+              <select id="contactSubject" name="subject" class="intake-input">
+                <option value="general">General question</option>
+                {% for s in services %}
+                <option value="{{ s.slug }}">{{ s.name }}</option>
+                {% endfor %}
+                <option value="other">Other</option>
+              </select>
+            </div>
+            <div>
+              <label for="contactMessage" class="intake-label">Message</label>
+              <textarea id="contactMessage" name="message" rows="5" maxlength="3000" class="intake-input" aria-describedby="contactMessageError" required></textarea>
+              <p id="contactMessageError" class="intake-field-error" aria-live="polite" hidden><span class="intake-error-icon" aria-hidden="true">!</span><span data-field-error-text></span></p>
+            </div>
+          </div>
+          <input type="hidden" name="_subject" value="New contact form message from website">
+          <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" class="intake-trap" aria-hidden="true">
+          <div id="contactError" class="intake-error" role="alert" tabindex="-1" hidden>
+            <p data-contact-error-text></p>
+            <p><a href="tel:{{ site.phone_e164 }}">Call {{ site.phone_display }}</a> or email <a href="mailto:{{ site.email }}">{{ site.email }}</a>.</p>
+          </div>
+          <button type="submit" id="contactSubmit" class="intake-primary">Send Message</button>
+          <p class="intake-note">{{ icon('lock') }}<span>Please don't include Social Security numbers or other sensitive tax details here. We'll collect documents through our secure client portal. See our <a href="{{ url('/privacy/') }}">Privacy Policy</a>.</span></p>
+        </form>
+      </div>
+      <div id="contact-thank-you" class="intake-thanks" hidden>
+        <div class="intake-thanks__mark" aria-hidden="true">{{ icon('check') }}</div>
+        <h2 id="contactThanksHeading" class="intake-title" tabindex="-1">{% if forms_live %}Message sent.{% else %}Preview complete.{% endif %}</h2>
+        <p>{% if forms_live %}Thank you for contacting us. We’ll reply using the details you provided.{% else %}You can try another message below.{% endif %}</p>
+        <p class="intake-thanks__preview" data-contact-preview-note hidden>This is a preview of the website, so nothing was sent.</p>
+        <button type="button" id="contactReset" class="intake-text-button">Send another message</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+{{ cta_band('Looking for help with taxes, books or payroll?', "Request a free consultation and we'll walk through your situation and next steps.") }}
+{% endblock %}

@@ -1,0 +1,1637 @@
+[
+  {
+    "slug": "individual-tax-preparation",
+    "meta": {
+      "title": "Individual Tax Preparation in California | Blooming Financial",
+      "description": "California individual tax preparation: W-2s, 1099s, RSUs, stock sales, rental income, multi-state returns, Covered California Form 1095-A, prior-year and amended returns.",
+      "og_title": "Individual Tax Preparation in California | Blooming Financial",
+      "og_description": "Federal and California individual tax returns. RSUs, stock sales, multi-state, prior-year, amended, and Covered California reconciliation.",
+      "og_type": "website",
+      "twitter_title": "Individual Tax Preparation in California",
+      "twitter_description": "Federal and California returns for W-2, 1099, RSUs, stock sales, rentals, multi-state, prior-year, and amended filings.",
+      "jsonld": [
+        {
+          "@context": "https://schema.org",
+          "@type": "Service",
+          "serviceType": "Individual Tax Preparation",
+          "name": "Individual Tax Preparation in California",
+          "areaServed": {
+            "@type": "State",
+            "name": "California"
+          },
+          "provider": {
+            "@type": "AccountingService",
+            "name": "Blooming Financial",
+            "url": "https://www.bloomingfinancials.com/",
+            "telephone": "+1-408-365-4671",
+            "email": "info@bloomingfinancials.com"
+          },
+          "url": "https://www.bloomingfinancials.com/services/individual-tax-preparation/",
+          "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "Individual Tax Preparation",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Federal and California return preparation"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "RSU and stock sale reporting"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Rental property income and expenses"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Multi-state and part-year resident returns"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Prior-year and amended returns"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Covered California Premium Tax Credit reconciliation"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://www.bloomingfinancials.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Services",
+              "item": "https://www.bloomingfinancials.com/services/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Individual Tax Preparation",
+              "item": "https://www.bloomingfinancials.com/services/individual-tax-preparation/"
+            }
+          ]
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "I have RSUs and sold company stock. Can you prepare my return?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. We work with Bay Area tech employees regularly. We confirm RSU income already on your W-2, reconcile broker 1099-B cost basis (including the adjusted basis on supplemental statements), and report short- and long-term gains correctly on Schedule D and Form 8949."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "I moved between states this year. Can you handle multi-state returns?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. We prepare federal, California, and other state returns for clients who moved during the year, work remotely across state lines, or hold rental property in another state."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "I get my health insurance through Covered California. Can you handle Form 1095-A?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. We reconcile Form 1095-A on Form 8962, confirm household income, and explain any advance-credit repayment. Tax year matters: enhanced federal eligibility above 400% of the poverty level ended after 2025, and 2026 excess advance credits must be repaid without the earlier repayment caps."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can you file a prior-year or amended return?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. We prepare prior-year federal and California returns and review or prepare amended returns (Form 1040-X and California Schedule X) when income, deductions, or credits need to be corrected."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do you e-file?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Blooming Financial is an IRS Authorized E-File Provider. We e-file federal and California individual returns whenever they are eligible for electronic submission."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "eyebrow": "Tax Preparation",
+    "h1": "Individual Tax Preparation Services in California",
+    "lead": "Federal and California individual returns for W-2 employees, self-employed professionals, RSU and stock-sale clients, rental property owners, multi-state filers, and clients who need prior-year or amended returns.",
+    "hero_notes": [],
+    "who_intro": "We prepare California individual tax returns for clients across a wide range of situations, including:",
+    "who": [
+      "W-2 employees and dual-income households",
+      "Self-employed individuals and 1099 contractors",
+      "Bay Area tech employees with RSUs and stock sales",
+      "Rental property owners",
+      "Clients who moved between states or work multi-state",
+      "Prior-year and amended return filers",
+      "Covered California enrollees with Form 1095-A",
+      "Families navigating dependent and credit questions"
+    ],
+    "included": [
+      "Federal and California return preparation",
+      "W-2, 1099-NEC, 1099-K, 1099-INT, 1099-DIV, 1099-B, 1099-R review",
+      "RSU and stock sale reporting",
+      "Cost-basis review for brokerage statements",
+      "Rental property income and expenses",
+      "Multi-state and part-year resident returns",
+      "Prior-year returns",
+      "Amended returns (Form 1040-X and California Schedule X)",
+      "Covered California and Premium Tax Credit reconciliation",
+      "Dependents and filing-status review",
+      "E-filing when eligible"
+    ],
+    "included_notes": [
+      {
+        "kind": "note",
+        "html": "<strong>RSUs and stock sales:</strong> Cost-basis on broker 1099-Bs often understates what you've already paid tax on. We reconcile the supplemental statement so you don't pay tax twice on the same dollar."
+      }
+    ],
+    "steps": [
+      {
+        "title": "Free consultation",
+        "text": "We learn about your situation, income sources, business activity, deadlines, and what type of support you need."
+      },
+      {
+        "title": "Clear next steps and pricing",
+        "text": "We explain what's needed, what documents to gather, and how pricing will be determined."
+      },
+      {
+        "title": "Secure document collection",
+        "text": "You upload documents through the secure portal, and we follow up if anything is missing or unclear."
+      },
+      {
+        "title": "Preparation and review",
+        "text": "We prepare the federal and California return, reconcile cost basis and credits, and review everything before filing."
+      },
+      {
+        "title": "Review and final steps",
+        "text": "We review the results with you, explain balances or refunds, and guide you on e-filing and payment options."
+      }
+    ],
+    "pricing": [
+      "Your quote depends on the states and years involved, plus any rentals, stock sales or self-employment income.",
+      "A W-2-only return is very different from a return with self-employment, rental properties, RSUs, stock sales, multiple states, or business filings. We price based on the actual work required."
+    ],
+    "faqs": [
+      {
+        "q": "I have RSUs and sold company stock. Can you prepare my return?",
+        "a": [
+          "Yes. We work with Bay Area tech employees regularly. We confirm RSU income already on your W-2, reconcile broker 1099-B cost basis (including the adjusted basis on supplemental statements), and report short- and long-term gains correctly on Schedule D and Form 8949."
+        ]
+      },
+      {
+        "q": "I moved between states this year. Can you handle multi-state returns?",
+        "a": [
+          "Yes. We prepare federal, California, and other state returns for clients who moved during the year, work remotely across state lines, or hold rental property in another state."
+        ]
+      },
+      {
+        "q": "I get my health insurance through Covered California. Can you handle Form 1095-A?",
+        "a": [
+          "Yes. We reconcile Form 1095-A on Form 8962, confirm household income, and explain any advance-credit repayment. Tax year matters: enhanced federal eligibility above 400% of the poverty level ended after 2025, and 2026 excess advance credits must be repaid without the earlier repayment caps."
+        ]
+      },
+      {
+        "q": "Can you file a prior-year or amended return?",
+        "a": [
+          "Yes. We prepare prior-year federal and California returns and review or prepare amended returns (Form 1040-X and California Schedule X) when income, deductions, or credits need to be corrected."
+        ]
+      },
+      {
+        "q": "Do you e-file?",
+        "a": [
+          "Yes. Blooming Financial is an IRS Authorized E-File Provider. We e-file federal and California individual returns whenever they are eligible for electronic submission."
+        ]
+      }
+    ],
+    "guides": [
+      {
+        "href": "/blogs/rsus-stock-sales-explained.html",
+        "label": "RSUs and Stock Sales Explained"
+      },
+      {
+        "href": "/blogs/2025-tax-law-changes.html",
+        "label": "2025 Tax Law Changes"
+      },
+      {
+        "href": "/blogs/top-tax-credits-california-families.html",
+        "label": "Top Tax Credits California Families Shouldn't Miss"
+      },
+      {
+        "href": "/blogs/w4-de4-withholding-guide-california.html",
+        "label": "How to Adjust Your W-4 (Plus California DE 4)"
+      }
+    ],
+    "related": [
+      "tax-planning",
+      "irs-ftb-notice-support",
+      "business-tax-preparation"
+    ],
+    "cta_heading": "Ready to File With Confidence?"
+  },
+  {
+    "slug": "business-tax-preparation",
+    "meta": {
+      "title": "Small Business Tax Preparation in California | Blooming Financial",
+      "description": "California small business tax preparation: Schedule C, LLCs, partnerships, S corporations, business deductions, $800 minimum franchise tax, and year-end coordination.",
+      "og_title": "Small Business Tax Preparation in California | Blooming Financial",
+      "og_description": "Schedule C, LLCs, partnerships, S corporations, business deductions, and California filings for small businesses.",
+      "og_type": "website",
+      "jsonld": [
+        {
+          "@context": "https://schema.org",
+          "@type": "Service",
+          "serviceType": "Business Tax Preparation",
+          "name": "Small Business Tax Preparation in California",
+          "areaServed": {
+            "@type": "State",
+            "name": "California"
+          },
+          "provider": {
+            "@type": "AccountingService",
+            "name": "Blooming Financial",
+            "url": "https://www.bloomingfinancials.com/",
+            "telephone": "+1-408-365-4671",
+            "email": "info@bloomingfinancials.com"
+          },
+          "url": "https://www.bloomingfinancials.com/services/business-tax-preparation/",
+          "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "Business Tax Preparation",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Schedule C preparation for sole proprietors"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "LLC tax filings (Form 1065 and California Form 568)"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "S corporation returns (Form 1120-S and California Form 100S)"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Partnership returns"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Owner compensation review for S-corp owners"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "1099-NEC and contractor reporting support"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://www.bloomingfinancials.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Services",
+              "item": "https://www.bloomingfinancials.com/services/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Business Tax Preparation",
+              "item": "https://www.bloomingfinancials.com/services/business-tax-preparation/"
+            }
+          ]
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "What kinds of business returns do you prepare?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "We prepare Schedule C business activity, Form 1065 partnership returns, Form 1120-S S-corporation returns, and applicable California filings. An LLC’s forms depend on its tax classification and activity: not every LLC files Form 1065 or Schedule C. California Form 568 generally applies to LLCs taxed as partnerships or disregarded entities; S corporations use Form 100S."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "I'm an S-corp owner. Do you review reasonable compensation?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. As part of preparing an S-corp return, we review owner W-2 compensation versus distributions, look at the work being performed, and flag if the salary appears unreasonably low for the role."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "My bookkeeping isn't finished. Can you still help?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. We can complete catch-up or clean-up bookkeeping first, then prepare the business return from a clean set of books. Many of our business clients combine both services."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do you coordinate the business return with my personal return?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. K-1s from pass-through entities flow directly to your personal return, and we prepare both together so the numbers line up and estimated taxes are planned correctly."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do you help with the $800 California minimum tax and LLC fees?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. We review the applicable $800 annual LLC tax or corporate minimum tax, first-year exceptions, and the separate LLC fee beginning at $250,000 of California-attributable total income. For S corporations, the general 1.5% California tax is subject to an $800 minimum where applicable; the minimum is not added on top of the percentage tax."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "eyebrow": "Tax Preparation",
+    "h1": "Small Business Tax Preparation in California",
+    "lead": "Federal and California business returns for sole proprietors, LLCs, partnerships, and S corporations, coordinated with your personal return, bookkeeping, and estimated taxes.",
+    "hero_notes": [],
+    "who_intro": "",
+    "who": [
+      "Sole proprietors",
+      "Single-member LLCs",
+      "Consultants and freelancers",
+      "Rental property owners (when business-owned)",
+      "S-corp owners",
+      "Partnerships and multi-member LLCs",
+      "Small businesses with payroll",
+      "Owners behind on bookkeeping"
+    ],
+    "included": [
+      "Schedule C for eligible sole-proprietor and disregarded LLC business activity",
+      "LLC filings based on tax classification, including Form 1065 or California Form 568 when applicable",
+      "S-corporation returns (Form 1120-S and California Form 100S)",
+      "Partnership returns",
+      "Business deductions review",
+      "California $800 minimum tax and LLC fee guidance",
+      "Owner compensation review for S-corp owners",
+      "1099-NEC and contractor reporting support",
+      "Bookkeeping review before tax filing",
+      "Estimated tax planning for business owners",
+      "Coordination of business and individual returns"
+    ],
+    "included_notes": [
+      {
+        "kind": "note",
+        "html": "Depending on your situation, we may also review bookkeeping, payroll, estimated taxes, entity structure, and owner compensation so the business return connects properly with your full tax picture."
+      }
+    ],
+    "steps": [
+      {
+        "title": "Free consultation",
+        "text": "We learn about your business, entity type, payroll situation, and how it connects to your personal return."
+      },
+      {
+        "title": "Clear next steps and pricing",
+        "text": "We explain what's needed, what documents to gather, and how pricing will be determined."
+      },
+      {
+        "title": "Secure document collection",
+        "text": "You upload books, bank statements, payroll reports, and prior returns through the secure portal."
+      },
+      {
+        "title": "Preparation and review",
+        "text": "We prepare the federal and California business return, review owner compensation when applicable, and coordinate K-1s to your personal return."
+      },
+      {
+        "title": "Review and final steps",
+        "text": "We review results with you, explain balances or refunds, and guide you on e-filing, payment options, or next-year planning."
+      }
+    ],
+    "pricing": [
+      "We base the quote on your tax filing requirements, number of owners and states, and whether your books need work.",
+      "A Schedule C with clean books is very different from a multi-member LLC or S corporation with payroll, multiple states, and several K-1s. We price based on the actual work required."
+    ],
+    "faqs": [
+      {
+        "q": "What kinds of business returns do you prepare?",
+        "a": [
+          "We prepare Schedule C business activity, Form 1065 partnership returns, Form 1120-S S-corporation returns, and applicable California filings. An LLC’s forms depend on its tax classification and activity: not every LLC files Form 1065 or Schedule C. California Form 568 generally applies to LLCs taxed as partnerships or disregarded entities; S corporations use Form 100S."
+        ]
+      },
+      {
+        "q": "I'm an S-corp owner. Do you review reasonable compensation?",
+        "a": [
+          "Yes. As part of preparing an S-corp return, we review owner W-2 compensation versus distributions, look at the work being performed, and flag if the salary appears unreasonably low for the role."
+        ]
+      },
+      {
+        "q": "My bookkeeping isn't finished. Can you still help?",
+        "a": [
+          "Yes. We can complete catch-up or clean-up bookkeeping first, then prepare the business return from a clean set of books. Many of our business clients combine both services."
+        ]
+      },
+      {
+        "q": "Do you coordinate the business return with my personal return?",
+        "a": [
+          "Yes. K-1s from pass-through entities flow directly to your personal return, and we prepare both together so the numbers line up and estimated taxes are planned correctly."
+        ]
+      },
+      {
+        "q": "Do you help with the $800 California minimum tax and LLC fees?",
+        "a": [
+          "Yes. We review the applicable $800 annual LLC tax or corporate minimum tax, first-year exceptions, and the separate LLC fee beginning at $250,000 of California-attributable total income. For S corporations, the general 1.5% California tax is subject to an $800 minimum where applicable; the minimum is not added on top of the percentage tax."
+        ]
+      }
+    ],
+    "guides": [
+      {
+        "href": "/blogs/llc-s-corp-c-corp-california.html",
+        "label": "LLC vs S Corp vs C Corp in California"
+      },
+      {
+        "href": "/blogs/startup-tax-deductions.html",
+        "label": "5 tax deductions and credits for California startups"
+      },
+      {
+        "href": "/blogs/2025-tax-law-changes.html",
+        "label": "2025 Tax Law Changes"
+      },
+      {
+        "href": "/blogs/payroll-compliance-checklist-california.html",
+        "label": "Payroll Compliance Checklist for California Employers"
+      }
+    ],
+    "related": [
+      "bookkeeping",
+      "payroll",
+      "business-consulting"
+    ],
+    "cta_heading": "Ready to Get Your Business Return Done Right?"
+  },
+  {
+    "slug": "tax-planning",
+    "meta": {
+      "title": "Tax Planning & Estimated Taxes in California | Blooming Financial",
+      "description": "Quarterly estimated tax payments, W-4 and California DE 4 withholding reviews, RSU and stock planning, self-employment tax planning, and year-end projections.",
+      "og_title": "Tax Planning & Estimated Taxes in California | Blooming Financial",
+      "og_description": "Quarterly estimates, withholding reviews, RSU planning, self-employment, year-end projections.",
+      "og_type": "website",
+      "jsonld": [
+        {
+          "@context": "https://schema.org",
+          "@type": "Service",
+          "serviceType": "Tax Planning",
+          "name": "Tax Planning and Estimated Tax Services in California",
+          "areaServed": {
+            "@type": "State",
+            "name": "California"
+          },
+          "provider": {
+            "@type": "AccountingService",
+            "name": "Blooming Financial",
+            "url": "https://www.bloomingfinancials.com/",
+            "telephone": "+1-408-365-4671",
+            "email": "info@bloomingfinancials.com"
+          },
+          "url": "https://www.bloomingfinancials.com/services/tax-planning/",
+          "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "Tax Planning",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Quarterly estimated tax calculations"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "W-4 and California DE 4 withholding review"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "RSU withholding review"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Self-employment tax planning"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Year-end tax projections"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://www.bloomingfinancials.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Services",
+              "item": "https://www.bloomingfinancials.com/services/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Tax Planning",
+              "item": "https://www.bloomingfinancials.com/services/tax-planning/"
+            }
+          ]
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "How do I know if I need to make estimated tax payments?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Federal estimates are generally needed if you expect to owe at least $1,000 after withholding and refundable credits and will not meet a prepayment safe harbor. The usual target is the smaller of 90% of current-year tax or 100% of prior-year tax, rising to 110% when prior-year AGI exceeds $150,000 ($75,000 if married filing separately). Prior-year and special-exception rules also apply. We review installment timing and California separately."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "My RSU withholding feels low. Can you check it?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Employers may use an optional 22% federal flat withholding method for eligible supplemental wages, which can be below your marginal tax rate. Other methods and the over-$1-million rule may apply. We project the full year and recommend withholding adjustments or estimated payments when needed."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "I owed a big balance last year. How do I avoid that again?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "We use current-year income projections, withholding, and credits alongside last year’s return to recommend W-4/DE 4 changes or estimated payments. A safe harbor can avoid an underpayment penalty while still leaving a balance due at filing."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do you handle California estimated payments too?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. California generally uses 30%, 40%, 0%, and 30% installments. Current-year California AGI of at least $1 million ($500,000 if married/RDP filing separately) removes the prior-year safe harbor. We also review the state’s lower balance-due threshold and any annualized-income or other exception."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "eyebrow": "Planning",
+    "h1": "Tax Planning and Estimated Tax Services in California",
+    "lead": "Quarterly estimated payments, withholding reviews, and year-end projections so you stay on top of federal and California taxes throughout the year, not just in April.",
+    "hero_notes": [
+      "<strong>Scope note:</strong> Tax planning focuses on tax estimates and filing strategy and does not replace legal, investment, or financial advisory services."
+    ],
+    "who_intro": "",
+    "who": [
+      "Self-employed individuals and freelancers",
+      "Business owners with profit beyond a base salary",
+      "RSU and stock-comp employees",
+      "Day traders and active investors",
+      "Rental property owners",
+      "Clients with low withholding on their paychecks",
+      "Clients who owed unexpectedly last year",
+      "Clients with major income changes"
+    ],
+    "included": [
+      "Quarterly estimated tax calculations",
+      "Federal and California estimated payments",
+      "W-4 and California DE 4 withholding review",
+      "RSU withholding review",
+      "Stock sale and capital-gain planning",
+      "Self-employment tax planning",
+      "Business profit projections",
+      "Year-end tax projections",
+      "Payment planning before filing season"
+    ],
+    "included_notes": [],
+    "steps": [
+      {
+        "title": "Free consultation",
+        "text": "We learn about your income, withholding, business activity, and what worried you about last year's return."
+      },
+      {
+        "title": "Clear next steps and pricing",
+        "text": "We explain what's needed, what documents to gather, and how pricing will be determined."
+      },
+      {
+        "title": "Project and review",
+        "text": "We project federal and California tax for the year, compare it to withholding and prior payments, and identify any safe-harbor gaps."
+      },
+      {
+        "title": "Action plan",
+        "text": "We provide quarterly estimated payment amounts, W-4/DE 4 adjustments, and any timing recommendations before year-end."
+      },
+      {
+        "title": "Year-end review",
+        "text": "We re-check the projection late in the year, confirm what still needs to be paid, and prepare for filing season."
+      }
+    ],
+    "pricing": [
+      "Your fee depends on the income sources we need to project and whether you want a one-time estimate or ongoing reviews."
+    ],
+    "faqs": [
+      {
+        "q": "How do I know if I need to make estimated tax payments?",
+        "a": [
+          "Federal estimates are generally needed if you expect to owe at least $1,000 after withholding and refundable credits and will not meet a prepayment safe harbor. The usual target is the smaller of 90% of current-year tax or 100% of prior-year tax, rising to 110% when prior-year AGI exceeds $150,000 ($75,000 if married filing separately). Prior-year and special-exception rules also apply. We review installment timing and California separately."
+        ]
+      },
+      {
+        "q": "My RSU withholding feels low. Can you check it?",
+        "a": [
+          "Yes. Employers may use an optional 22% federal flat withholding method for eligible supplemental wages, which can be below your marginal tax rate. Other methods and the over-$1-million rule may apply. We project the full year and recommend withholding adjustments or estimated payments when needed."
+        ]
+      },
+      {
+        "q": "I owed a big balance last year. How do I avoid that again?",
+        "a": [
+          "We use current-year income projections, withholding, and credits alongside last year’s return to recommend W-4/DE 4 changes or estimated payments. A safe harbor can avoid an underpayment penalty while still leaving a balance due at filing."
+        ]
+      },
+      {
+        "q": "Do you handle California estimated payments too?",
+        "a": [
+          "Yes. California generally uses 30%, 40%, 0%, and 30% installments. Current-year California AGI of at least $1 million ($500,000 if married/RDP filing separately) removes the prior-year safe harbor. We also review the state’s lower balance-due threshold and any annualized-income or other exception."
+        ]
+      }
+    ],
+    "guides": [
+      {
+        "href": "/blogs/w4-de4-withholding-guide-california.html",
+        "label": "How to Adjust Your W-4 (Plus California DE 4)"
+      },
+      {
+        "href": "/blogs/rsus-stock-sales-explained.html",
+        "label": "RSUs and Stock Sales Explained"
+      },
+      {
+        "href": "/blogs/2025-tax-law-changes.html",
+        "label": "2025 Tax Law Changes"
+      }
+    ],
+    "related": [
+      "individual-tax-preparation",
+      "business-tax-preparation",
+      "payroll"
+    ],
+    "cta_heading": "Stop Guessing at What You'll Owe"
+  },
+  {
+    "slug": "bookkeeping",
+    "meta": {
+      "title": "Bookkeeping Services for California Small Businesses | Blooming Financial",
+      "description": "Monthly bookkeeping, catch-up and clean-up, reconciliations, profit-and-loss and balance sheet reports, and year-end tax-ready books for California small businesses.",
+      "og_title": "Bookkeeping Services for California Small Businesses | Blooming Financial",
+      "og_description": "Monthly, catch-up, clean-up bookkeeping and tax-ready year-end books for small businesses across California.",
+      "og_type": "website",
+      "jsonld": [
+        {
+          "@context": "https://schema.org",
+          "@type": "Service",
+          "serviceType": "Bookkeeping",
+          "name": "Bookkeeping Services for California Small Businesses",
+          "areaServed": {
+            "@type": "State",
+            "name": "California"
+          },
+          "provider": {
+            "@type": "AccountingService",
+            "name": "Blooming Financial",
+            "url": "https://www.bloomingfinancials.com/",
+            "telephone": "+1-408-365-4671",
+            "email": "info@bloomingfinancials.com"
+          },
+          "url": "https://www.bloomingfinancials.com/services/bookkeeping/",
+          "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "Bookkeeping",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Monthly bookkeeping"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Catch-up bookkeeping"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Clean-up bookkeeping"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Account reconciliation"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Year-end tax-ready books"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://www.bloomingfinancials.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Services",
+              "item": "https://www.bloomingfinancials.com/services/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Bookkeeping",
+              "item": "https://www.bloomingfinancials.com/services/bookkeeping/"
+            }
+          ]
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "I'm several months (or years) behind. Can you catch us up?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Catch-up bookkeeping is one of our most common projects. We import historical bank and credit-card data, categorize transactions, reconcile accounts, and prepare year-end statements so the business return can be filed cleanly."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What's the difference between catch-up and clean-up bookkeeping?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Catch-up means the books haven't been kept at all and we need to build them from source documents. Clean-up means books exist but have miscategorizations, unreconciled balances, or other issues that need to be corrected before they can be relied on."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do my books connect to my tax return?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Because we prepare both, year-end books roll directly into the business return. You get a tax-ready package rather than a hand-off to a separate firm."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What reports will I receive?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Profit and loss statements, balance sheet reports, and year-end financials. We can customize the format and frequency based on your needs."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "eyebrow": "Bookkeeping",
+    "h1": "Bookkeeping Services for California Small Businesses",
+    "lead": "Monthly bookkeeping, catch-up and clean-up projects, and year-end tax-ready books, built to roll straight into your business return.",
+    "hero_notes": [],
+    "who_intro": "Small business owners across California who need reliable books, whether they're starting from scratch, behind on prior months, or want monthly maintenance that connects directly to their tax return.",
+    "who": [],
+    "included": [
+      "Monthly bookkeeping",
+      "Catch-up bookkeeping",
+      "Clean-up bookkeeping",
+      "Income and expense categorization",
+      "Account reconciliation (when part of the engagement)",
+      "Profit and loss reports",
+      "Balance sheet reports",
+      "Year-end tax-ready books",
+      "Bookkeeping review before tax preparation",
+      "Support for missing or unclear transactions",
+      "Coordination with payroll and tax preparation"
+    ],
+    "included_notes": [
+      {
+        "kind": "note",
+        "html": "Because we also prepare your tax return, year-end books are delivered as a tax-ready package, with no separate hand-off to a different firm."
+      }
+    ],
+    "steps": [
+      {
+        "title": "Free consultation",
+        "text": "We learn about your business, what state the books are in, and whether you need monthly bookkeeping, catch-up, or clean-up."
+      },
+      {
+        "title": "Clear next steps and pricing",
+        "text": "We explain what's needed, what documents to gather, and how pricing will be determined."
+      },
+      {
+        "title": "Secure document collection",
+        "text": "You provide access to bank and credit-card statements, payroll reports, and prior books through the secure portal."
+      },
+      {
+        "title": "Bookkeeping work",
+        "text": "We categorize transactions, reconcile accounts, and follow up on anything unclear. For clean-ups, we also correct prior posting errors."
+      },
+      {
+        "title": "Reports and review",
+        "text": "We deliver profit and loss, balance sheet, and other reports as agreed, and review them with you so you can use the numbers to run your business."
+      }
+    ],
+    "pricing": [
+      "Monthly fees depend on the accounts and transactions we review. We quote catch-up or cleanup work separately when needed.",
+      "We work with common bookkeeping, payroll, and tax systems and can help organize your records into a tax-ready format. Our process also uses secure document collection."
+    ],
+    "faqs": [
+      {
+        "q": "I'm several months (or years) behind. Can you catch us up?",
+        "a": [
+          "Yes. Catch-up bookkeeping is one of our most common projects. We import historical bank and credit-card data, categorize transactions, reconcile accounts, and prepare year-end statements so the business return can be filed cleanly."
+        ]
+      },
+      {
+        "q": "What's the difference between catch-up and clean-up bookkeeping?",
+        "a": [
+          "Catch-up means the books haven't been kept at all and we need to build them from source documents. Clean-up means books exist but have miscategorizations, unreconciled balances, or other issues that need to be corrected before they can be relied on."
+        ]
+      },
+      {
+        "q": "Do my books connect to my tax return?",
+        "a": [
+          "Yes. Because we prepare both, year-end books roll directly into the business return. You get a tax-ready package rather than a hand-off to a separate firm."
+        ]
+      },
+      {
+        "q": "What reports will I receive?",
+        "a": [
+          "Profit and loss statements, balance sheet reports, and year-end financials. We can customize the format and frequency based on your needs."
+        ]
+      }
+    ],
+    "guides": [
+      {
+        "href": "/blogs/startup-tax-deductions.html",
+        "label": "5 tax deductions and credits for California startups"
+      },
+      {
+        "href": "/blogs/payroll-compliance-checklist-california.html",
+        "label": "Payroll Compliance Checklist for California Employers"
+      }
+    ],
+    "related": [
+      "business-tax-preparation",
+      "payroll",
+      "business-consulting"
+    ],
+    "cta_heading": "Let's Get Your Books in Order"
+  },
+  {
+    "slug": "payroll",
+    "meta": {
+      "title": "Payroll Services for California Small Businesses | Blooming Financial",
+      "description": "Payroll setup, recurring payroll support, contractor payments, payroll-tax filing coordination, and year-end W-2 and 1099 reporting for California small businesses.",
+      "og_title": "Payroll Services for California Small Businesses | Blooming Financial",
+      "og_description": "Payroll setup, contractor payments, payroll-tax filing, W-2 and 1099 reporting for California small businesses.",
+      "og_type": "website",
+      "jsonld": [
+        {
+          "@context": "https://schema.org",
+          "@type": "Service",
+          "serviceType": "Payroll Services",
+          "name": "Payroll Services for California Small Businesses",
+          "areaServed": {
+            "@type": "State",
+            "name": "California"
+          },
+          "provider": {
+            "@type": "AccountingService",
+            "name": "Blooming Financial",
+            "url": "https://www.bloomingfinancials.com/",
+            "telephone": "+1-408-365-4671",
+            "email": "info@bloomingfinancials.com"
+          },
+          "url": "https://www.bloomingfinancials.com/services/payroll/",
+          "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "Payroll",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Payroll setup support"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Recurring payroll support"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Contractor payment support"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "W-2 and 1099 year-end reporting"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://www.bloomingfinancials.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Services",
+              "item": "https://www.bloomingfinancials.com/services/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Payroll",
+              "item": "https://www.bloomingfinancials.com/services/payroll/"
+            }
+          ]
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Do you handle payroll for S-corp owners?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. An S-corp shareholder who performs services must receive reasonable compensation before non-wage distributions for that work. A passive shareholder is not required to receive a salary simply for owning shares. We review the owner’s role and coordinate payroll with the tax return."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can you help with contractor (1099) payments?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. We support contractor records, payments, and required 1099-NEC reporting. Worker classification needs a separate review under the applicable California and federal rules; a contract or Form 1099 alone does not establish contractor status."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What about new-hire reporting and California payroll-tax filings?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "We coordinate payroll-tax filings and provide guidance on new-hire reporting and other California payroll-compliance items so you stay on schedule with federal and state requirements."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "eyebrow": "Payroll",
+    "h1": "Payroll Services for California Small Businesses",
+    "lead": "Payroll setup, recurring payroll support, contractor payments, and year-end W-2 and 1099 reporting, coordinated with your bookkeeping and business tax return.",
+    "hero_notes": [],
+    "who_intro": "Small businesses adding their first employee, S-corp owners setting up reasonable compensation, contractor-heavy businesses, and any California employer that wants payroll to connect cleanly with bookkeeping and year-end reporting.",
+    "who": [],
+    "included": [
+      "Payroll setup support",
+      "Employee payroll support",
+      "Contractor payment support",
+      "Payroll-tax filing coordination",
+      "W-2 and 1099 year-end reporting support",
+      "Direct deposit setup support",
+      "Payroll reports for tax filing",
+      "New-hire and payroll-compliance guidance (where offered)",
+      "S-corp owner payroll discussion (where offered)"
+    ],
+    "included_notes": [
+      {
+        "kind": "note",
+        "html": "Payroll touches reasonable compensation, W-2s and 1099s, business deductions, and year-end reporting. We coordinate it with your bookkeeping and tax return so nothing falls through the cracks."
+      }
+    ],
+    "steps": [
+      {
+        "title": "Free consultation",
+        "text": "We learn about your employees, contractors, entity type, and any prior payroll history."
+      },
+      {
+        "title": "Clear next steps and pricing",
+        "text": "We explain what's needed, what documents to gather, and how pricing will be determined."
+      },
+      {
+        "title": "Setup or transition",
+        "text": "We set up or transition payroll, including employee onboarding, contractor records, and pay schedule."
+      },
+      {
+        "title": "Recurring payroll support",
+        "text": "We support each payroll run, coordinate payroll-tax filings, and review reports."
+      },
+      {
+        "title": "Year-end reporting",
+        "text": "We support W-2 and 1099 issuance and make sure totals tie to bookkeeping and the business return."
+      }
+    ],
+    "pricing": [
+      "We base your quote on employee count, pay frequency, states and whether you need setup or ongoing payroll help."
+    ],
+    "faqs": [
+      {
+        "q": "Do you handle payroll for S-corp owners?",
+        "a": [
+          "Yes. An S-corp shareholder who performs services must receive reasonable compensation before non-wage distributions for that work. A passive shareholder is not required to receive a salary simply for owning shares. We review the owner’s role and coordinate payroll with the tax return."
+        ]
+      },
+      {
+        "q": "Can you help with contractor (1099) payments?",
+        "a": [
+          "Yes. We support contractor records, payments, and required 1099-NEC reporting. Worker classification needs a separate review under the applicable California and federal rules; a contract or Form 1099 alone does not establish contractor status."
+        ]
+      },
+      {
+        "q": "What about new-hire reporting and California payroll-tax filings?",
+        "a": [
+          "We coordinate payroll-tax filings and provide guidance on new-hire reporting and other California payroll-compliance items so you stay on schedule with federal and state requirements."
+        ]
+      }
+    ],
+    "guides": [
+      {
+        "href": "/blogs/payroll-compliance-checklist-california.html",
+        "label": "Payroll Compliance Checklist for California Employers"
+      },
+      {
+        "href": "/blogs/w4-de4-withholding-guide-california.html",
+        "label": "How to Adjust Your W-4 (Plus California DE 4)"
+      }
+    ],
+    "related": [
+      "bookkeeping",
+      "business-tax-preparation",
+      "business-consulting"
+    ],
+    "cta_heading": "Make Payroll One Less Thing to Worry About"
+  },
+  {
+    "slug": "irs-ftb-notice-support",
+    "meta": {
+      "title": "IRS and California FTB Notice Support | Blooming Financial",
+      "description": "Help with IRS and California FTB notices, balance-due letters, refund issues, transcript review, payment-plan guidance, and amended-return review.",
+      "og_title": "IRS and California FTB Notice Support | Blooming Financial",
+      "og_description": "Support for IRS and California FTB notices: review, transcript pulls, payment plans, amended returns.",
+      "og_type": "website",
+      "jsonld": [
+        {
+          "@context": "https://schema.org",
+          "@type": "Service",
+          "serviceType": "IRS and FTB Notice Support",
+          "name": "IRS and California FTB Notice Support",
+          "areaServed": {
+            "@type": "State",
+            "name": "California"
+          },
+          "provider": {
+            "@type": "AccountingService",
+            "name": "Blooming Financial",
+            "url": "https://www.bloomingfinancials.com/",
+            "telephone": "+1-408-365-4671",
+            "email": "info@bloomingfinancials.com"
+          },
+          "url": "https://www.bloomingfinancials.com/services/irs-ftb-notice-support/",
+          "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "Notice Support",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Notice review"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Transcript review"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Refund follow-up"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Balance-due explanation"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Payment-plan guidance"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Amended-return review"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://www.bloomingfinancials.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Services",
+              "item": "https://www.bloomingfinancials.com/services/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "IRS & FTB Notice Support",
+              "item": "https://www.bloomingfinancials.com/services/irs-ftb-notice-support/"
+            }
+          ]
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "I got a notice from the IRS or FTB. What's the first step?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Upload all pages of the notice through the secure portal, including explanation codes and response deadlines. We review what the agency is asking for and identify the next step. Contact us promptly so there is time to review any payment, response, or appeal deadline."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Will you represent me in front of the IRS?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "We provide support that includes reviewing notices, organizing records, reviewing transcripts, and helping draft written responses where appropriate. If your issue requires representation or legal advice beyond our scope, we will let you know and recommend involving the appropriate licensed professional."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "My refund was reduced or delayed. Can you help find out why?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. We review the return, the notice, and account transcripts when needed, and explain what's behind the change. If the agency's adjustment is incorrect, we help draft a response or amended return."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can you set up a payment plan?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "We explain IRS and FTB payment-plan options and help with the request when appropriate. Approval and continued eligibility depend on the agency’s rules and required filings and payments. Interest and applicable penalties generally continue until the balance is paid."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "eyebrow": "Notice Support",
+    "h1": "IRS and California FTB Notice Support",
+    "lead": "Help reviewing IRS and California Franchise Tax Board notices, balance-due letters, refund delays, transcripts, payment plans, and amended returns, without making the situation feel scarier than it is.",
+    "hero_notes": [],
+    "who_intro": "",
+    "who": [
+      "Clients who received a balance-due notice",
+      "Clients whose refund was reduced or delayed",
+      "Clients with IRS or FTB letters they don't understand",
+      "Clients missing prior-year filings",
+      "Clients who need help understanding account transcripts",
+      "Clients who may need an amended return",
+      "Clients who need payment-plan guidance"
+    ],
+    "included": [
+      "Notice review",
+      "IRS and FTB account questions",
+      "Transcript review",
+      "Refund follow-up",
+      "Balance-due explanation",
+      "Payment-plan guidance",
+      "Amended-return review",
+      "Supporting-document organization",
+      "Agency response support, when appropriate"
+    ],
+    "included_notes": [
+      {
+        "kind": "scope",
+        "html": "<strong>Scope note:</strong> If your issue requires representation or legal advice beyond our scope, we will let you know and recommend involving the appropriate licensed professional."
+      },
+      {
+        "kind": "note",
+        "html": "We help clients review IRS and California FTB notices, understand what the agency is asking for, gather supporting records, review account transcripts when needed, and determine the next steps. Depending on the issue, this may include an amended return, payment plan guidance, refund follow-up, or a written response."
+      }
+    ],
+    "steps": [
+      {
+        "title": "Free consultation",
+        "text": "Tell us which agency sent the notice and when a response is due. Once you have portal access, upload every page there. Please keep tax documents out of email and website forms. We’ll review the situation, deadlines, and what type of support you need."
+      },
+      {
+        "title": "Clear next steps and pricing",
+        "text": "We explain what's needed, what documents to gather, and how pricing will be determined."
+      },
+      {
+        "title": "Secure document collection",
+        "text": "You upload the notice, prior returns, and supporting records through the secure portal."
+      },
+      {
+        "title": "Review and action plan",
+        "text": "We review the notice and any needed transcripts with appropriate authorization, then recommend the next step. A notice response does not always require an amended return."
+      },
+      {
+        "title": "Resolution and follow-through",
+        "text": "We help with the agreed response, review agency updates, and explain any remaining steps. The agency determines the outcome and processing time."
+      }
+    ],
+    "pricing": [
+      "We’ll quote the work after reviewing which agency contacted you, the tax years involved and what kind of response you need."
+    ],
+    "faqs": [
+      {
+        "q": "I got a notice from the IRS or FTB. What's the first step?",
+        "a": [
+          "Upload all pages of the notice through the secure portal, including explanation codes and response deadlines. We review what the agency is asking for and identify the next step. Contact us promptly so there is time to review any payment, response, or appeal deadline."
+        ]
+      },
+      {
+        "q": "Will you represent me in front of the IRS?",
+        "a": [
+          "We provide support that includes reviewing notices, organizing records, reviewing transcripts, and helping draft written responses where appropriate. If your issue requires representation or legal advice beyond our scope, we will let you know and recommend involving the appropriate licensed professional."
+        ]
+      },
+      {
+        "q": "My refund was reduced or delayed. Can you help find out why?",
+        "a": [
+          "Yes. We review the return, the notice, and account transcripts when needed, and explain what's behind the change. If the agency's adjustment is incorrect, we help draft a response or amended return."
+        ]
+      },
+      {
+        "q": "Can you set up a payment plan?",
+        "a": [
+          "We explain IRS and FTB payment-plan options and help with the request when appropriate. Approval and continued eligibility depend on the agency’s rules and required filings and payments. Interest and applicable penalties generally continue until the balance is paid."
+        ]
+      }
+    ],
+    "guides": [
+      {
+        "href": "/blogs/2025-tax-law-changes.html",
+        "label": "2025 Tax Law Changes"
+      },
+      {
+        "href": "/blogs/w4-de4-withholding-guide-california.html",
+        "label": "How to Adjust Your W-4 (Plus California DE 4)"
+      }
+    ],
+    "related": [
+      "individual-tax-preparation",
+      "business-tax-preparation",
+      "tax-planning"
+    ],
+    "cta_heading": "Got a Notice? Don't Wait It Out."
+  },
+  {
+    "slug": "business-consulting",
+    "meta": {
+      "title": "Small Business Financial Consulting in California | Blooming Financial",
+      "description": "Entity discussion, S-corp election analysis, business startup planning, systems setup, cash flow, profitability, and growth consulting for California small businesses.",
+      "og_title": "Small Business Financial Consulting in California | Blooming Financial",
+      "og_description": "Entity choice, S-corp election, startup planning, systems setup, and profitability for California small businesses.",
+      "og_type": "website",
+      "jsonld": [
+        {
+          "@context": "https://schema.org",
+          "@type": "Service",
+          "serviceType": "Business Consulting",
+          "name": "Small Business Financial Consulting in California",
+          "areaServed": {
+            "@type": "State",
+            "name": "California"
+          },
+          "provider": {
+            "@type": "AccountingService",
+            "name": "Blooming Financial",
+            "url": "https://www.bloomingfinancials.com/",
+            "telephone": "+1-408-365-4671",
+            "email": "info@bloomingfinancials.com"
+          },
+          "url": "https://www.bloomingfinancials.com/services/business-consulting/",
+          "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "Business Consulting",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Entity choice discussion (sole prop, LLC, S corp, C corp)"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "S-corporation election discussion"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Business startup planning"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Bookkeeping system setup"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://www.bloomingfinancials.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Services",
+              "item": "https://www.bloomingfinancials.com/services/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Business Consulting",
+              "item": "https://www.bloomingfinancials.com/services/business-consulting/"
+            }
+          ]
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Should I form an LLC or elect S corp?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "It depends on profit, services performed by owners, and administrative costs. We compare reasonable compensation, payroll costs, applicable LLC taxes and fees, and the general 1.5% California S-corp tax subject to its $800 minimum and any exception. An S election does not guarantee overall tax savings."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "I'm starting a business. Where do I begin?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "We help you think through entity choice, bookkeeping setup, payroll versus contractor decisions, and what to expect in your first tax year so you don't get surprised."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do you provide legal or financial advisory services?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "We help business owners understand the tax and bookkeeping side of entity choices and coordinate with legal professionals when formation documents or legal advice are needed. We do not provide investment advice."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "eyebrow": "Consulting",
+    "h1": "Small Business Financial Consulting in California",
+    "lead": "Entity choice, S-corp election analysis, startup planning, systems setup, and the financial-side decisions that shape how your business grows.",
+    "hero_notes": [],
+    "who_intro": "Founders thinking through their first business structure, owners weighing an S-corp election, and existing small businesses that want a clearer picture of cash flow, profitability, and what their next year should look like.",
+    "who": [],
+    "included": [
+      "Entity discussion (sole proprietorship, LLC, S corp, C corp)",
+      "S-corporation election discussion",
+      "Business startup planning",
+      "Bookkeeping system setup",
+      "Payroll and contractor setup discussion",
+      "Budgeting and cash-flow review",
+      "Profitability review",
+      "Year-end tax readiness",
+      "Business growth planning"
+    ],
+    "included_notes": [
+      {
+        "kind": "note",
+        "html": "We help business owners understand the tax and bookkeeping side of entity choices and coordinate with legal professionals when formation documents or legal advice are needed."
+      }
+    ],
+    "steps": [
+      {
+        "title": "Free consultation",
+        "text": "We learn about the business, your goals, and the financial or structural questions on your mind."
+      },
+      {
+        "title": "Clear next steps and pricing",
+        "text": "We explain what's needed, what documents to gather, and how pricing will be determined."
+      },
+      {
+        "title": "Analysis",
+        "text": "We model the question (entity choice, S-corp election, cash-flow review) using your actual numbers."
+      },
+      {
+        "title": "Recommendation",
+        "text": "We walk through the tradeoffs, recommend a path, and flag where a legal professional should also be involved."
+      },
+      {
+        "title": "Implementation support",
+        "text": "We help with bookkeeping setup, payroll discussion, and tax planning so the recommendation actually gets put into practice."
+      }
+    ],
+    "pricing": [
+      "The fee depends on the decision you’re weighing, the records we’ll review and how many scenarios you want to compare."
+    ],
+    "faqs": [
+      {
+        "q": "Should I form an LLC or elect S corp?",
+        "a": [
+          "It depends on profit, services performed by owners, and administrative costs. We compare reasonable compensation, payroll costs, applicable LLC taxes and fees, and the general 1.5% California S-corp tax subject to its $800 minimum and any exception. An S election does not guarantee overall tax savings."
+        ]
+      },
+      {
+        "q": "I'm starting a business. Where do I begin?",
+        "a": [
+          "We help you think through entity choice, bookkeeping setup, payroll versus contractor decisions, and what to expect in your first tax year so you don't get surprised."
+        ]
+      },
+      {
+        "q": "Do you provide legal or financial advisory services?",
+        "a": [
+          "We help business owners understand the tax and bookkeeping side of entity choices and coordinate with legal professionals when formation documents or legal advice are needed. We do not provide investment advice."
+        ]
+      }
+    ],
+    "guides": [
+      {
+        "href": "/blogs/llc-s-corp-c-corp-california.html",
+        "label": "LLC vs S Corp vs C Corp in California"
+      },
+      {
+        "href": "/blogs/startup-tax-deductions.html",
+        "label": "5 tax deductions and credits for California startups"
+      }
+    ],
+    "related": [
+      "business-tax-preparation",
+      "bookkeeping",
+      "payroll"
+    ],
+    "cta_heading": "Let's Map Out Your Next Move"
+  }
+]

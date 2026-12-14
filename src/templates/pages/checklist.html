@@ -1,0 +1,69 @@
+{% extends 'base.html' %}
+{% from 'partials/macros.html' import page_hero, consult with context %}
+
+{% block main %}
+{{ page_hero('Document checklist', 'Build your tax document checklist.', 'Choose your situations, then check off records as you gather them. Your selections stay on this page. Copy or print your list before leaving.', crumbs, actions=false) }}
+
+<section class="section" aria-labelledby="cl-title">
+  <div class="wrap checklist" data-checklist>
+    <div class="checklist__pick">
+      <h2 id="cl-title">What applies to you?</h2>
+      <p class="muted small">Select all that apply.</p>
+      <a class="checklist__jump" href="#my-list">View my list <span data-jump-count></span> {{ icon('arrow-down') }}</a>
+      <ul class="picks">
+        {% for g in checklist.groups %}
+        <li>
+          <label class="pick">
+            <input type="checkbox" id="pick-{{ g.id }}" value="{{ g.id }}" data-pick>
+            <span class="pick__icon">{{ icon(g.icon) }}</span>
+            <span class="pick__label">{{ g.label }}</span>
+            <span class="pick__check" aria-hidden="true">{{ icon('check') }}</span>
+          </label>
+        </li>
+        {% endfor %}
+      </ul>
+    </div>
+
+    <div class="checklist__list" id="my-list" tabindex="-1">
+      <div class="checklist__head">
+        <div>
+          <h2 class="eyebrow">Your checklist</h2>
+          <p class="checklist__count" aria-live="polite"><strong data-count>{{ checklist.intro_items['items']|length }}</strong> <span data-count-label>items to gather</span></p>
+        </div>
+        <div class="checklist__actions">
+          <button type="button" class="btn btn--outline btn--sm" data-checklist-copy>{{ icon('copy') }}<span data-copy-label>Copy list</span></button>
+          {% if mode == 'prod' %}
+          <button type="button" class="btn btn--outline btn--sm" data-checklist-print>{{ icon('printer') }}Print</button>
+          {% endif %}
+        </div>
+      </div>
+
+      <section class="cl-group" data-group="everyone">
+        <h3>{{ checklist.intro_items.title }}</h3>
+        <ul>
+          {% for item in checklist.intro_items['items'] %}
+          <li><label class="cl-item"><input type="checkbox" id="doc-everyone-{{ loop.index }}"><span>{{ item }}</span></label></li>
+          {% endfor %}
+        </ul>
+      </section>
+      {% for g in checklist.groups %}
+      <section class="cl-group" data-group="{{ g.id }}" hidden>
+        <h3>{{ g.title }}</h3>
+        <ul>
+          {% for item in g['items'] %}
+          <li><label class="cl-item"><input type="checkbox" id="doc-{{ g.id }}-{{ loop.index }}"><span>{{ item }}</span></label></li>
+          {% endfor %}
+        </ul>
+      </section>
+      {% endfor %}
+      <p class="checklist__hint" data-checklist-hint>Choose a situation to add more records to your list.</p>
+
+      <div class="note">
+        <p>{{ icon('lock') }} <strong>How to send documents.</strong> Please do not email documents that show Social Security numbers. Clients upload everything through our <a href="{{ site.portal }}" target="_blank" rel="noopener noreferrer">secure client portal</a>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+{{ consult('Have the list? We can take it from here.', "Request a free consultation and we'll walk through your situation and next steps.") }}
+{% endblock %}

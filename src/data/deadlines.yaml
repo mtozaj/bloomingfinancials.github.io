@@ -1,0 +1,187 @@
+# The tax calendar, as rules instead of dates.
+#
+# The site works out each year's dates by itself, in the visitor's browser,
+# every time a page loads. A rule gives the usual month and day. When that day
+# lands on a weekend or a legal holiday the date moves to the next business
+# day, and the page says so. Nothing here needs editing when a new year starts.
+#
+# In a title or detail:  {year} is the year the date falls in,
+#                        {prior} the year before, {next} the year after.
+#
+# What rules cannot know: one-off postponements, such as disaster relief for
+# California counties, or a change in the law. Put those in "overrides".
+
+groups:
+  - {id: individuals, label: Individuals}
+  - {id: self-employed, label: Self-employed}
+  - {id: businesses, label: Business owners}
+  - {id: employers, label: Employers}
+
+rules:
+  - id: estimate-q4
+    month: 1
+    day: 15
+    title: "Individual estimated tax payment for {prior}"
+    detail: "The usual final installment for {prior} for individuals who pay estimated taxes. California generally allocates 30% of the annual estimate to this payment."
+    scope: Federal and California
+    who: [individuals, self-employed]
+    service: tax-planning
+
+  - id: w2-1099
+    month: 1
+    day: 31
+    title: "W-2 and 1099-NEC forms for {prior}"
+    detail: "Furnish required W-2s to employees and file with the Social Security Administration. Send required Forms 1099-NEC to recipients and file with the IRS."
+    scope: Federal
+    who: [employers, businesses]
+    service: payroll
+
+  - id: payroll-q4
+    month: 1
+    day: 31
+    title: "Fourth-quarter {prior} payroll returns"
+    detail: "Usual filing deadline for Forms 941 and 940, if required. Last timely filing date for California DE 9 and DE 9C for October through December. Payroll deposits follow separate schedules."
+    scope: Federal and California
+    who: [employers]
+    service: payroll
+
+  - id: passthrough-returns
+    month: 3
+    day: 15
+    title: "Partnership and S corporation returns for {prior}"
+    detail: "Form 1065 and Form 1120-S for calendar-year entities, with a Schedule K-1 for each owner, plus the matching California returns. Federal extension requests are due the same day."
+    scope: Federal and California
+    who: [businesses]
+    service: business-tax-preparation
+
+  - id: individual-returns
+    month: 4
+    day: 15
+    title: "Individual tax returns for {prior}"
+    detail: "Federal Form 1040 and California Form 540, with any balance due. An extension gives you more time to file, not more time to pay."
+    scope: Federal and California
+    who: [individuals, self-employed]
+    service: individual-tax-preparation
+
+  - id: estimate-q1
+    month: 4
+    day: 15
+    title: "First estimated tax payment for {year}"
+    detail: "Federal and California. The standard California individual installment is 30%."
+    scope: Federal and California
+    who: [individuals, self-employed]
+    service: tax-planning
+
+  - id: ca-llc-tax
+    month: 4
+    day: 15
+    title: "California LLC annual tax"
+    detail: "Generally pay the $800 annual tax for {year} with FTB 3522 for a calendar-year LLC filing Form 568. Corporate elections, short years and exemptions can change the requirement."
+    scope: California
+    who: [businesses]
+    service: business-tax-preparation
+
+  - id: payroll-q1
+    month: 4
+    day: 30
+    title: "First-quarter payroll returns"
+    detail: "Usual Form 941 deadline and last timely filing date for California DE 9 and DE 9C for January through March."
+    scope: Federal and California
+    who: [employers]
+    service: payroll
+
+  - id: estimate-q2
+    month: 6
+    day: 15
+    title: "Second estimated tax payment for {year}"
+    detail: "Federal and California. The standard California individual installment is 40%."
+    scope: Federal and California
+    who: [individuals, self-employed]
+    service: tax-planning
+
+  - id: ca-llc-fee
+    month: 6
+    day: 15
+    title: "California estimated LLC fee for {year}"
+    detail: "Calendar-year LLCs filing Form 568 generally use FTB 3536 if California total income is expected to reach $250,000. This fee is separate from the annual tax."
+    scope: California
+    who: [businesses]
+    service: business-tax-preparation
+
+  - id: payroll-q2
+    month: 7
+    day: 31
+    title: "Second-quarter payroll returns"
+    detail: "Usual Form 941 deadline and last timely filing date for California DE 9 and DE 9C for April through June."
+    scope: Federal and California
+    who: [employers]
+    service: payroll
+
+  - id: estimate-q3
+    month: 9
+    day: 15
+    title: "Third federal estimated tax payment for {year}"
+    detail: "For individuals paying federal estimates. California’s standard individual schedule allocates 0% to this installment."
+    scope: Federal
+    who: [individuals, self-employed]
+    service: tax-planning
+
+  - id: passthrough-extended
+    month: 9
+    day: 15
+    title: "Extended federal partnership and S corporation returns for {prior}"
+    detail: "File extended federal Forms 1065 and 1120-S. California S corporations also generally file their extended Form 100S by this date. California partnerships have a separate October deadline."
+    scope: Federal and California
+    who: [businesses]
+    service: business-tax-preparation
+
+  - id: ca-partnership-extended
+    month: 10
+    day: 15
+    title: "Extended California partnership returns for {prior}"
+    detail: "The usual extended filing deadline for calendar-year partnerships and LLCs taxed as partnerships filing California Form 565 or 568. The federal partnership extension normally ends in September."
+    scope: California
+    who: [businesses]
+    service: business-tax-preparation
+
+  - id: individual-extended
+    month: 10
+    day: 15
+    title: "Extended individual returns for {prior}"
+    detail: "File your {prior} federal or California individual return if you have an extension. The original payment date still applies."
+    scope: Federal and California
+    who: [individuals, self-employed]
+    service: individual-tax-preparation
+
+  - id: payroll-q3
+    month: 10
+    day: 31
+    title: "Third-quarter payroll returns"
+    detail: "Usual Form 941 deadline and last timely filing date for California DE 9 and DE 9C for July through September."
+    scope: Federal and California
+    who: [employers]
+    service: payroll
+
+  - id: corporate-estimate-q4
+    month: 12
+    day: 15
+    title: "Fourth estimated tax installment for calendar-year corporations that owe a payment"
+    detail: "For calendar-year corporations with an estimated tax installment due for {year}. Check the federal and California requirements separately."
+    scope: Federal and California
+    who: [businesses]
+    service: tax-planning
+
+# One-off changes to a single year. Example:
+#   - rule: individual-returns
+#     year: 2027
+#     date: 2027-10-15
+#     note: "Postponed for most California counties because of disaster relief."
+overrides: []
+
+sources:
+  - {label: "IRS Publication 509, Tax Calendars", url: "https://www.irs.gov/publications/p509"}
+  - {label: "IRS fourth-quarter tax calendar", url: "https://www.irs.gov/businesses/small-businesses-self-employed/fourth-quarter-tax-calendar"}
+  - {label: "California FTB: due dates for individuals", url: "https://www.ftb.ca.gov/file/when-to-file/due-dates-personal.html"}
+  - {label: "California FTB: due dates for businesses", url: "https://www.ftb.ca.gov/file/when-to-file/due-dates-business.html"}
+  - {label: "California EDD payroll tax calendar", url: "https://edd.ca.gov/en/payroll_taxes/Due_Dates_Calendar/"}
+  - {label: "California FTB estimated tax payments", url: "https://www.ftb.ca.gov/pay/estimated-tax-payments.html"}

@@ -1,0 +1,14 @@
+{# A compact, noninteractive version of the curve artwork for browsers without scripts. #}
+<svg class="growth-lines" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" preserveAspectRatio="none" aria-hidden="true">
+  <defs>
+    <linearGradient id="growth-wash"><stop offset=".32" stop-color="#fff" stop-opacity="0"/><stop offset=".62" stop-color="#fff"/></linearGradient>
+    <mask id="growth-mask"><rect width="1200" height="600" fill="url(#growth-wash)"/></mask>
+  </defs>
+  <g fill="none" stroke="#1e72b8" mask="url(#growth-mask)">
+    <path d="M240 540H1200" stroke-opacity=".38"/>
+    <path d="M240 416H1200M240 292H1200M240 168H1200M240 44H1200" stroke-dasharray="1 7" stroke-opacity=".32"/>
+    {% for i in range(1, 35) %}
+    <path d="M240 540C576 524 936 {{ 540 - (i * 3.2)|int }} 1200 {{ 540 - i * 14 }}"{% if i == 23 %} stroke="#c98a12" stroke-width="1.5" stroke-opacity=".9"{% else %} stroke-opacity=".28"{% endif %}/>
+    {% endfor %}
+  </g>
+</svg>
