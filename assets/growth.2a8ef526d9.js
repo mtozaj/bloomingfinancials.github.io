@@ -99,13 +99,11 @@
     ctx.globalCompositeOperation = 'source-over';
   }
   const canvas = document.querySelector('#home canvas[data-backdrop="hero"]');
-  const toggle = document.querySelector('#home .motion-toggle');
-  if (!canvas || !toggle || !canvas.getContext) return;
+  if (!canvas || !canvas.getContext) return;
   const ctx = canvas.getContext('2d');
   if (!ctx) return;
   const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
-  let paused = reduced.matches;
-  let clock = paused ? STILL : 0;
+  let clock = reduced.matches ? STILL : 0;
   let visible = !('IntersectionObserver' in window);
   let frameId = 0, previous = null, width = 0, height = 0, ratio = 1;
 
@@ -145,28 +143,18 @@
     frameId = window.requestAnimationFrame(tick);
   }
   function update() {
-    if (paused || document.hidden || !visible) {
+    if (reduced.matches || document.hidden || !visible) {
       window.cancelAnimationFrame(frameId);
       previous = null;
       frameId = 0;
     } else if (!frameId) {
       frameId = window.requestAnimationFrame(tick);
     }
-    const label = paused ? 'Play background motion' : 'Pause background motion';
-    toggle.title = label;
-    toggle.setAttribute('aria-label', label);
-    toggle.classList.toggle('is-paused', paused);
   }
   function preferenceChanged() {
-    paused = reduced.matches;
-    if (paused) { clock = STILL; draw(); }
+    if (reduced.matches) { clock = STILL; draw(); }
     update();
   }
-  toggle.addEventListener('click', () => {
-    paused = !paused;
-    if (paused && clock < INTRO) { clock = INTRO; draw(); }
-    update();
-  });
   if (reduced.addEventListener) reduced.addEventListener('change', preferenceChanged);
   else reduced.addListener(preferenceChanged);
   if ('ResizeObserver' in window) new ResizeObserver(resize).observe(canvas);
@@ -179,6 +167,5 @@
   }
   document.addEventListener('visibilitychange', update);
   resize();
-  toggle.hidden = false;
   update();
 })();
