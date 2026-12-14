@@ -34,7 +34,22 @@ const mime={'.html':'text/html; charset=utf-8','.css':'text/css','.js':'applicat
         });
         if(!state.title||state.h1!==1||state.overflow>1||!state.choices||state.tracking)issues.push([p,width,JSON.stringify(state)].join(' '));
       }
+      await page.emulateMedia({reducedMotion:'no-preference'});
       await page.goto(origin+'/');
+      assert.equal(await page.locator('.motion-toggle').count(),0);
+      const hero=page.locator('#home canvas[data-backdrop="hero"]');
+      await hero.waitFor({state:'visible'});
+      // Compare painted frames instead of assuming a scheduled animation actually renders.
+      const changes=()=>hero.evaluate(async canvas=>{
+        const frame=canvas.toDataURL();
+        await new Promise(resolve=>setTimeout(resolve,350));
+        return frame!==canvas.toDataURL();
+      });
+      assert.ok(await changes(),'Animated header did not advance at width '+width);
+      await page.emulateMedia({reducedMotion:'reduce'});
+      await page.evaluate(()=>new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(()=>resolve()))));
+      assert.equal(await changes(),false,'Motion continued after reduced motion was requested');
+      console.log('Motion and reduced motion passed without a button at width',width);
       await page.locator('[data-measure="decline"]').click();
       await page.reload();
       assert.equal(await page.locator('[data-usage-choice]').isVisible(),false);
