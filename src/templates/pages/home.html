@@ -17,7 +17,6 @@
       <a class="hero__proof" href="{{ url('/reviews/') }}">{{ stars() }}<span>5-star reviews on Google and Yelp</span></a>
     </div>
   </div>
-  <button type="button" class="motion-toggle" aria-label="Pause background motion" hidden>{{ icon('pause','motion-pause') }}{{ icon('play','motion-play') }}</button>
 </section>
 <aside class="assurances" aria-label="Our credentials and client services">
   <div class="wrap">
@@ -66,12 +65,11 @@
 
 <section class="section rule-top" id="how-we-work" aria-labelledby="how-title">
   <div class="wrap">
-    <div class="intro intro--split">
+    <div class="intro">
       <div>
         <p class="eyebrow">How we work</p>
-        <h2 id="how-title">Five clear steps, from first call to filed return.</h2>
+        <h2 id="how-title">From first call to filed return</h2>
       </div>
-      <p class="intro__text">Every engagement follows the same path, so you always know what happens next and what we need from you.</p>
     </div>
     {{ steps(homepage.steps, 'steps--row') }}
   </div>
@@ -128,7 +126,7 @@
         <p class="eyebrow eyebrow--light">The tax year at a glance</p>
         <h2 id="year-title">What’s due next?</h2>
       </div>
-      <p class="intro__text">Explore federal and California deadlines for the next 12 months. Open the calendar to filter by filing situation or save a date.</p>
+      <p class="intro__text">Explore federal and California deadlines for the next 12 months.</p>
     </div>
     <div class="yearline" data-yearline data-calendar="{{ url('/tools/tax-calendar/') }}" hidden>
       <ol class="yearline__months" data-yearline-months></ol>
@@ -155,12 +153,11 @@
 
 <section class="section" aria-labelledby="guides-title">
   <div class="wrap">
-    <div class="intro intro--split">
+    <div class="intro">
       <div>
         <p class="eyebrow">Tax guides</p>
         <h2 id="guides-title">Guides to federal and California taxes.</h2>
       </div>
-      <p class="intro__text">Each guide lists its official sources and the date it was last reviewed. <a href="{{ url('/blogs/') }}">Browse all guides</a></p>
     </div>
     <div class="grid-3">
       {% for slug in homepage.guide_slugs %}

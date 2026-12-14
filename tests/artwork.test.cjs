@@ -44,7 +44,7 @@ test('Header, full logo, social cards and all twelve routes',()=>{
    assert.equal(/<script src="\/assets\/growth\./.test(html),curves);
    if(curves){
     assert.equal(d.querySelector('h1').textContent,'Your taxes and books,carefully handled.');
-    assert.equal(d.querySelectorAll('.motion-toggle').length,1);
+    assert.equal(d.querySelector('.motion-toggle'),null);
    }
    dom.window.close()
  }
@@ -89,6 +89,10 @@ test('Homepage uses the selected sections, quotes and labels',()=>{
  assert.match(txt('#about'),/the same tax preparer/);
  assert.equal(all('#services .finder__item').length,10);
  assert.equal(all('#how-we-work .steps--row li').length,5);
+ assert.equal(txt('#how-title'),'From first call to filed return');
+ assert.equal(txt('.yearband .intro__text'),'Explore federal and California deadlines for the next 12 months.');
+ assert.doesNotMatch(d.body.textContent,/Every engagement follows the same path|Each guide lists its official sources|Browse all guides/i);
+ assert.equal(d.querySelector('[aria-labelledby="guides-title"] .intro__text'),null);
  assert.equal(all('#about .why__item').length,6);
  assert.equal(all('#faq details.faq').length,7);
  assert.equal(txt('#faq-title'),'Frequently asked questions');

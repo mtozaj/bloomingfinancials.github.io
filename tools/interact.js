@@ -26,13 +26,15 @@ const ok = (name, pass, detail) => results.push(`${pass ? 'PASS' : 'FAIL'}  ${na
     const calm=await open('/');
     const brand=calm.page.locator('.header .brand');
     ok('brand: single line and exact SVG color', await brand.evaluate(el=>el.textContent.trim()==='Blooming Financial' && getComputedStyle(el).color==='rgb(21, 105, 181)' && getComputedStyle(el).whiteSpace==='nowrap'));
-    const button=calm.page.locator('.motion-toggle');
-    ok('art: reduced motion', (await button.getAttribute('aria-label')).startsWith('Play'));
+    const hero=calm.page.locator('#home canvas[data-backdrop="hero"]');
+    const sample=()=>hero.evaluate(canvas=>canvas.toDataURL());
+    ok('art: no visible control', await calm.page.locator('.motion-toggle').count()===0);
+    const still=await sample();
+    await calm.page.waitForTimeout(240);
+    ok('art: reduced motion', still===await sample());
     await calm.page.emulateMedia({reducedMotion:'no-preference'});
-    await calm.page.getByRole('button',{name:'Pause background motion'}).click();
-    ok('art: pause', (await button.getAttribute('aria-label')).startsWith('Play'));
-    await button.click();
-    ok('art: resume', (await button.getAttribute('aria-label')).startsWith('Pause'));
+    await calm.page.waitForTimeout(350);
+    ok('art: animation without a control', still!==await sample());
     await calm.context.close();
   }
 
