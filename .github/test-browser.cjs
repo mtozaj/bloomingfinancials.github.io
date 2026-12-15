@@ -103,9 +103,17 @@ async function checkMenu(browser,issues) {
       console.log(browser.browserType().name(),'mobile menu passed at top, scrolled, resized and rotated',path);
     }
     await toggle.tap();
+    await checkSurface();
     await page.setViewportSize({width:1200,height:840});
-    await sheet.waitFor({state:'hidden'});
+    // The desktop CSS can hide the panel before WebKit delivers the media
+    // query change. Require the JS close operation, not just display:none.
+    await page.locator('#sheet[hidden]').waitFor({state:'attached',timeout:2000});
+    assert.equal(await toggle.getAttribute('aria-expanded'),'false');
+    assert.equal(await page.locator('html.menu-open').count(),0);
     assert.equal(await page.locator('main').evaluate(el=>el.inert),false);
+    await page.locator('.header__inner .nav a[href="/pricing/"]').click();
+    await page.waitForURL(origin+'/pricing/');
+    console.log(browser.browserType().name(),'desktop switch restored navigation');
   } finally { await context.close(); }
 }
 
