@@ -29,24 +29,72 @@ async function fixture(t,{path='index.html',host=root,saved=false,gpc=false,dir=
   function input(element,value) {element.value=value;element.dispatchEvent(new w.Event('input',{bubbles:true}));}
   return {w,d,$,events,submit,input,requests:()=>count,status:s=>http=s,config:()=>(w.dataLayer||[]).filter(x=>x[0]==='config')};
 }
-test('A fresh visit sends nothing, allows a single configuration, then respects withdrawal',async t=>{
+test('The phone menu keeps the header available and restores the page on dismissal',async t=>{
+  const {w,d,$}=await fixture(t);
+  const toggle=$('[data-sheet-toggle]'), sheet=$('#sheet');
+  const header=$('[data-header]');
+  assert.ok(header.contains(toggle) && header.contains(sheet));
+  const restored=[];
+  w.scrollTo=opts=>{restored.push(opts.top);w.scrollY=opts.top;};
+  for (const method of ['close','Escape','link']) {
+    w.scrollY=1234;
+    toggle.click();
+    assert.equal(sheet.hidden,false);
+    assert.equal(toggle.getAttribute('aria-label'),'Close menu');
+    assert.equal(toggle.getAttribute('aria-expanded'),'true');
+    assert.ok(d.documentElement.classList.contains('menu-open'));
+    assert.ok($('main').inert && $('.footer').inert && $('.actionbar').inert);
+    assert.equal(d.activeElement,sheet.querySelector('summary'));
+    sheet.querySelector('details').open=true;
+    sheet.scrollTop=120;
+    w.scrollY=0;
+    if(method==='close')toggle.click();
+    if(method==='Escape') {
+      d.dispatchEvent(new w.KeyboardEvent('keydown',{key:'Escape'}));
+      assert.equal(d.activeElement,toggle);
+    }
+    if(method==='link') {
+      const link=sheet.querySelector('a[href="/pricing/"]');
+      link.addEventListener('click',e=>e.preventDefault(),{once:true});
+      link.click();
+    }
+    assert.equal(sheet.hidden,true);
+    assert.equal(toggle.getAttribute('aria-expanded'),'false');
+    assert.equal(sheet.querySelector('details[open]'),null);
+    assert.equal(d.documentElement.classList.contains('menu-open'),false);
+    assert.equal($('main').inert,false);
+    assert.equal(w.scrollY,1234);
+  }
+  assert.deepEqual(restored,[1234,1234,1234]);
+});
+test('A fresh visit has no banner or tracking and the footer supports opt-in and withdrawal',async t=>{
   const {w,$,config,events}=await fixture(t);
   assert.equal(w.gtag,undefined);
-  assert.equal($('[data-usage-choice]').hidden,false);
+  assert.equal($('[data-usage-choice], [data-measure], [data-option-note], #privacyChoices'),null);
+  assert.equal(w.localStorage.getItem('bf_consent_v1'),null);
   assert.equal($('script[src*="googletagmanager"]'),null);
-  $('[data-measure="allow"]').click();
+  const preferences=$('footer [data-privacy-choices=""]');
+  preferences.click();
+  assert.equal($('#privacyChoices').hidden,false);
+  assert.equal($('#privacy-pref-analytics').checked,false);
+  $('#privacy-pref-analytics').click();
+  $('[data-privacy-save]').click();
   assert.equal(config().length,1);
   assert.equal(config()[0][1],'G-RVPQPZB973');
   assert.equal(w.oaiq,undefined);
-  w.BF.openPrivacyChoices(false);$('[data-privacy-decline]').click();
+  preferences.click();
+  assert.equal($('#privacy-pref-analytics').checked,true);
+  $('[data-privacy-decline]').click();
   w.BF.trackLead('contact_form');
   assert.equal(events('generate_lead').length,0);
   assert.equal(w.dataLayer.at(-1)[2].analytics_storage,'denied');
 });
 test('Decline, GPC, staging, nonproduction hosts and error pages respect their respective controls',async t=>{
   const fresh=await fixture(t);
-  fresh.$('[data-measure="decline"]').click();
+  fresh.$('footer [data-privacy-choices=""]').click();
+  fresh.$('[data-privacy-decline]').click();
   assert.equal(fresh.w.gtag,undefined);
+  assert.equal(JSON.parse(fresh.w.localStorage.getItem('bf_consent_v1')).analytics,false);
   const signal=await fixture(t,{gpc:true,saved:true});
   assert.equal(signal.w.oaiq,undefined);
   for(const variant of [{host:'https://draft.example.org/'},{path:'404.html'},{dir:'staging'}]){
@@ -133,7 +181,7 @@ test('Reading milestones occur once and checklist actions do not expose selected
 });
 test('A visitor can submit a request without being measured',async t=>{
   const {w,$,submit,input,events,requests}=await fixture(t,{path:'contact/index.html'});
-  $('[data-measure="decline"]').click();
+  assert.equal(w.localStorage.getItem('bf_consent_v1'),null);
   for(const [key,v] of Object.entries({contactName:'Test Visitor',contactEmail:'sample@example.com',contactMessage:'Test message'}))input($('#'+key),v);
   submit($('#contactForm'));await tick();await tick();
   assert.equal(requests(),1);

@@ -72,18 +72,6 @@
 <div class="page" data-env="{{ 'live' if forms_live else 'preview' }}">
 <a class="skip" href="#main">Skip to main content</a>
 {% include 'partials/header.html' %}
-{% if forms_live and not page.noindex %}
-<aside class="usage-choice" aria-label="Optional analytics" data-usage-choice hidden>
-  <div class="wrap usage-choice__row">
-    <p>May we use Google Analytics to understand how visitors use this site? You can change your choice anytime.</p>
-    <div class="usage-choice__buttons">
-      <button class="btn btn--outline btn--sm" type="button" data-measure="allow">Allow analytics</button>
-      <button class="btn btn--outline btn--sm" type="button" data-measure="decline">Decline</button>
-      <button type="button" class="usage-choice__more" data-privacy-choices>Options</button>
-    </div>
-  </div>
-</aside>
-{% endif %}
 <main id="main" tabindex="-1">
 <span id="main-content" tabindex="-1" style="display:block"></span>
 {% block main %}{% endblock %}

@@ -172,11 +172,6 @@
     var p = prefs();
     setAnalytics(p.analytics);
     setAdvertising(p.advertising);
-    var note = document.querySelector('[data-option-note]');
-    var decided = Boolean(chosenThisPage || readSaved());
-    if (note) note.hidden = decided;
-    var prompt = document.querySelector('[data-usage-choice]');
-    if (prompt) prompt.hidden = !LIVE || decided;
   }
   applyPrefs();
 
@@ -444,16 +439,6 @@
   function initUi() {
     document.addEventListener('click', function (e) {
       if (!e.target.closest) return;
-      var permission = e.target.closest('[data-usage-choice] [data-measure]');
-      if (permission) {
-        var allow = permission.getAttribute('data-measure') === 'allow';
-        save({analytics:allow,advertising:false});
-        applyPrefs();
-        var main = document.getElementById('main');
-        if (main) main.focus({preventScroll:true});
-        announce('Your privacy preferences have been saved.');
-        return;
-      }
       var opener = e.target.closest('[data-privacy-choices]');
       if (opener) {
         e.preventDefault();
