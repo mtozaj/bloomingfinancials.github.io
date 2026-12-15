@@ -51,5 +51,7 @@ jobs:
           python3 tools/verify-release.py
       - name: Compare every production file with the Pages root
         run: python3 .github/check-release.py compare
+      - name: Install the locked Playwright WebKit build for mobile checks
+        run: node _source/node_modules/playwright/cli.js install --with-deps webkit
       - name: Check desktop and mobile layouts with no external requests
         run: node .github/test-browser.cjs

@@ -178,25 +178,32 @@
   });
 
   /* ---------- Phone menu ---------- */
+  var header = doc.querySelector('[data-header]');
   var toggle = doc.querySelector('[data-sheet-toggle]');
   var sheet = doc.getElementById('sheet');
+  var pageTop = 0;
   function setSheet(open) {
-    if (!toggle || !sheet) return;
+    if (!toggle || !sheet || open === !sheet.hidden) return;
+    // Pin the page even with Safari's address bar collapsed. Save its position
+    // before fixing the body, and restore it before a link or dialog takes over.
+    if (open) pageTop = Math.max(0, window.scrollY);
+    root.classList.toggle('menu-open', open);
     sheet.hidden = !open;
     toggle.setAttribute('aria-expanded', String(open));
     toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
-    root.classList.toggle('is-locked', open);
-    all('main, .footer, .actionbar, .header__portal, .brand').forEach(function (node) { node.inert = open; });
+    all('.skip, main, .footer, .actionbar').forEach(function (node) { node.inert = open; });
     if (open) {
       sheet.scrollTop = 0;
       sheet.querySelector('summary').focus({preventScroll:true});
+    } else {
+      all('details[open]', sheet).forEach(function (d) { d.open = false; });
+      window.scrollTo({top:pageTop, behavior:'instant'});
     }
-    if (!open) all('details[open]', sheet).forEach(function (d) { d.open = false; });
   }
-  if (toggle && sheet) {
+  if (header && toggle && sheet) {
     toggle.addEventListener('click', function () { setSheet(sheet.hidden); });
-    sheet.addEventListener('click', function (e) {
-      if (e.target.closest && e.target.closest('a')) setSheet(false);
+    header.addEventListener('click', function (e) {
+      if (!sheet.hidden && e.target.closest && e.target.closest('a')) setSheet(false);
     });
     var wide = window.matchMedia('(min-width: 1024px)');
     var onWide = function (e) { if (e.matches) setSheet(false); };
@@ -211,19 +218,19 @@
       if (button && item.contains(doc.activeElement)) button.focus();
       setMenu(item, false);
     });
-    if (sheet && !sheet.hidden) { setSheet(false); toggle.focus(); }
+    if (sheet && !sheet.hidden) { setSheet(false); toggle.focus({preventScroll:true}); }
   });
 
   // Keep keyboard users within the open menu.
   doc.addEventListener('keydown', function (e) {
     if (!sheet || sheet.hidden || e.key !== 'Tab') return;
+    var first = header.querySelector('.brand');
     var last = sheet.querySelector('.sheet__portal');
-    if (e.shiftKey && doc.activeElement === toggle) { e.preventDefault(); last.focus(); }
-    else if (!e.shiftKey && doc.activeElement === last) { e.preventDefault(); toggle.focus(); }
+    if (e.shiftKey && doc.activeElement === first) { e.preventDefault(); last.focus(); }
+    else if (!e.shiftKey && doc.activeElement === last) { e.preventDefault(); first.focus(); }
   });
 
   /* ---------- Header hairline once the page has scrolled ---------- */
-  var header = doc.querySelector('[data-header]');
   if (header) {
     var onScroll = function () { header.classList.toggle('is-scrolled', window.scrollY > 8); };
     window.addEventListener('scroll', onScroll, { passive: true });
@@ -544,11 +551,6 @@
     var p = prefs();
     setAnalytics(p.analytics);
     setAdvertising(p.advertising);
-    var note = document.querySelector('[data-option-note]');
-    var decided = Boolean(chosenThisPage || readSaved());
-    if (note) note.hidden = decided;
-    var prompt = document.querySelector('[data-usage-choice]');
-    if (prompt) prompt.hidden = !LIVE || decided;
   }
   applyPrefs();
 
@@ -816,16 +818,6 @@
   function initUi() {
     document.addEventListener('click', function (e) {
       if (!e.target.closest) return;
-      var permission = e.target.closest('[data-usage-choice] [data-measure]');
-      if (permission) {
-        var allow = permission.getAttribute('data-measure') === 'allow';
-        save({analytics:allow,advertising:false});
-        applyPrefs();
-        var main = document.getElementById('main');
-        if (main) main.focus({preventScroll:true});
-        announce('Your privacy preferences have been saved.');
-        return;
-      }
       var opener = e.target.closest('[data-privacy-choices]');
       if (opener) {
         e.preventDefault();
