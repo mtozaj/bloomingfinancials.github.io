@@ -15,7 +15,8 @@ const dir = process.argv[2] || 'dist';
 
 // [the day the visitor opens the site, the next deadline they should see]
 const CASES = [
-  ['2026-11-14', 'December 15, 2026'],
+  ['2026-11-14', 'November 16, 2026'],    // California C corporation extension
+  ['2026-11-17', 'December 15, 2026'],
   ['2026-12-15', 'December 15, 2026'],
   ['2026-12-16', 'January 15, 2027'],
   ['2027-01-16', 'February 1, 2027'],     // January 31 is a Sunday

@@ -99,22 +99,22 @@
   nav: Small business owners
   icon: store
   title: "Tax, Bookkeeping and Payroll for California Small Business Owners | Blooming Financial"
-  description: "One coordinated team for LLC, partnership and S corporation returns, bookkeeping, payroll support and owner tax planning for California small businesses."
+  description: "Tax preparation, bookkeeping, payroll and tax planning for California sole proprietors, LLCs, partnerships, S corporations and C corporations."
   eyebrow: For small business owners
   h1: "One team for your business taxes, books and payroll"
-  lead: "Federal and California business returns for sole proprietors, LLCs, partnerships, and S corporations, coordinated with your personal return, bookkeeping, and estimated taxes."
-  card: "LLC, partnership and S corporation returns coordinated with your books, payroll and personal return."
+  lead: "We prepare federal and California returns for sole proprietors, LLCs, partnerships, S corporations and C corporations. We coordinate your business filings with your books, payroll and personal return."
+  card: "Tax returns, bookkeeping and payroll for sole proprietors, LLCs, partnerships, S corporations and C corporations."
   situations_heading: This page is for you if
   situations:
-    - Your business return and your personal return are prepared separately and do not line up
+    - Your business and personal returns are prepared separately and do not line up
     - Your books are behind and tax season is close
     - You run payroll, or need to start, and want it tied to the books
-    - You are an S-corp owner and unsure about reasonable compensation
+    - You have questions about S corporation owner pay or C corporation dividends
     - "You want the $800 California minimum tax and the LLC fee explained"
     - You want reports you can actually use to run the business
   helps:
     - title: Business and personal returns, prepared together
-      text: "K-1s from pass-through entities flow directly to your personal return, and we prepare both together so the numbers line up and estimated taxes are planned correctly."
+      text: "We match your personal return to your Schedule K-1 from a partnership or S corporation. If you own a C corporation, we review any wages and dividends you received from it."
       service: business-tax-preparation
     - title: Books that roll into the return
       text: "Because we also prepare your tax return, year-end books are delivered as a tax-ready package, with no separate hand-off to a different firm."
@@ -132,6 +132,8 @@
       text: "We review the applicable $800 annual LLC tax or corporate minimum tax, first-year exceptions, and the separate LLC fee beginning at $250,000 of California-attributable total income."
     - label: S corporations
       text: "The general 1.5% California tax is subject to an $800 minimum where applicable; the minimum is not added on top of the percentage tax."
+    - label: C corporations
+      text: "A C corporation files its own tax returns, generally federal Form 1120 and California Form 100. It pays tax on its income separately from its shareholders."
     - label: Owner pay
       text: "An S-corp shareholder who performs services must receive reasonable compensation before non-wage distributions for that work."
   review: Mahmoud T.

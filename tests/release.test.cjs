@@ -25,6 +25,18 @@ test('Site integrity, SEO, previous URL and anchor coverage, and production form
     anchors.set(p,new Set(ids));
     assert.equal(ids.length,anchors.get(p).size,p+' duplicate ID');
     assert.equal(doc.querySelectorAll('h1').length,1,p+' heading');
+    const footer = doc.querySelector('footer');
+    assert.ok(footer.querySelector('nav[aria-label="Resources"] a[href="/tools/tax-calendar/"]'),p);
+    assert.equal(footer.querySelectorAll('a[href^="/who-we-help/"]').length,1,p);
+    assert.ok(footer.querySelector('a[href="/who-we-help/"]'),p);
+    const audiences = [...doc.querySelectorAll('#menu-who a[href^="/who-we-help/"]')];
+    assert.equal(audiences.length,6,p+' audience pages and hub');
+    for(const a of audiences) assert.ok(doc.querySelector('#sheet a[href="'+a.getAttribute('href')+'"]'),p);
+    const deadline = doc.querySelector('[data-next-service]');
+    if (deadline) {
+      const label = doc.getElementById(deadline.getAttribute('aria-labelledby'));
+      assert.equal(label.textContent.trim(),'Due date for this service',p);
+    }
     assert.ok(doc.querySelector('meta[name=description]').content,p);
     assert.ok(!titles.has(doc.title)&&doc.title.trim(),p+' title');
     titles.add(doc.title);
@@ -74,6 +86,32 @@ test('Site integrity, SEO, previous URL and anchor coverage, and production form
   assert.equal(sm.size,0);
   assert.equal(articles,8);
   t.diagnostic(pages.length+' pages, '+links.length+' internal references, '+forms+' production form instances, '+articles+' articles, '+Object.keys(legacy).length+' legacy URLs');
+});
+
+test('Tax preparation copy distinguishes C corporation filings and describes who e-files', t=>{
+  const business = sample(t,'/services/business-tax-preparation/index.html').document;
+  const personal = sample(t,'/services/individual-tax-preparation/index.html').document;
+  const home = sample(t,'/index.html').document;
+  const services = sample(t,'/services/index.html').document;
+  for (const d of [home,services,personal,business]) {
+    const step = d.querySelector('.steps .step:last-child').textContent;
+    assert.match(step,/we e-file eligible returns/i);
+    assert.match(step,/payment options/);
+  }
+  for (const d of [personal,business])
+    assert.equal(d.querySelector('.tagrow__label').textContent,'Forms we work with include');
+  const forms = 'C corporation returns (Form 1120 and California Form 100)';
+  assert.ok(home.querySelector('#finder-business').textContent.includes(forms));
+  assert.ok(services.querySelector('#business-tax-preparation').textContent.includes('C corporations'));
+  assert.match(business.querySelector('[aria-labelledby="who-title"]').textContent,/C corporation owners/);
+  assert.ok(business.querySelector('[aria-labelledby="inc-title"]').textContent.includes(forms));
+  const tags = [...business.querySelectorAll('.tag')].map(n=>n.textContent);
+  for (const form of ['Form 1120-S','California Form 100S','Form 1120','California Form 100'])
+    assert.ok(tags.includes(form),form);
+  const schema = [...business.querySelectorAll('script[type="application/ld+json"]')].map(n=>JSON.parse(n.textContent));
+  const offers = schema.find(x=>x['@type']==='Service').hasOfferCatalog.itemListElement;
+  assert.ok(offers.some(o=>o.itemOffered.name===forms));
+  assert.match(business.querySelector('meta[name="description"]').content,/C corporations/);
 });
 
 test('All staging pages are noindex, without live form destinations or domain files',()=>{

@@ -10,7 +10,7 @@
         </ul>
         <p class="footer__social">Find us on <a href="{{ site.instagram }}" target="_blank" rel="noopener noreferrer">Instagram</a>, <a href="{{ site.yelp }}" target="_blank" rel="noopener noreferrer">Yelp</a> and <a href="{{ site.google_maps }}" target="_blank" rel="noopener noreferrer">Google</a></p>
       </div>
-      <nav class="footer__col" aria-label="Services">
+      <nav class="footer__col footer__services" aria-label="Services">
         <h2>Services</h2>
         <ul>
           {% for s in services %}
@@ -18,14 +18,8 @@
           {% endfor %}
         </ul>
       </nav>
-      <nav class="footer__col" aria-label="Who we help">
-        <h2>Who we help</h2>
-        <ul>
-          {% for a in audiences %}
-          <li><a href="{{ url('/who-we-help/' ~ a.slug ~ '/') }}">{{ a.nav }}</a></li>
-          {% endfor %}
-        </ul>
-        <h2 class="footer__h2-gap">Resources</h2>
+      <nav class="footer__col" aria-label="Resources">
+        <h2>Resources</h2>
         <ul>
           <li><a href="{{ url('/blogs/') }}">Tax guides</a></li>
           <li><a href="{{ url('/tools/') }}">All free tax tools</a></li>
@@ -37,6 +31,7 @@
         <h2>Company</h2>
         <ul>
           <li><a href="{{ url('/about/') }}">About us</a></li>
+          <li><a href="{{ url('/who-we-help/') }}">Who we help</a></li>
           <li><a href="{{ url('/reviews/') }}">Client reviews</a></li>
           <li><a href="{{ url('/pricing/') }}">Pricing</a></li>
           <li><a href="{{ url('/contact/') }}">Contact</a></li>

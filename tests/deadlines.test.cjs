@@ -70,14 +70,16 @@ test('every year has every rule, in date order, never on a weekend or holiday', 
 
 test('the next deadline rolls forward as days pass, across a year boundary', () => {
   const nextOn = day => D.generate(config, D.parse(day), D.addDays(D.parse(day), 420))[0];
-  assert.equal(nextOn('2026-11-14').date, '2026-12-15');
+  assert.equal(nextOn('2026-11-14').date, '2026-11-16');
+  assert.equal(nextOn('2026-11-17').date, '2026-12-15');
   assert.equal(nextOn('2026-12-15').id, 'corporate-estimate-q4');
   assert.deepEqual(nextOn('2026-12-15').who, ['businesses']);
   assert.equal(nextOn('2026-12-16').date, '2027-01-15');
   assert.equal(nextOn('2026-12-16').title, 'Individual estimated tax payment for 2026');
   assert.equal(nextOn('2027-01-15').date, '2027-01-15', 'still shown on the day itself');
   assert.equal(nextOn('2027-01-16').date, '2027-02-01');
-  assert.equal(nextOn('2027-11-02').date, '2027-12-15');
+  assert.equal(nextOn('2027-11-02').date, '2027-11-15');
+  assert.equal(nextOn('2027-11-16').date, '2027-12-15');
   assert.equal(nextOn('2027-12-16').date, '2028-01-18');
   assert.equal(dateOf(2029, 'corporate-estimate-q4'), '2029-12-17');
   assert.equal(nextOn('2031-12-20').date, '2032-01-15', 'years nobody has typed in still work');
@@ -98,4 +100,18 @@ test('California partnership extension is separate from the federal one', () => 
   assert.equal(dateOf(2027, 'ca-partnership-extended'), '2027-10-15');
   assert.equal(dateOf(2028, 'ca-partnership-extended'), '2028-10-16');
   assert.equal(dateOf(2027, 'ca-llc-fee'), '2027-06-15');
+});
+
+test('Calendar-year C corporations have their own return and extension dates', () => {
+  const items = year(2027).filter(d => d.service === 'business-tax-preparation');
+  const cCorps = items.filter(d => d.title.includes('C corporation'));
+  assert.deepEqual(cCorps.map(d => [d.date, d.scope]), [
+    ['2027-04-15', 'Federal and California'],
+    ['2027-10-15', 'Federal'],
+    ['2027-11-15', 'California']
+  ]);
+  assert.ok(cCorps.every(d => d.who.includes('businesses') && d.title.includes('2026')));
+  assert.match(cCorps[0].detail, /Form 1120 and California Form 100\b/);
+  assert.equal(items[0].date, '2027-03-15');
+  assert.equal(items[0].title, 'Partnership and S corporation returns for 2026');
 });

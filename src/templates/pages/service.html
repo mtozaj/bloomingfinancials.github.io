@@ -6,9 +6,9 @@
 
 {% set nd = next_by_service.get(service.slug) %}
 {% if nd %}
-<section class="nextup" data-next-deadline data-next-service="{{ service.slug }}" aria-label="Next date for this service">
+<section class="nextup" data-next-deadline data-next-service="{{ service.slug }}" aria-labelledby="service-due-label">
   <div class="wrap nextup__inner">
-    <p class="nextup__label">{{ icon('calendar-days') }}Next date for this service</p>
+    <p class="nextup__label" id="service-due-label">{{ icon('calendar-days') }}Due date for this service</p>
     <p class="nextup__what"><strong data-next="date">{{ nd.label }}</strong><span data-next="title">{{ nd.title }}</span></p>
     <p class="nextup__count" data-next="count"></p>
     <a class="link-arrow" href="{{ url('/tools/tax-calendar/') }}">See the full calendar</a>

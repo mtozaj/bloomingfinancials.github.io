@@ -33,8 +33,12 @@
   label: I own a small business
   icon: store
   title: Small business owners
-  text: "Federal and California business returns for sole proprietors, LLCs, partnerships, and S corporations, coordinated with your personal return, bookkeeping, and estimated taxes."
-  points: ["S-corporation returns (Form 1120-S and California Form 100S)", "Coordination of business and individual returns", "California $800 minimum tax and LLC fee guidance"]
+  text: "We prepare federal and California tax returns for sole proprietors, LLCs, partnerships, S corporations and C corporations. We coordinate your filings with your books and estimated payments."
+  points:
+    - S corporation returns (Form 1120-S and California Form 100S)
+    - C corporation returns (Form 1120 and California Form 100)
+    - Business and personal returns prepared together
+    - California $800 minimum tax and LLC fee guidance
   link: {label: "Help for small business owners", path: "/who-we-help/small-business-owners/"}
   preset: {client_type: business, service: tax}
 

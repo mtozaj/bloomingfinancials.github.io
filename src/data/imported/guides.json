@@ -61,7 +61,7 @@
       {
         "href": "/services/business-tax-preparation/",
         "name": "Business Tax Preparation",
-        "text": "Schedule C, LLC, partnership, and S-corp returns with deduction review."
+        "text": "Schedule C, LLC, partnership, S corp and C corp returns with deduction review."
       },
       {
         "href": "/services/business-consulting/",
@@ -263,7 +263,7 @@
       {
         "href": "/services/business-tax-preparation/",
         "name": "Business Tax Preparation",
-        "text": "LLC, partnership, and S-corp returns coordinated with your personal return."
+        "text": "LLC, partnership, S corp and C corp returns coordinated with your personal return."
       },
       {
         "href": "/services/business-consulting/",

@@ -9,7 +9,7 @@
   icon: user-round-check
   blurb: Federal and California personal returns
   short: "W-2s, 1099s, RSUs, stock sales, rentals, multi-state, prior-year, and amended returns."
-  tags_label: Forms we work with
+  tags_label: Forms we work with include
   tags: ["Form 1040-X", "California Schedule X", "Schedule D", "Form 8949", "Form 8962", "Form 1095-A", "W-2", "1099-B", "1099-NEC", "1099-K", "1099-INT", "1099-DIV", "1099-R"]
   preset: {client_type: individual, service: tax}
   review: Evan S.
@@ -19,10 +19,10 @@
   name: Business Tax Preparation
   menu_group: taxes
   icon: briefcase-business
-  blurb: Schedule C, LLC, partnership and S corp returns
-  short: "Schedule C, LLCs, partnerships, S corporations, business deductions, California filings, and year-end tax support."
-  tags_label: Forms we work with
-  tags: ["Schedule C", "Form 1065", "California Form 568", "Form 1120-S", "California Form 100S", "Schedule K-1", "1099-NEC"]
+  blurb: Schedule C, LLC, partnership, S corp and C corp returns
+  short: "Federal and California tax returns for sole proprietors, LLCs, partnerships, S corporations and C corporations."
+  tags_label: Forms we work with include
+  tags: ["Schedule C", "Form 1065", "California Form 568", "Form 1120-S", "California Form 100S", "Form 1120", "California Form 100", "Schedule K-1", "1099-NEC"]
   preset: {client_type: business, service: tax}
   review: Mahmoud T.
 

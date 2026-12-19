@@ -201,7 +201,7 @@
       },
       {
         "title": "Review and final steps",
-        "text": "We review the results with you, explain balances or refunds, and guide you on e-filing and payment options."
+        "text": "We review your return with you, explain any refund or balance due, and walk you through payment options. With your approval, we e-file eligible returns for you."
       }
     ],
     "pricing": [
@@ -269,9 +269,9 @@
     "slug": "business-tax-preparation",
     "meta": {
       "title": "Small Business Tax Preparation in California | Blooming Financial",
-      "description": "California small business tax preparation: Schedule C, LLCs, partnerships, S corporations, business deductions, $800 minimum franchise tax, and year-end coordination.",
+      "description": "Federal and California tax preparation and deduction reviews for sole proprietors, LLCs, partnerships, S corporations and C corporations.",
       "og_title": "Small Business Tax Preparation in California | Blooming Financial",
-      "og_description": "Schedule C, LLCs, partnerships, S corporations, business deductions, and California filings for small businesses.",
+      "og_description": "Federal and California tax returns for sole proprietors, LLCs, partnerships, S corporations and C corporations.",
       "og_type": "website",
       "jsonld": [
         {
@@ -314,6 +314,13 @@
                 "itemOffered": {
                   "@type": "Service",
                   "name": "S corporation returns (Form 1120-S and California Form 100S)"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "C corporation returns (Form 1120 and California Form 100)"
                 }
               },
               {
@@ -373,7 +380,7 @@
               "name": "What kinds of business returns do you prepare?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "We prepare Schedule C business activity, Form 1065 partnership returns, Form 1120-S S-corporation returns, and applicable California filings. An LLC’s forms depend on its tax classification and activity: not every LLC files Form 1065 or Schedule C. California Form 568 generally applies to LLCs taxed as partnerships or disregarded entities; S corporations use Form 100S."
+                "text": "We prepare Schedule C for sole proprietors, Form 1065 for partnerships, Form 1120-S for S corporations and Form 1120 for C corporations, along with the applicable California returns. California S corporations generally file Form 100S and C corporations file Form 100. The forms an LLC needs depend on its tax classification. California LLCs taxed as partnerships or treated as disregarded entities generally file Form 568."
               }
             },
             {
@@ -397,7 +404,7 @@
               "name": "Do you coordinate the business return with my personal return?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Yes. K-1s from pass-through entities flow directly to your personal return, and we prepare both together so the numbers line up and estimated taxes are planned correctly."
+                "text": "Yes. For a partnership or S corporation, we use your Schedule K-1 to report your share of income and deductions. A C corporation files a separate return. We report any wages and dividends you received from it on your personal return and review your estimated payments."
               }
             },
             {
@@ -405,7 +412,7 @@
               "name": "Do you help with the $800 California minimum tax and LLC fees?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Yes. We review the applicable $800 annual LLC tax or corporate minimum tax, first-year exceptions, and the separate LLC fee beginning at $250,000 of California-attributable total income. For S corporations, the general 1.5% California tax is subject to an $800 minimum where applicable; the minimum is not added on top of the percentage tax."
+                "text": "Yes. We check whether the $800 annual LLC tax or minimum franchise tax applies, including any first-year exception. We also review the separate LLC fee, which starts at $250,000 of total income attributable to California. California generally taxes S corporations at 1.5% and C corporations at 8.84% of California taxable income. When the $800 minimum applies, the corporation generally pays the greater of the calculated tax or $800."
               }
             }
           ]
@@ -414,7 +421,7 @@
     },
     "eyebrow": "Tax Preparation",
     "h1": "Small Business Tax Preparation in California",
-    "lead": "Federal and California business returns for sole proprietors, LLCs, partnerships, and S corporations, coordinated with your personal return, bookkeeping, and estimated taxes.",
+    "lead": "We prepare federal and California tax returns for sole proprietors, LLCs, partnerships, S corporations and C corporations. We coordinate your business return with your personal taxes, bookkeeping and estimated payments.",
     "hero_notes": [],
     "who_intro": "",
     "who": [
@@ -422,7 +429,7 @@
       "Single-member LLCs",
       "Consultants and freelancers",
       "Rental property owners (when business-owned)",
-      "S-corp owners",
+      "S corporation and C corporation owners",
       "Partnerships and multi-member LLCs",
       "Small businesses with payroll",
       "Owners behind on bookkeeping"
@@ -430,7 +437,8 @@
     "included": [
       "Schedule C for eligible sole-proprietor and disregarded LLC business activity",
       "LLC filings based on tax classification, including Form 1065 or California Form 568 when applicable",
-      "S-corporation returns (Form 1120-S and California Form 100S)",
+      "S corporation returns (Form 1120-S and California Form 100S)",
+      "C corporation returns (Form 1120 and California Form 100)",
       "Partnership returns",
       "Business deductions review",
       "California $800 minimum tax and LLC fee guidance",
@@ -461,22 +469,23 @@
       },
       {
         "title": "Preparation and review",
-        "text": "We prepare the federal and California business return, review owner compensation when applicable, and coordinate K-1s to your personal return."
+        "text": "We prepare your federal and California business returns and review owner pay when applicable. For partnerships and S corporations, we also check each owner’s Schedule K-1."
       },
       {
         "title": "Review and final steps",
-        "text": "We review results with you, explain balances or refunds, and guide you on e-filing, payment options, or next-year planning."
+        "text": "We review your return with you, explain any refund or balance due, and walk you through payment options. With your approval, we e-file eligible returns for you."
       }
     ],
     "pricing": [
       "We base the quote on your tax filing requirements, number of owners and states, and whether your books need work.",
-      "A Schedule C with clean books is very different from a multi-member LLC or S corporation with payroll, multiple states, and several K-1s. We price based on the actual work required."
+      "A Schedule C with up-to-date books usually takes less work than a partnership, S corporation or C corporation return with payroll and filings in several states."
     ],
     "faqs": [
       {
         "q": "What kinds of business returns do you prepare?",
         "a": [
-          "We prepare Schedule C business activity, Form 1065 partnership returns, Form 1120-S S-corporation returns, and applicable California filings. An LLC’s forms depend on its tax classification and activity: not every LLC files Form 1065 or Schedule C. California Form 568 generally applies to LLCs taxed as partnerships or disregarded entities; S corporations use Form 100S."
+          "We prepare Schedule C for sole proprietors, Form 1065 for partnerships, Form 1120-S for S corporations and Form 1120 for C corporations, along with the applicable California returns.",
+          "California S corporations generally file Form 100S and C corporations file Form 100. The forms an LLC needs depend on its tax classification. California LLCs taxed as partnerships or treated as disregarded entities generally file Form 568."
         ]
       },
       {
@@ -494,13 +503,14 @@
       {
         "q": "Do you coordinate the business return with my personal return?",
         "a": [
-          "Yes. K-1s from pass-through entities flow directly to your personal return, and we prepare both together so the numbers line up and estimated taxes are planned correctly."
+          "Yes. For a partnership or S corporation, we use your Schedule K-1 to report your share of income and deductions. A C corporation files a separate return. We report any wages and dividends you received from it on your personal return and review your estimated payments."
         ]
       },
       {
         "q": "Do you help with the $800 California minimum tax and LLC fees?",
         "a": [
-          "Yes. We review the applicable $800 annual LLC tax or corporate minimum tax, first-year exceptions, and the separate LLC fee beginning at $250,000 of California-attributable total income. For S corporations, the general 1.5% California tax is subject to an $800 minimum where applicable; the minimum is not added on top of the percentage tax."
+          "Yes. We check whether the $800 annual LLC tax or minimum franchise tax applies, including any first-year exception. We also review the separate LLC fee, which starts at $250,000 of total income attributable to California.",
+          "California generally taxes S corporations at 1.5% and C corporations at 8.84% of California taxable income. When the $800 minimum applies, the corporation generally pays the greater of the calculated tax or $800."
         ]
       }
     ],

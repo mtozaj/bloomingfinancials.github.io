@@ -63,6 +63,15 @@ rules:
     who: [individuals, self-employed]
     service: individual-tax-preparation
 
+  - id: c-corp-returns
+    month: 4
+    day: 15
+    title: "C corporation returns for {prior}"
+    detail: "Calendar-year C corporations generally file federal Form 1120 and California Form 100 by this date. File Form 7004 by this date if you need a federal extension. An extension does not postpone payment."
+    scope: Federal and California
+    who: [businesses]
+    service: business-tax-preparation
+
   - id: estimate-q1
     month: 4
     day: 15
@@ -144,6 +153,15 @@ rules:
     who: [businesses]
     service: business-tax-preparation
 
+  - id: federal-c-corp-extended
+    month: 10
+    day: 15
+    title: "Extended federal C corporation returns for {prior}"
+    detail: "Calendar-year C corporations with a valid federal extension generally file Form 1120 by this date. California has a separate extended deadline."
+    scope: Federal
+    who: [businesses]
+    service: business-tax-preparation
+
   - id: individual-extended
     month: 10
     day: 15
@@ -161,6 +179,15 @@ rules:
     scope: Federal and California
     who: [employers]
     service: payroll
+
+  - id: ca-c-corp-extended
+    month: 11
+    day: 15
+    title: "Extended California C corporation returns for {prior}"
+    detail: "Calendar-year C corporations that qualify for California’s filing extension generally file Form 100 by this date. Any tax owed was due by the original payment deadline."
+    scope: California
+    who: [businesses]
+    service: business-tax-preparation
 
   - id: corporate-estimate-q4
     month: 12
@@ -180,6 +207,8 @@ overrides: []
 
 sources:
   - {label: "IRS Publication 509, Tax Calendars", url: "https://www.irs.gov/publications/p509"}
+  - {label: "IRS instructions for Form 1120", url: "https://www.irs.gov/instructions/i1120"}
+  - {label: "IRS instructions for Form 7004", url: "https://www.irs.gov/instructions/i7004"}
   - {label: "IRS fourth-quarter tax calendar", url: "https://www.irs.gov/businesses/small-businesses-self-employed/fourth-quarter-tax-calendar"}
   - {label: "California FTB: due dates for individuals", url: "https://www.ftb.ca.gov/file/when-to-file/due-dates-personal.html"}
   - {label: "California FTB: due dates for businesses", url: "https://www.ftb.ca.gov/file/when-to-file/due-dates-business.html"}
