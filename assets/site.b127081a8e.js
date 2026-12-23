@@ -327,6 +327,18 @@
       new Date(now.getFullYear(), now.getMonth() + 13, now.getDate()));
   }
   var upcoming = deadlines.filter(function (d) { return daysUntil(parseDay(d.date)) >= 0; });
+  // Names such as "1099-NEC" and "S corporation" stay on one line. The pattern
+  // comes from build.py, which does the same for the rest of the page.
+  var keep = calendar && calendar.keep ? new RegExp('(' + calendar.keep + ')') : null;
+  function write(el, text) {
+    el.textContent = '';
+    (keep ? text.split(keep) : [text]).forEach(function (part, i) {
+      var node = doc.createElement('span');
+      node.className = 'nowrap';
+      node.textContent = part;
+      el.appendChild(i % 2 ? node : doc.createTextNode(part));
+    });
+  }
   all('[data-next-deadline]').forEach(function (box) {
     // A box can follow one service (the Payroll page shows the next payroll date).
     var service = box.getAttribute('data-next-service');
@@ -335,7 +347,7 @@
     var nextDate = parseDay(next.date);
     var set = function (name, value) {
       var el = box.querySelector('[data-next="' + name + '"]');
-      if (el) el.textContent = value;
+      if (el) write(el, value);
     };
     set('date', longDate(nextDate));
     set('month', MONTHS[nextDate.getMonth()].slice(0, 3));
@@ -345,7 +357,7 @@
     set('count', countdown(daysUntil(nextDate)));
   });
   window.BF = window.BF || {};
-  window.BF.dates = { parseDay: parseDay, today: today, daysUntil: daysUntil, longDate: longDate, countdown: countdown, months: MONTHS, deadlines: deadlines, upcoming: upcoming, calendar: calendar };
+  window.BF.dates = { write: write, parseDay: parseDay, today: today, daysUntil: daysUntil, longDate: longDate, countdown: countdown, months: MONTHS, deadlines: deadlines, upcoming: upcoming, calendar: calendar };
 
   /* ---------- Copy buttons ---------- */
   doc.addEventListener('click', function (e) {

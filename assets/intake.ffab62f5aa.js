@@ -76,7 +76,7 @@
       choice('individual', 'Individual or household', 'Personal taxes, including self-employed income'),
       choice('business', 'Business', 'Business returns, bookkeeping and payroll'),
       choice('both', 'Individual and business')
-    ], { phase: 1, fallback: choice('unsure', "I'm not sure which applies") })];
+    ], { phase: 1, fallback: choice('unsure', "I’m not sure which applies") })];
     if (!answers.client_type) return result;
     const business = answers.client_type !== 'individual';
     if (catchUp) {

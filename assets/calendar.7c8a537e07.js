@@ -26,8 +26,8 @@
       item.querySelector('.cal__month').textContent = D.months[date.getMonth()].slice(0, 3);
       item.querySelector('.cal__day').textContent = String(date.getDate());
       item.querySelector('.cal__year').textContent = String(weekdays[date.getDay()] || '').slice(0, 3) + ', ' + date.getFullYear();
-      item.querySelector('h3').textContent = d.title;
-      item.querySelector('.cal__body p').textContent = d.detail;
+      D.write(item.querySelector('h3'), d.title);
+      D.write(item.querySelector('.cal__body p'), d.detail);
       item.querySelector('.cal__scope').textContent = d.scope;
       var meta = item.querySelector('.cal__meta');
       d.who.forEach(function (who) {
@@ -77,7 +77,7 @@
         var due = D.parseDay(next.date);
         var set = function (field, value) {
           var part = box.querySelector('[data-next="' + field + '"]');
-          if (part) part.textContent = value;
+          if (part) D.write(part, String(value));
         };
         set('month', D.months[due.getMonth()].slice(0, 3));
         set('day', due.getDate());
