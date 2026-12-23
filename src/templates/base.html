@@ -15,9 +15,7 @@
 <style>{{ css_inline }}</style>
 {% else %}
 <meta name="description" content="{{ page.description }}">
-{% if page.noindex or staging %}
-<meta name="robots" content="noindex">
-{% endif %}
+<meta name="robots" content="{{ 'noindex' if page.noindex or staging else 'max-image-preview:large' }}">
 {% if not page.noindex %}
 <link rel="canonical" href="{{ canonical }}">
 {% endif %}

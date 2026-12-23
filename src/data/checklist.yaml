@@ -32,7 +32,7 @@ groups:
       - "Transfer statements and cost basis details, if you have multiple brokers or transferred shares"
 
   - id: self
-    label: I'm self-employed or freelance
+    label: I’m self-employed or freelance
     icon: laptop
     title: Self-employment
     items:

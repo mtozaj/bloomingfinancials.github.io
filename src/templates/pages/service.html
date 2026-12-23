@@ -27,7 +27,8 @@
         {% if service.who %}
         <ul class="checks checks--2">
           {% for item in service.who %}
-          <li>{{ icon('check') }}<span>{{ item }}</span></li>
+          {% set audience = service.who_links.get(item) %}
+          <li>{{ icon('check') }}<span>{% if audience %}<a href="{{ url('/who-we-help/' ~ audience ~ '/') }}">{{ item }}</a>{% else %}{{ item }}{% endif %}</span></li>
           {% endfor %}
         </ul>
         {% endif %}
@@ -36,7 +37,7 @@
 
     <section class="row" aria-labelledby="inc-title">
       <div class="row__head">
-        <h2 id="inc-title">What's included</h2>
+        <h2 id="inc-title">What’s included</h2>
       </div>
       <div class="row__body stack-lg">
         <ul class="checks checks--2">

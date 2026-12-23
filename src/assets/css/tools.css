@@ -11,23 +11,26 @@
   .guides-grid:not(.is-filtered) .guide-card:first-child .guide-card__title { font-family: var(--font-display); font-size: 2.3rem; font-weight: 500; letter-spacing: -.012em; line-height: 1.1; }
   .guides-grid:not(.is-filtered) .guide-card:first-child .guide-card__text { font-size: var(--fs-body); }
   .guides-grid:not(.is-filtered) .guide-card:first-child .guide-card__foot { margin-top: 0; }
+  .guides-grid:not(.is-filtered) .guide-card:last-child:nth-child(3n+2) { grid-column: 1 / -1; flex-direction: row; align-items: center; }
+  .guides-grid:not(.is-filtered) .guide-card:last-child:nth-child(3n+2) .guide-card__media { flex: 0 0 calc((100% - 2.5rem) / 3); }
+  .guides-grid:not(.is-filtered) .guide-card:last-child:nth-child(3n+2) .guide-card__body { padding: 1.5rem 2rem; }
+  .guides-grid:not(.is-filtered) .guide-card:last-child:nth-child(3n+2) .guide-card__foot { margin-top: 0; }
 }
 .guides-count { margin-bottom: 1rem; font-size: var(--fs-small); color: var(--ink-3); }
 .guides-empty { display: grid; justify-items: start; gap: 1rem; padding: 2rem; background: var(--mist); border-radius: var(--r-md); }
 .guides-note { max-width: 70ch; margin-top: 2rem; font-size: var(--fs-xs); color: var(--ink-3); }
 
-.tool-card { display: grid; align-content: start; justify-items: start; gap: .7rem; height: 100%; padding: clamp(1.4rem, 3vw, 2rem); background: var(--paper); border: 1px solid var(--line); border-radius: var(--r-lg); color: var(--ink-2); text-decoration: none; transition: border-color .2s, box-shadow .2s, transform .2s var(--ease); }
+.tool-card { display: flex; flex-direction: column; align-items: flex-start; gap: .7rem; height: 100%; padding: clamp(1.4rem, 3vw, 2rem); background: var(--paper); border: 1px solid var(--line); border-radius: var(--r-lg); color: var(--ink-2); text-decoration: none; transition: border-color .2s, box-shadow .2s, transform .2s var(--ease); }
 .tool-card:hover { border-color: var(--line-2); box-shadow: var(--shadow-md); color: var(--ink-2); transform: translateY(-2px); }
 .tool-card__icon { display: grid; place-items: center; width: 3.25rem; height: 3.25rem; margin-bottom: .35rem; background: var(--navy); border-radius: 13px; color: var(--gold); }
 .tool-card__icon .icon { width: 1.5rem; height: 1.5rem; }
 .tool-card h3 { font-family: var(--font-display); font-size: 1.9rem; font-weight: 500; letter-spacing: -.01em; line-height: 1.1; }
 .tool-card__next { padding: .5rem .75rem; background: var(--mist); border-radius: var(--r-sm); font-size: var(--fs-small); color: var(--ink); }
-.tool-card .link-arrow { margin-top: .4rem; }
+.tool-card .link-arrow { margin-top: auto; padding-top: .4rem; }
 
 /* ================================================================ calendar */
 .cal-next { display: grid; align-items: center; gap: 1.25rem 2rem; margin-bottom: 2.5rem; padding: clamp(1.25rem, 3vw, 2rem); background: var(--navy); border-radius: var(--r-lg); color: var(--on-navy); }
 .cal-next .eyebrow { color: var(--gold); }
-.cal-next__count:not(:empty)::before { content: "·"; margin-inline: .5rem; }
 .cal-next h2 { margin-top: .3rem; font-family: var(--font-sans); font-size: 1.45rem; font-weight: 650; letter-spacing: -.01em; line-height: 1.25; color: #fff; }
 .cal-next p { max-width: 62ch; margin-top: .35rem; }
 @media (min-width: 860px) { .cal-next { grid-template-columns: auto minmax(0, 1fr) auto; } }
@@ -36,7 +39,7 @@
 .cal-past { display: inline-flex; align-items: center; gap: .5rem; min-height: 42px; font-size: var(--fs-small); color: var(--ink-2); cursor: pointer; }
 .cal-past input { width: 1.1rem; height: 1.1rem; accent-color: var(--blue); }
 .cal { list-style: none; border-top: 1px solid var(--line); }
-.cal__item { display: grid; grid-template-columns: 5.5rem minmax(0, 1fr); gap: .75rem 1.5rem; padding: 1.4rem .75rem; border-bottom: 1px solid var(--line); }
+.cal__item { display: grid; grid-template-columns: 4.5rem minmax(0, 1fr); gap: .75rem 1rem; padding: 1.4rem .75rem; border-bottom: 1px solid var(--line); }
 .cal__date { display: grid; align-content: start; justify-items: start; line-height: 1; }
 .cal__month { font-size: .78rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--blue-600); }
 .cal__day { font-family: var(--font-display); font-size: 3rem; font-weight: 600; font-variant-numeric: lining-nums; line-height: .95; color: var(--ink); }
@@ -49,13 +52,14 @@
 .cal__link { grid-column: 2; font-size: var(--fs-small); }
 .cal__item.is-past { opacity: .55; }
 .cal__item.is-next { background: linear-gradient(90deg, var(--gold-soft), rgba(253, 243, 217, 0) 75%); }
-.cal__item.is-next .cal__month::after { content: "Next"; margin-left: .5rem; padding: .1rem .4rem; background: var(--gold); border-radius: 4px; letter-spacing: .06em; color: var(--navy); }
+.cal__item.is-next .cal__date::after { content: "Next"; margin-top: .6rem; padding: .25rem .5rem; background: var(--gold); border-radius: 4px; font-size: .76rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--navy); }
 .cal-empty { padding: 2rem 0; color: var(--ink-3); }
 .cal-foot { display: grid; gap: 2rem; margin-top: 2.5rem; }
+.cal-foot .note { align-self: start; }
 .cal-foot__title { font-family: var(--font-sans); font-size: 1rem; font-weight: 650; letter-spacing: 0; line-height: 1.4; }
 .sources { list-style: none; display: grid; gap: .5rem; margin-top: .75rem; font-size: var(--fs-small); }
 @media (min-width: 900px) {
-  .cal__item { grid-template-columns: 6.5rem minmax(0, 1fr) auto; align-items: start; }
+  .cal__item { grid-template-columns: 6.5rem minmax(0, 1fr) auto; column-gap: 1.5rem; align-items: start; }
   .cal__link { grid-column: 3; margin-top: .3rem; }
   .cal-foot { grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 3rem; }
 }

@@ -8,15 +8,20 @@
     <div class="wrap guide__head-inner">
       <div class="guide__intro">
       {{ crumbs_nav([('Home', '/'), ('Guides', '/blogs/'), (guide.topic, guide.path)]) }}
-      <p class="guide__kicker"><span>{{ guide.topic }}</span><span aria-hidden="true">·</span><time datetime="{{ guide.date_iso }}">{{ guide.date_label }}</time><span aria-hidden="true">·</span><span>{{ guide.read_time }}</span></p>
+      <p class="guide__kicker facts-line"><span>{{ guide.topic }}</span> <time datetime="{{ guide.date_iso }}">{{ guide.date_label }}</time> <span>{{ guide.read_time }}</span></p>
       <h1>{{ guide.h1 }}{% if guide.h1_note %} <span class="guide__h1-note">{{ guide.h1_note }}</span>{% endif %}</h1>
       <p class="lead">{{ guide.subtitle }}</p>
       {% if guide.reviewed %}
-      <p class="guide__reviewed">{{ icon('badge-check') }}<span>Tax content reviewed <time datetime="{{ guide.reviewed }}">{{ guide.reviewed_label }}</time></span></p>
+      <div class="guide__dates">
+        <p class="guide__reviewed">{{ icon('badge-check') }}<span>Tax content reviewed <time datetime="{{ guide.reviewed }}">{{ guide.reviewed_label }}</time></span></p>
+        {% if guide.updated %}
+        <p>Updated <time datetime="{{ guide.updated }}">{{ guide.updated_label }}</time></p>
+        {% endif %}
+      </div>
       {% endif %}
       </div>
       <figure class="guide__figure">
-        <img src="{{ url(guide.image_path) }}" alt="" width="1536" height="1024" decoding="async" fetchpriority="high">
+        <img src="{{ url(guide.image_path) }}" alt="{{ guide.alt }}" width="1536" height="1024" decoding="async" fetchpriority="high">
       </figure>
     </div>
   </header>
@@ -35,8 +40,8 @@
       </nav>
       <div class="guide__help">
         <p><strong>Want this handled for you?</strong></p>
-        <p>Request a free consultation and we'll walk through your situation.</p>
-        <a class="btn btn--primary btn--sm btn--block" href="#consultation">Request a free consultation</a>
+        <p>Request a free consultation and we’ll walk through your situation.</p>
+        <a class="btn btn--primary btn--sm btn--block" href="#consultation">Free consultation</a>
       </div>
     </aside>
 
@@ -64,8 +69,10 @@
 <section class="section bg-mist" aria-labelledby="more-title">
   <div class="wrap">
     <div class="intro">
-      <p class="eyebrow">Keep reading</p>
-      <h2 id="more-title">You might also like</h2>
+      <div>
+        <p class="eyebrow">Keep reading</p>
+        <h2 id="more-title">You might also like</h2>
+      </div>
     </div>
     <div class="grid-3">
       {% for g in more_guides %}
@@ -75,5 +82,5 @@
   </div>
 </section>
 
-{{ consult('Questions about your own situation?', "Request a free consultation and we'll walk through your situation and next steps.", preset=page.preset) }}
+{{ consult('Questions about your own situation?', "Request a free consultation and we’ll walk through your situation and next steps.", preset=page.preset) }}
 {% endblock %}

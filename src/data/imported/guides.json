@@ -2,8 +2,8 @@
   {
     "slug": "startup-tax-deductions",
     "meta": {
-      "title": "5 Tax Deductions Every Startup Should Know (California Edition) | Blooming Financial",
-      "description": "A practical, founder-friendly guide to the top 5 startup tax deductions, with California specifics, examples, and checklists so you keep more cash in the business.",
+      "title": "5 Startup Tax Deductions in California | Blooming Financial",
+      "description": "How startup costs, a home office, equipment, research and health insurance can lower a California startup’s tax bill, with the limits and records to know.",
       "og_title": "5 Tax Deductions Every Startup Should Know (California Edition)",
       "og_description": "Founder-friendly guide to the top 5 startup tax deductions, with California specifics, examples, and checklists.",
       "og_type": "article",
@@ -74,7 +74,7 @@
   {
     "slug": "payroll-compliance-checklist-california",
     "meta": {
-      "title": "Payroll Compliance Checklist for California Employers | Blooming Financial",
+      "title": "California Payroll Compliance Checklist | Blooming Financial",
       "description": "Review California payroll compliance: employee withholding, employer taxes, deposit schedules, quarterly filings, worker classification, and year-end tasks.",
       "og_title": "Payroll Compliance Checklist for California Employers",
       "og_description": "California aware payroll checklist with setup steps, deposit schedules, quarterly filings, and year end tasks.",
@@ -141,9 +141,9 @@
   {
     "slug": "top-tax-credits-california-families",
     "meta": {
-      "title": "Top Tax Credits California Families Shouldn't Miss | Blooming Financial",
-      "description": "Clear guide to California and federal tax credits for families, including CalEITC, Young Child Tax Credit, Foster Youth Tax Credit, child and dependent care, renter credit, education credits, and health coverage credit tips.",
-      "og_title": "Top Tax Credits California Families Shouldn't Miss",
+      "title": "California Tax Credits for Families | Blooming Financial",
+      "description": "California and federal credits for families: CalEITC, Young Child Tax Credit, Child Tax Credit, child care, renter, education and health coverage credits.",
+      "og_title": "Top Tax Credits California Families Shouldn’t Miss",
       "og_description": "A family-friendly overview of California and federal credits that can lower your tax bill or boost your refund.",
       "og_type": "article",
       "jsonld": []
@@ -155,7 +155,7 @@
     ],
     "reviewed": "2026-10-08",
     "reviewed_label": "October 8, 2026",
-    "h1": "Top Tax Credits California Families Shouldn't Miss",
+    "h1": "Top Tax Credits California Families Shouldn’t Miss",
     "h1_note": "",
     "subtitle": "Credits reduce tax dollar for dollar. Use this guide to review the California and federal credits most families look at before filing.",
     "toc": [
@@ -196,9 +196,9 @@
   {
     "slug": "llc-s-corp-c-corp-california",
     "meta": {
-      "title": "The Smart Business Owner's Guide to LLCs, S Corps, and C Corps (California) | Blooming Financial",
+      "title": "LLC vs. S Corp vs. C Corp in California | Blooming Financial",
       "description": "Clear, California-aware guide to choosing between an LLC, S corporation, and C corporation: taxes, liability, state fees, and when each structure fits best.",
-      "og_title": "The Smart Business Owner's Guide to LLCs, S Corps, and C Corps (California)",
+      "og_title": "LLC vs. S Corp vs. C Corp in California",
       "og_description": "A California-aware guide to taxes, liability, state fees, and how to choose the right structure for growth.",
       "og_type": "article",
       "jsonld": []
@@ -210,7 +210,7 @@
     ],
     "reviewed": "2026-10-08",
     "reviewed_label": "October 8, 2026",
-    "h1": "The Smart Business Owner's Guide to LLCs, S Corps, and C Corps",
+    "h1": "LLC vs. S Corp vs. C Corp in California",
     "h1_note": "",
     "subtitle": "A California-aware guide to taxes, liability, state fees, and how to choose the right structure for growth.",
     "toc": [
@@ -237,6 +237,10 @@
       {
         "id": "california",
         "label": "California fees and taxes to plan for"
+      },
+      {
+        "id": "pte-tax",
+        "label": "California’s pass-through entity tax"
       },
       {
         "id": "owner-pay",
@@ -276,9 +280,9 @@
   {
     "slug": "w4-de4-withholding-guide-california",
     "meta": {
-      "title": "How to Adjust Your W-4 in 2026 (Plus California DE 4) | Blooming Financial",
-      "description": "A practical 2026 guide for individuals and families on updating federal W-4 and California DE 4 withholding. Includes multiple jobs, working spouse, bonuses/RSUs, and simple steps to avoid owing or overwithholding.",
-      "og_title": "How to Adjust Your W-4 in 2026 (Plus California DE 4)",
+      "title": "How to Adjust Your W-4 and California DE 4 | Blooming Financial",
+      "description": "Step-by-step help with federal Form W-4 and California DE 4 for multiple jobs, a working spouse, bonuses and RSUs, so tax time brings no surprises.",
+      "og_title": "How to Adjust Your W-4 (Plus California DE 4)",
       "og_description": "Set your paycheck withholding on purpose. Step-by-step W-4 help plus California DE 4 tips for common family scenarios.",
       "og_type": "article",
       "jsonld": []
@@ -291,7 +295,7 @@
     ],
     "reviewed": "2026-10-08",
     "reviewed_label": "October 8, 2026",
-    "h1": "How to Adjust Your W-4 in 2026",
+    "h1": "How to Adjust Your W-4",
     "h1_note": "(Plus California DE 4)",
     "subtitle": "Stop guessing on withholding. Use this guide to set federal and California withholding intentionally so tax time is less surprising.",
     "toc": [
@@ -357,9 +361,9 @@
   {
     "slug": "rsus-stock-sales-explained",
     "meta": {
-      "title": "RSUs and Stock Sales Explained: How You're Taxed and How to Avoid Overpaying | Blooming Financial",
-      "description": "A beginner-friendly guide to RSU taxes and stock sales: what happens at vesting, how withholding shows up on your paycheck, why people think they're taxed twice, and how to report 1099-B cost basis correctly.",
-      "og_title": "RSUs and Stock Sales Explained: How You're Taxed and How to Avoid Overpaying",
+      "title": "How RSUs Are Taxed in California | Blooming Financial",
+      "description": "How RSUs are taxed when they vest and when you sell, why it can look like you are taxed twice, and how to correct Form 1099-B cost basis.",
+      "og_title": "RSUs and Stock Sales Explained: How You’re Taxed and How to Avoid Overpaying",
       "og_description": "Vesting vs selling, W-2 vs 1099-B, cost basis, and the mistakes that lead to overpaying. Beginner-friendly and California-aware.",
       "og_type": "article",
       "jsonld": []
@@ -438,7 +442,7 @@
       {
         "href": "/services/tax-planning/",
         "name": "Tax Planning",
-        "text": "We model withholding, estimated payments, and capital-gain timing so RSU income doesn't lead to a surprise balance."
+        "text": "We model withholding, estimated payments, and capital-gain timing so RSU income doesn’t lead to a surprise balance."
       }
     ],
     "words": 1921
@@ -446,10 +450,10 @@
   {
     "slug": "2025-tax-law-changes",
     "meta": {
-      "title": "Navigating Your 2025 Taxes: Key Changes You Need to Know | Blooming Financial",
-      "description": "An easy guide to major 2025 federal tax changes from the One, Big, Beautiful Bill Act: higher standard deduction, bigger SALT cap, child tax credit update, tip and overtime deductions, car loan interest, seniors deduction, and Trump Accounts (with California notes).",
-      "og_title": "Navigating Your 2025 Taxes: Key Changes You Need to Know",
-      "og_description": "A beginner-friendly overview of major 2025 tax law changes, including updated standard deductions, qualified tip and overtime deductions, and Trump Accounts.",
+      "title": "2025 and 2026 Tax Law Changes Explained | Blooming Financial",
+      "description": "What changed on 2025 federal returns and what changes again for 2026: standard deduction, SALT cap, tips, overtime and car loan interest, plus California.",
+      "og_title": "2025 and 2026 Tax Law Changes Explained",
+      "og_description": "What changed for 2025 returns, what changes again for 2026, and where California differs.",
       "og_type": "article",
       "jsonld": []
     },
@@ -461,9 +465,9 @@
     ],
     "reviewed": "2026-10-08",
     "reviewed_label": "October 8, 2026",
-    "h1": "Navigating Your 2025 Taxes: Key Changes You Need to Know",
+    "h1": "2025 and 2026 Tax Law Changes Explained",
     "h1_note": "",
-    "subtitle": "A beginner-friendly overview of major 2025 federal tax changes, including a higher standard deduction, bigger SALT cap, tip and overtime deductions, car loan interest, and Trump Accounts.",
+    "subtitle": "What changed on 2025 federal returns, what changes again for 2026, and where California differs, from the standard deduction and SALT cap to tips, overtime and Trump Accounts.",
     "toc": [
       {
         "id": "why-2025",
@@ -488,6 +492,10 @@
       {
         "id": "trump-accounts",
         "label": "Trump Accounts: what they are and what is next"
+      },
+      {
+        "id": "for-2026",
+        "label": "What changes for 2026 returns"
       },
       {
         "id": "california",

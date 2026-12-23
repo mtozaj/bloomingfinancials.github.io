@@ -114,6 +114,39 @@ test('Tax preparation copy distinguishes C corporation filings and describes who
   assert.match(business.querySelector('meta[name="description"]').content,/C corporations/);
 });
 
+test('Search results get short titles and summaries, large previews, dated pages and a business address', t=>{
+  const changed=new Map([...read('dist/sitemap.xml').matchAll(/<loc>([^<]+)<\/loc><lastmod>(\d{4}-\d\d-\d\d)<\/lastmod>/g)].map(m=>[m[1],m[2]]));
+  const schemas=d=>[...d.querySelectorAll('script[type="application/ld+json"]')].map(n=>JSON.parse(n.textContent));
+  for(const p of htmlFiles('dist').filter(x=>x!=='/404.html')){
+    const d=sample(t,p).document;
+    const summary=d.querySelector('meta[name=description]').content;
+    assert.ok(d.title.length<=67,p+' title is '+d.title.length+' characters');
+    assert.ok(summary.length>=100&&summary.length<=160,p+' summary is '+summary.length+' characters');
+    assert.equal(d.querySelector('meta[name=robots]').content,'max-image-preview:large',p);
+    assert.ok(changed.has(www+route(p)),p+' has no date in src/data/page_dates.yaml');
+    const article=schemas(d).find(x=>x['@type']==='BlogPosting');
+    if(article){
+      const shown=[...d.querySelectorAll('.guide__dates time')].map(n=>n.dateTime);
+      assert.equal(article.dateModified,shown.sort().pop()||article.datePublished,p+' shows a different update date than its schema');
+      assert.ok(changed.get(www+route(p))>=article.dateModified,p+' changed after its date in src/data/page_dates.yaml');
+    }
+  }
+  const firm=schemas(sample(t,'/index.html').document).find(x=>x['@type']==='AccountingService');
+  assert.equal(firm.address.addressLocality+', '+firm.address.addressRegion,'Cupertino, CA');
+});
+
+test('Form names stay on one line and copy uses typographic apostrophes', t=>{
+  const formName=/\b(?:W-[23479]|I-9|K-1|1-A|1099-(?:NEC|B|K)|1120-S|(?:Form|Schedule|DE|FTB) \d|[Ee]-fil(?:e|ing)\b|[CS] corp)/;
+  for(const p of htmlFiles('dist')){
+    const main=sample(t,p).document.querySelector('main');
+    main.querySelectorAll('.nowrap,script,style,svg,button,option,textarea').forEach(n=>n.remove());
+    assert.doesNotMatch(main.textContent,formName,p+' can split a form name across two lines');
+    if(/^\/(?:privacy|terms)\//.test(p)) continue;
+    main.querySelectorAll('blockquote').forEach(n=>n.remove());
+    assert.doesNotMatch(main.textContent,/\w'\w/,p);
+  }
+});
+
 test('All staging pages are noindex, without live form destinations or domain files',()=>{
   assert.ok(!fs.existsSync('staging/CNAME'));
   assert.match(read('staging/robots.txt'),/Disallow: \//);
@@ -280,6 +313,13 @@ test('Calendar scope stays visible as the filter moves between corporate and ind
   }
 });
 
+test('Form names stay on one line after the calendar is redrawn in the browser', t=>{
+  const w=sample(t,'/tools/tax-calendar/index.html'), d=w.document;
+  for(const file of ['deadlines','site','calendar'])run(w,file);
+  const item=[...d.querySelectorAll('.cal__item')].find(x=>x.querySelector('h3').textContent.startsWith('W-2 and 1099-NEC forms'));
+  assert.deepEqual([...item.querySelectorAll('h3 .nowrap')].map(n=>n.textContent),['W-2','1099-NEC']);
+});
+
 test('Dated article, curated reading and topic links remain available', t=>{
   const first='/blogs/rsus-stock-sales-explained.html';
   for(const file of ['/index.html','/tools/index.html','/blogs/index.html']){
@@ -304,6 +344,12 @@ test('Dated article, curated reading and topic links remain available', t=>{
     ['startup-tax-deductions','/who-we-help/new-businesses/'],
     ['top-tax-credits-california-families','/tools/document-checklist/']
   ]) assert.ok(sample(t,'/blogs/'+key+'.html').document.querySelector('article .guide__main a[href="'+url+'"]'));
+  for (const [key,url] of [
+    ['individual-tax-preparation','/who-we-help/tech-employees-rsus/'],
+    ['business-tax-preparation','/who-we-help/small-business-owners/'],
+    ['tax-planning','/who-we-help/self-employed/'],
+    ['irs-ftb-notice-support','/who-we-help/behind-on-taxes/']
+  ]) assert.ok(sample(t,'/services/'+key+'/index.html').document.querySelector('[aria-labelledby="who-title"] a[href="'+url+'"]'),key);
 });
 
 test('The 2026 filing guide has seven topics, secure sharing, 12 official sources and an open intake', t=>{

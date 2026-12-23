@@ -6,11 +6,11 @@
 - slug: tech-employees-rsus
   nav: Tech employees with RSUs
   icon: chart-no-axes-combined
-  title: "RSU and Stock Compensation Tax Help in California | Blooming Financial"
-  description: "Tax preparation and planning for Bay Area tech employees with RSUs, ESPP, stock options and stock sales: cost-basis reconciliation, withholding reviews and estimated payments."
+  title: "RSU & Stock Option Tax Help in California | Blooming Financial"
+  description: "Tax help for Bay Area tech employees with RSUs, ESPP, stock options and stock sales: cost basis, withholding reviews and estimated payments."
   eyebrow: For tech employees
   h1: "Tax help for RSUs, stock options and stock sales"
-  lead: "We work with Bay Area tech employees regularly. We confirm the RSU income already on your W-2, reconcile your broker's cost basis, and plan your withholding so a large vest does not become a surprise balance."
+  lead: "We work with Bay Area tech employees regularly. We confirm the RSU income already on your W-2, reconcile your broker’s cost basis, and plan your withholding so a large vest does not become a surprise balance."
   card: "RSUs, ESPP, stock options and stock sales, with cost basis reconciled so you are not taxed twice."
   situations_heading: This page is for you if
   situations:
@@ -22,7 +22,7 @@
     - You have ESPP shares or stock options alongside your RSUs
   helps:
     - title: Cost-basis reconciliation
-      text: "Cost-basis on broker 1099-Bs often understates what you've already paid tax on. We reconcile the supplemental statement so you don't pay tax twice on the same dollar."
+      text: "Cost-basis on broker 1099-Bs often understates what you’ve already paid tax on. We reconcile the supplemental statement so you don’t pay tax twice on the same dollar."
       service: individual-tax-preparation
     - title: Every sale reported correctly
       text: "We confirm RSU income already on your W-2 and report short- and long-term gains correctly on Schedule D and Form 8949."
@@ -52,7 +52,7 @@
 - slug: self-employed
   nav: Self-employed and freelancers
   icon: laptop
-  title: "Tax Help for Self-Employed Californians and Freelancers | Blooming Financial"
+  title: "Self-Employed Tax Help in California | Blooming Financial"
   description: "Schedule C returns, quarterly estimated taxes, bookkeeping and 1099 support for self-employed professionals, freelancers and consultants across California."
   eyebrow: For the self-employed
   h1: "Taxes and bookkeeping for the self-employed"
@@ -93,12 +93,12 @@
   services: [business-tax-preparation, tax-planning, bookkeeping, business-consulting]
   guides: [startup-tax-deductions, llc-s-corp-c-corp-california, w4-de4-withholding-guide-california]
   preset: {client_type: individual, service: tax}
-  cta_heading: "Self-employed? Let's take taxes off your plate."
+  cta_heading: "Self-employed? Let’s take taxes off your plate."
 
 - slug: small-business-owners
   nav: Small business owners
   icon: store
-  title: "Tax, Bookkeeping and Payroll for California Small Business Owners | Blooming Financial"
+  title: "Taxes, Books & Payroll for Business Owners | Blooming Financial"
   description: "Tax preparation, bookkeeping, payroll and tax planning for California sole proprietors, LLCs, partnerships, S corporations and C corporations."
   eyebrow: For small business owners
   h1: "One team for your business taxes, books and payroll"
@@ -146,11 +146,11 @@
 - slug: new-businesses
   nav: New businesses
   icon: sprout
-  title: "Starting a Business in California: Tax and Bookkeeping Setup | Blooming Financial"
+  title: "New Business Tax Setup in California | Blooming Financial"
   description: "Entity choice, bookkeeping setup, payroll versus contractor decisions and first-year tax planning for new California businesses."
   eyebrow: For new businesses
   h1: "Start your business with the tax side set up right"
-  lead: "We help you think through entity choice, bookkeeping setup, payroll versus contractor decisions, and what to expect in your first tax year so you don't get surprised."
+  lead: "We help you think through entity choice, bookkeeping setup, payroll versus contractor decisions, and what to expect in your first tax year so you don’t get surprised."
   card: "Entity choice, bookkeeping setup and first-year tax planning before the paperwork piles up."
   situations_heading: This page is for you if
   situations:
@@ -191,10 +191,10 @@
 - slug: behind-on-taxes
   nav: Behind on taxes or got a notice
   icon: life-buoy
-  title: "Unfiled Tax Returns and IRS or FTB Notices: Help in California | Blooming Financial"
+  title: "Unfiled Tax Return Help in California | Blooming Financial"
   description: "Help catching up on unfiled federal and California returns, prior-year and amended filings, balance-due notices and payment plan options."
   eyebrow: For catching up
-  h1: "Behind on taxes? Let's get you current."
+  h1: "Behind on taxes? Let’s get you current."
   lead: "We help clients catch up on unfiled federal and California returns, review what records are available, request transcripts when needed, and prepare prior-year and amended returns so accounts can be brought current."
   card: "Unfiled returns, prior years, amended returns and agency letters, handled calmly and step by step."
   situations_heading: This page is for you if

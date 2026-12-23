@@ -12,11 +12,11 @@
       <ol class="chero__steps">
         <li><span aria-hidden="true">1</span><div><strong>Tell us what you need</strong><p>Who needs help, which service, and how to reach you.</p></div></li>
         <li><span aria-hidden="true">2</span><div><strong>We contact you</strong><p>We arrange your free 30-minute consultation by phone or video.</p></div></li>
-        <li><span aria-hidden="true">3</span><div><strong>You get clear next steps and pricing</strong><p>We explain what's needed, what documents to gather, and how pricing will be determined.</p></div></li>
+        <li><span aria-hidden="true">3</span><div><strong>You get clear next steps and pricing</strong><p>We explain what’s needed, what documents to gather, and how pricing will be determined.</p></div></li>
       </ol>
       <p class="hero__proof">{{ stars() }}<span><a href="{{ url('/reviews/') }}">5-star reviews on Google and Yelp</a></span></p>
       {{ creds() }}
-      <p class="hero__call">Prefer to talk? Call <a href="tel:{{ site.phone_e164 }}">{{ site.phone_display }}</a> <span>Mon–Fri 8am–7pm · Sat 8am–4pm PT</span></p>
+      <p class="hero__call">Prefer to talk? Call <a href="tel:{{ site.phone_e164 }}">{{ site.phone_display }}</a> <span><span class="nowrap">Mon–Fri 8am–7pm</span> · <span class="nowrap">Sat 8am–4pm PT</span></span></p>
     </div>
     <div class="chero__form">
       {{ intake(heading='Tell us what you need') }}
@@ -27,8 +27,10 @@
 <section class="section" aria-labelledby="rev-title">
   <div class="wrap">
     <div class="intro">
-      <p class="eyebrow">Client reviews</p>
-      <h2 id="rev-title">What clients say after working with us.</h2>
+      <div>
+        <p class="eyebrow">Client reviews</p>
+        <h2 id="rev-title">What clients say after working with us.</h2>
+      </div>
     </div>
     <div class="grid-3">
       {% for r in reviews if r.featured %}

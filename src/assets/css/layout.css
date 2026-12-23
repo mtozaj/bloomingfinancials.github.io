@@ -13,6 +13,8 @@
 
 /* Section intro: heading on the left, supporting line beside it on wide screens. */
 .intro { display: grid; gap: 1rem 3rem; margin-bottom: clamp(2rem, 4vw, 3.25rem); }
+.intro .eyebrow { display: flex; }
+.intro .eyebrow + h2 { margin-top: .85rem; }
 .intro__text { max-width: 60ch; color: var(--ink-2); font-size: var(--fs-lead); }
 @media (min-width: 900px) {
   .intro--split { grid-template-columns: minmax(0, 1fr) minmax(0, .9fr); align-items: end; }

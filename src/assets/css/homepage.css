@@ -1,8 +1,8 @@
 /* Only the homepage loads this sheet. Use the reference wordmark proportions
    with our supplied logo color. Allow for the draft's mobile portal link. */
 .header .brand { font-weight: 600; font-size: 1.9rem; letter-spacing: -.008em; }
-@media (min-width: 1024px) and (max-width: 1159px) {
-  .header .brand { font-size: 1.5rem; }
+@media (min-width: 1024px) and (max-width: 1200px) {
+  .header .brand { font-size: 1.6rem; }
 }
 @media (max-width: 380px) { .header .brand { font-size: min(1.6rem, 7.4vw); } }
 @media (min-width: 381px) and (max-width: 410px) { .header .brand { font-size: min(1.9rem, 7.55vw); } }
@@ -26,7 +26,6 @@
   --blue: #1e72b8; --blue-600: #185f9b; --ink: #0d2137;
 }
 #about .why__head { align-self: start; }
-#about .link-arrow { text-decoration: underline; text-underline-offset: .3em; }
 #about { padding-bottom: calc(var(--section)*.78); }
 #testimonials { padding-top: 0; }
 #testimonials .reviews-home { padding-top: calc(var(--section)*.78); position: relative; }

@@ -1,6 +1,7 @@
 # Presentation fields for each service. The page copy itself (who it is for,
 # what is included, steps, pricing and FAQs) is imported word for word from
-# the current site into data/imported/services.json.
+# the current site into data/imported/services.json. "who_links" points lines of
+# "Who this is for" at the matching page under /who-we-help/.
 
 - slug: individual-tax-preparation
   cta: "Ready to file with confidence?"
@@ -13,6 +14,10 @@
   tags: ["Form 1040-X", "California Schedule X", "Schedule D", "Form 8949", "Form 8962", "Form 1095-A", "W-2", "1099-B", "1099-NEC", "1099-K", "1099-INT", "1099-DIV", "1099-R"]
   preset: {client_type: individual, service: tax}
   review: Evan S.
+  who_links:
+    "Self-employed individuals and 1099 contractors": self-employed
+    "Bay Area tech employees with RSUs and stock sales": tech-employees-rsus
+    "Prior-year and amended return filers": behind-on-taxes
 
 - slug: business-tax-preparation
   cta: "Ready to get your business return done right?"
@@ -25,9 +30,12 @@
   tags: ["Schedule C", "Form 1065", "California Form 568", "Form 1120-S", "California Form 100S", "Form 1120", "California Form 100", "Schedule K-1", "1099-NEC"]
   preset: {client_type: business, service: tax}
   review: Mahmoud T.
+  who_links:
+    "Consultants and freelancers": self-employed
+    "S corporation and C corporation owners": small-business-owners
 
 - slug: tax-planning
-  cta: "Stop guessing at what you'll owe."
+  cta: "Stop guessing at what you’ll owe."
   name: Tax Planning
   menu_group: taxes
   icon: chart-line
@@ -37,9 +45,13 @@
   tags: ["Form W-4", "California DE 4", "Federal estimated payments", "California estimated payments", "Year-end projections"]
   preset: {service: planning}
   review: Silas S.
+  who_links:
+    "Self-employed individuals and freelancers": self-employed
+    "Business owners with profit beyond a base salary": small-business-owners
+    "RSU and stock-comp employees": tech-employees-rsus
 
 - slug: irs-ftb-notice-support
-  cta: "Got a notice? Don't wait it out."
+  cta: "Got a notice? Don’t wait it out."
   name: "IRS & FTB Notice Support"
   menu_group: taxes
   icon: file-warning
@@ -49,9 +61,11 @@
   tags: ["IRS notices", "California FTB notices", "Account transcripts", "Payment plans", "Amended returns"]
   preset: {service: notice}
   review: Crystal M.
+  who_links:
+    "Clients missing prior-year filings": behind-on-taxes
 
 - slug: bookkeeping
-  cta: "Let's get your books in order."
+  cta: "Let’s get your books in order."
   name: Bookkeeping
   menu_group: operations
   icon: calculator
@@ -75,7 +89,7 @@
   review: S. L.
 
 - slug: business-consulting
-  cta: "Let's map out your next move."
+  cta: "Let’s map out your next move."
   name: Business Consulting
   menu_group: operations
   icon: trending-up

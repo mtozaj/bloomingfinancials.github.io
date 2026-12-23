@@ -11,7 +11,7 @@ python3 -m venv .venv
 . .venv/bin/activate
 python3 -m pip install -r requirements.txt
 npm ci --ignore-scripts
-export BF_BUILD_DATE=2026-12-14
+export BF_BUILD_DATE=2026-12-23
 npm test
 python3 tools/verify-release.py
 npm run serve
@@ -22,6 +22,8 @@ The date controls the initial calendar snapshot. The browser recalculates deadli
 ## Make a change
 
 Edit src/templates for markup, src/data for shared content, src/content for articles and src/assets for CSS, JavaScript, images and fonts. The folder src/static holds icons, verification files and CNAME. Photo credits are in docs/photographs.md. If adding a page update tools/release-paths.json and the route tests. Preserve previously linked paths and fragment IDs.
+
+When the words or facts on a page change, change its date in src/data/page_dates.yaml. The sitemap sends those dates to search engines, and the build stops if a page has no date or has one later than the build date. For a guide also set `updated` in src/data/guides.yaml, which shows on the page. Leave the `reviewed` date in src/data/imported/guides.json alone until someone has checked the tax content again.
 
 Keep Google Analytics optional. Events record interactions and accepted requests. Do not add form answers, identifiers or search text. Add campaign codes to the reviewed list in src/assets/js/consent.js only after confirming they contain no personal details. Analytics configuration, account filters and key events are managed separately.
 

@@ -102,6 +102,18 @@ test('California partnership extension is separate from the federal one', () => 
   assert.equal(dateOf(2027, 'ca-llc-fee'), '2027-06-15');
 });
 
+test('Corporate installments and the California pass-through entity tax have dates', () => {
+  assert.deepEqual([1, 2, 3, 4].map(n => dateOf(2027, 'corporate-estimate-q' + n)), ['2027-04-15', '2027-06-15', '2027-09-15', '2027-12-15']);
+  const prepayment = year(2027).find(d => d.id === 'ca-pte-prepayment');
+  assert.equal(prepayment.date, '2027-06-15');
+  assert.equal(prepayment.scope, 'California');
+  assert.match(prepayment.detail, /elective tax paid for 2026/);
+  // The tax planning page shows the first of these, which should stay the individual payment.
+  for (const date of ['2027-04-15', '2027-06-15', '2027-09-15']) {
+    assert.deepEqual(year(2027).find(d => d.date === date && d.service === 'tax-planning').who, ['individuals', 'self-employed']);
+  }
+});
+
 test('Calendar-year C corporations have their own return and extension dates', () => {
   const items = year(2027).filter(d => d.service === 'business-tax-preparation');
   const cCorps = items.filter(d => d.title.includes('C corporation'));

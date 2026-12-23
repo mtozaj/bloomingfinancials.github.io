@@ -21,7 +21,7 @@
   preset: {client_type: individual, service: tax}
 
 - id: self-employed
-  label: I'm self-employed or freelance
+  label: I’m self-employed or freelance
   icon: laptop
   title: Self-employed and freelancers
   text: "Schedule C returns, quarterly estimated payments, and books that are ready when tax season arrives, for freelancers, consultants and 1099 contractors across California."
@@ -70,7 +70,7 @@
   preset: {service: notice}
 
 - id: unfiled
-  label: I haven't filed in a while
+  label: I haven’t filed in a while
   icon: history
   title: Prior-year and unfiled returns
   text: "We help clients catch up on unfiled federal and California returns, review what records are available, request transcripts when needed, and prepare prior-year and amended returns so accounts can be brought current."
@@ -82,16 +82,16 @@
   label: I owed more than I expected
   icon: chart-line
   title: Tax Planning
-  text: "We use current-year income projections, withholding, and credits alongside last year's return to recommend W-4/DE 4 changes or estimated payments. A safe harbor can avoid an underpayment penalty while still leaving a balance due at filing."
+  text: "We use current-year income projections, withholding, and credits alongside last year’s return to recommend W-4/DE 4 changes or estimated payments. A safe harbor can avoid an underpayment penalty while still leaving a balance due at filing."
   points: ["W-4 and California DE 4 withholding review", "Federal and California estimated payments", "Year-end tax projections"]
   link: {label: "About Tax Planning", path: "/services/tax-planning/"}
   preset: {service: planning}
 
 - id: starting
-  label: I'm starting a business
+  label: I’m starting a business
   icon: sprout
   title: New businesses
-  text: "We help you think through entity choice, bookkeeping setup, payroll versus contractor decisions, and what to expect in your first tax year so you don't get surprised."
+  text: "We help you think through entity choice, bookkeeping setup, payroll versus contractor decisions, and what to expect in your first tax year so you don’t get surprised."
   points: ["Entity discussion (sole proprietorship, LLC, S corp, C corp)", "Bookkeeping system setup", "Payroll and contractor setup discussion"]
   link: {label: "Help for new businesses", path: "/who-we-help/new-businesses/"}
   preset: {client_type: business, service: consulting}

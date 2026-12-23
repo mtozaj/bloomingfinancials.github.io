@@ -23,7 +23,7 @@
         <span class="cal-year-number" data-next="year">{{ next_deadline.date_year }}</span>
       </div>
       <div class="cal-next__body">
-        <p class="eyebrow">Next date on our calendar<span class="cal-next__count" data-next="count"></span></p>
+        <p class="eyebrow facts-line"><span>Next date on our calendar</span> <span data-next="count"></span></p>
         <h2 id="cal-title" data-next="title">{{ next_deadline.title }}</h2>
         <p data-next="detail">{{ next_deadline.detail }}</p>
       </div>
@@ -88,7 +88,7 @@
   </div>
 </section>
 
-{{ consult('Want these dates handled for you?', "Request a free consultation and we'll walk through your situation and next steps.") }}
+{{ consult('Want these dates handled for you?', "Request a free consultation and we’ll walk through your situation and next steps.") }}
 {% endblock %}
 
 {% block data %}

@@ -39,8 +39,10 @@
 <section class="section bg-mist" aria-labelledby="split-title">
   <div class="wrap">
     <div class="intro">
-      <p class="eyebrow">By service</p>
-      <h2 id="split-title">Or go straight to a service.</h2>
+      <div>
+        <p class="eyebrow">By service</p>
+        <h2 id="split-title">Or go straight to a service.</h2>
+      </div>
     </div>
     <div class="catalog">
       {% for group in site.menu_groups %}
@@ -76,5 +78,5 @@
   </div>
 </section>
 
-{{ consult('Not sure where you fit?', "Tell us what is going on. We'll walk through your situation and next steps.") }}
+{{ consult('Not sure where you fit?', "Tell us what is going on. We’ll walk through your situation and next steps.") }}
 {% endblock %}

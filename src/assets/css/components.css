@@ -7,6 +7,12 @@
 .accent { font-style: italic; color: var(--blue); }
 .nowrap { white-space: nowrap; }
 
+/* Short facts on one line, split by dots. When the line wraps, the dot that
+   would open the next line falls outside the box and is clipped away. */
+.facts-line { display: flex; flex-wrap: wrap; gap: .15em 1.3em; overflow: clip; }
+.facts-line > * { position: relative; white-space: nowrap; }
+.facts-line > * + :not(:empty)::before { content: "·"; position: absolute; left: -.8em; }
+
 /* ----------------------------------------------------------------- buttons */
 .btn { display: inline-flex; align-items: center; justify-content: center; gap: .55rem; min-height: 48px; padding: .7rem 1.3rem; border: 1.5px solid transparent; border-radius: var(--r-sm); font-size: 1rem; font-weight: 600; line-height: 1.2; text-align: center; text-decoration: none; cursor: pointer; transition: background-color .18s, border-color .18s, color .18s, box-shadow .18s, transform .18s var(--ease); }
 .btn .icon { width: 1.1em; height: 1.1em; }
@@ -24,6 +30,7 @@
 .btn[disabled] { opacity: .55; cursor: not-allowed; transform: none; }
 
 .link-arrow { font-weight: 600; color: var(--blue-600); text-decoration: none; }
+a.link-arrow { text-decoration: underline; text-underline-offset: .3em; }
 .link-arrow .icon { display: inline-block; width: 1.05em; height: 1.05em; margin-left: .35em; vertical-align: -.17em; transition: transform .2s var(--ease); }
 .link-arrow--back .icon { margin: 0 .35em 0 0; }
 .link-arrow:hover { color: var(--blue-700); text-decoration: underline; }
@@ -82,7 +89,7 @@
 @media (min-width: 1024px) and (max-width: 1200px) {
   .brand { font-size: 1.6875rem; }
   .header__actions { gap: .825rem; }
-  .header__inner { gap: .5rem; padding-inline: 1.4rem; }
+  .header__inner { gap: .5rem; }
   .nav__link { padding-inline: .45rem; font-size: .91rem; }
   .header__cta { padding-inline: .8rem; font-size: .9rem; }
 }
@@ -233,8 +240,8 @@ html.is-locked, html.is-locked body { overflow: hidden; }
 .guide-card__media img { width: 100%; height: 100%; object-fit: cover; transition: transform .4s var(--ease); }
 .guide-card:hover .guide-card__media img { transform: scale(1.03); }
 .guide-card__body { display: flex; flex: 1; flex-direction: column; gap: .6rem; padding: 1.25rem 1.35rem 1.4rem; }
-.guide-card__meta { display: flex; flex-wrap: wrap; gap: .5rem; font-size: .76rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-3); }
-.guide-card__meta span:first-child { color: var(--blue-600); }
+.guide-card__meta { font-size: .76rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-3); }
+.guide-card__meta > span:first-child { color: var(--blue-600); }
 .guide-card__title { font-family: var(--font-sans); font-size: 1.2rem; font-weight: 650; letter-spacing: -.01em; line-height: 1.3; }
 .guide-card__title a { color: var(--ink); text-decoration: none; }
 .guide-card__title a::after { content: ""; position: absolute; inset: 0; }
@@ -404,6 +411,8 @@ textarea.intake-input { min-height: 5.5rem; resize: vertical; }
   .header__portal { font-size: .9rem; }
   .header__cta { padding-inline: .75rem; }
 }
+/* Room for the header to line up with the page below it on a landscape tablet. */
+@media (min-width: 1024px) and (max-width: 1099px) { .header__portal .icon { display: none; } }
 @media (max-width: 1023px) {
   .header__inner { gap: .4rem; }
   .header__actions { gap: .25rem; }
@@ -426,7 +435,6 @@ textarea.intake-input { min-height: 5.5rem; resize: vertical; }
   .menu--wide { left: -120px; }
   .nav__item:nth-child(4) .menu { left: -85px; }
 }
-.phero h1, .chero h1 { font-weight: 560; }
 .phero__proof a, .hero__proof a { color: var(--ink-2); }
 .form-preview { margin-top: .4rem; font-size: .875rem; color: var(--blue-700); }
 select.intake-input { appearance: none; padding-right: 2.6rem; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='none' stroke='%23123859' stroke-width='1.6' d='m3 6 5 5 5-5'/%3E%3C/svg%3E"); background-position: right 1rem center; background-repeat: no-repeat; background-size: 1rem; }

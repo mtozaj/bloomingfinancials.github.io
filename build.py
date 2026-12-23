@@ -66,6 +66,10 @@ WORDING = {
 
 # ------------------------------------------------------------------ data
 
+def long_date(date):
+    return f"{date.strftime('%B')} {date.day}, {date.year}"
+
+
 def load_data():
     data = {}
     for f in sorted((SRC / 'data').glob('*.yaml')):
@@ -88,6 +92,7 @@ def merge_services(data):
         merged = dict(s)
         merged.update(extras[s['slug']])
         merged['path'] = f"/services/{s['slug']}/"
+        assert set(merged.setdefault('who_links', {})) <= set(s['who']), f"who_links for {s['slug']} must match lines of its who list"
         out.append(merged)
     order = [s['slug'] for s in data['services']]
     out.sort(key=lambda s: order.index(s['slug']))
@@ -106,7 +111,11 @@ def merge_guides(data):
         m['image_path'] = f"/assets/img/guides/{m['image']}"
         date = datetime.datetime.strptime(m['date'], '%b %d %Y').date()
         m['date_iso'] = date.isoformat()
-        m['date_label'] = f"{date.strftime('%B')} {date.day}, {date.year}"
+        m['date_label'] = long_date(date)
+        updated = m.get('updated')
+        m['updated'] = updated.isoformat() if updated else ''
+        m['updated_label'] = long_date(updated) if updated else ''
+        m['modified'] = max(m['date_iso'], m['reviewed'] or '', m['updated'])
         m['read_time'] = next((k.replace('~', '') for k in m['kicker'] if 'min read' in k), '')
         out.append(m)
     out.sort(key=lambda g: g['date_iso'], reverse=True)
@@ -157,7 +166,7 @@ def deadline_items(config, start, end):
     items = json.loads(out.stdout)
     for item in items:
         date = datetime.date.fromisoformat(item['date'])
-        item.update(label=f"{date.strftime('%B')} {date.day}, {date.year}", month=date.strftime('%b'),
+        item.update(label=long_date(date), month=date.strftime('%b'),
                     day=date.day, weekday=date.strftime('%A'), date_year=date.year)
     return items
 
@@ -211,6 +220,39 @@ def relink(html, url):
                         '<div class="table-wrap" tabindex="0" role="region" aria-label="Table. Scroll sideways to see every column.">')
 
 
+# Names that read badly when a line ends inside them: W-2, Form 1120-S,
+# Schedule K-1, DE 9C, S corporation, e-file. site.js uses the same pattern for
+# the dates it writes in the browser, so keep to syntax JavaScript shares and
+# add no capturing groups.
+KEEP_TOGETHER = re.compile(
+    r"\b(?:"
+    r"(?:Forms? |Schedule )?(?:[WI]-\d|K-1|1-A|\d{3,4}-[A-Z]{1,3})s?"
+    r"|(?:Form )?(?:DE|FTB) \d+[A-Z]{0,2}"
+    r"|(?:Form|Schedule) (?:\d+[A-Z]{0,2}|[A-Z]{1,2})"
+    r"|[CS][ -](?:corporation|corp)s?"
+    r"|[Ee]-fil(?:e[ds]?|ing)"
+    r")\b")
+KEEP_OUT = ('script', 'style', 'svg', 'title', 'option', 'textarea', 'button')
+
+
+def keep_together(html):
+    """Stop phones from splitting form names across two lines. Only the page's
+    main content is touched, and the text itself never changes."""
+    start, end = html.index('<main'), html.index('</main>')
+    out, closed_by = [], None
+    for part in re.split(r'(<[^>]*>)', html[start:end]):
+        if part.startswith('<'):
+            tag = re.match(r'</?([a-zA-Z0-9]*)', part).group(1).lower()
+            if closed_by is None and tag in KEEP_OUT and not part.startswith('</'):
+                closed_by = tag
+            elif closed_by == tag and part.startswith('</'):
+                closed_by = None
+        elif closed_by is None:
+            part = KEEP_TOGETHER.sub(lambda m: f'<span class="nowrap">{m.group(0)}</span>', part)
+        out.append(part)
+    return html[:start] + ''.join(out) + html[end:]
+
+
 # ---------------------------------------------------------------- assets
 
 def minify_css(css):
@@ -259,8 +301,10 @@ def business_ld(site):
         'logo': ORIGIN + '/blooming-financial-logo.png', 'image': ORIGIN + '/og-image.png',
         'description': site['description'],
         'telephone': site['phone_e164_dashed'], 'email': site['email'],
-        'priceRange': '$$',
-        'areaServed': {'@type': 'State', 'name': 'California'},
+        'priceRange': '$$', 'foundingDate': '2024',
+        'address': {'@type': 'PostalAddress', 'addressLocality': 'Cupertino', 'addressRegion': 'CA', 'addressCountry': 'US'},
+        'areaServed': [{'@type': 'City', 'name': 'Cupertino'}, {'@type': 'Place', 'name': 'San Francisco Bay Area'},
+                       {'@type': 'State', 'name': 'California'}],
         'openingHoursSpecification': [
             {'@type': 'OpeningHoursSpecification',
              'dayOfWeek': ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'], 'opens': '08:00', 'closes': '19:00'},
@@ -332,8 +376,8 @@ def build_pages(data):
 
     crumbs = [('Home', '/'), ('Who We Help', '/who-we-help/')]
     add('/who-we-help/', 'pages/who.html',
-        'Who We Help | Individuals and Small Businesses in California | Blooming Financial',
-        'Tax, bookkeeping and payroll help for California tech employees with RSUs, self-employed professionals, small business owners, new businesses, and people who are behind on filing.',
+        'Who We Help: Individuals & Businesses | Blooming Financial',
+        'Tax, bookkeeping and payroll help for California tech employees with RSUs, the self-employed, small business owners, new businesses and people behind on taxes.',
         has_intake=True, sitemap='0.8', nav='who', crumbs=crumbs, jsonld=[crumbs_ld(crumbs)])
     for a in data['audiences']:
         path = f"/who-we-help/{a['slug']}/"
@@ -347,13 +391,13 @@ def build_pages(data):
     crumbs = [('Home', '/'), ('Pricing', '/pricing/')]
     add('/pricing/', 'pages/pricing.html',
         'Pricing and Free Consultation | Blooming Financial',
-        'Blooming Financial prices each engagement on the work it actually requires. See what affects the cost of tax preparation, bookkeeping and payroll, and get clear pricing before work begins.',
+        'See what affects the cost of tax preparation, bookkeeping and payroll. The first 30-minute consultation is free, and you get a quote before work begins.',
         has_intake=True, sitemap='0.7', nav='pricing', crumbs=crumbs, jsonld=[crumbs_ld(crumbs)])
 
     crumbs = [('Home', '/'), ('About', '/about/')]
     add('/about/', 'pages/about.html',
-        'About Blooming Financial | California Tax, Bookkeeping and Payroll Firm',
-        'Blooming Financial is a California tax preparation, bookkeeping and payroll firm founded in 2024, with roots in Cupertino and the Bay Area and a secure remote process for clients statewide.',
+        'About Blooming Financial | Cupertino Tax & Bookkeeping Firm',
+        'Blooming Financial is a Cupertino tax preparation, bookkeeping and payroll firm founded in 2024. We work remotely with clients across California.',
         has_intake=True, sitemap='0.7', nav='about', crumbs=crumbs, jsonld=[business_ld(site), crumbs_ld(crumbs)])
 
     crumbs = [('Home', '/'), ('Reviews', '/reviews/')]
@@ -379,7 +423,7 @@ def build_pages(data):
     gi = imp['guides']
     crumbs = [('Home', '/'), ('Guides', '/blogs/')]
     add('/blogs/', 'pages/guides.html',
-        'Tax Guides for California Individuals and Small Businesses | Blooming Financial',
+        'California Tax Guides & Checklists | Blooming Financial',
         'Explore California and federal tax guides on paycheck withholding, stock sales, family credits, payroll and business taxes.',
         has_intake=True, sitemap='0.7', nav='resources', crumbs=crumbs, jsonld=[crumbs_ld(crumbs)],
         scripts=['guides.js'])
@@ -391,14 +435,13 @@ def build_pages(data):
             '@context': 'https://schema.org', '@type': 'BlogPosting',
             'headline': (g['h1'] + ' ' + (g.get('h1_note') or '')).strip(),
             'description': g['meta']['description'], 'datePublished': g['date_iso'],
-            'dateModified': g['reviewed'] or g['date_iso'],
+            'dateModified': g['modified'],
             'image': ORIGIN + g['image_path'], 'author': publisher, 'publisher': publisher,
             'mainEntityOfPage': {'@type':'WebPage', '@id':ORIGIN + g['path']},
         }]
         add(g['path'], 'pages/guide.html', g['meta']['title'], g['meta']['description'],
             og_type='article', og_title=g['meta'].get('og_title', g['title']),
             og_description=g['meta'].get('og_description', g['meta']['description']),
-            
             has_intake=True, preset={} if g['cat'] == 'both' else {'client_type': g['cat']},
             sitemap='0.6', nav='resources', crumbs=crumbs, guide=g,
             more_guides=[guide_by_slug[key] for key in g['related']],
@@ -412,7 +455,7 @@ def build_pages(data):
         has_intake=True, sitemap='0.6', nav='resources', crumbs=crumbs, jsonld=[crumbs_ld(crumbs)])
     crumbs = [('Home', '/'), ('Tools', '/tools/'), ('Tax Calendar', '/tools/tax-calendar/')]
     add('/tools/tax-calendar/', 'pages/calendar.html',
-        'Tax Calendar for California Filers: Federal and State Deadlines | Blooming Financial',
+        'California Tax Calendar & Deadlines | Blooming Financial',
         'Federal and California tax deadlines for the year ahead, for individuals, the self-employed, business owners and employers. Always shows the next date due.',
         has_intake=True, sitemap='0.6', nav='resources', crumbs=crumbs, jsonld=[crumbs_ld(crumbs)],
         scripts=['calendar.js'])
@@ -530,7 +573,7 @@ def build(mode, only=None, staging=False):
         ctx['next_by_service'] = next_by_service
         ctx['group_labels'] = group_labels
         ctx['deadline_data'] = {
-            'rules': calendar['rules'], 'overrides': calendar['overrides'], 'groups': group_labels,
+            'rules': calendar['rules'], 'overrides': calendar['overrides'], 'groups': group_labels, 'keep': KEEP_TOGETHER.pattern,
             'services': {s['slug']: {'name': s['name'], 'url': url(s['path'])} for s in data['services_merged']},
         }
         ctx['canonical'] = ORIGIN + page['path']
@@ -549,7 +592,7 @@ def build(mode, only=None, staging=False):
             body = (SRC / 'content' / 'legal' / f"{page['legal_key']}.html").read_text(encoding='utf-8')
             ctx['legal_body'] = Markup(relink(body, url))
         html = env.get_template(page['template']).render(**ctx)
-        html = re.sub(r'\n[ \t]*\n+', '\n', html)
+        html = keep_together(re.sub(r'\n[ \t]*\n+', '\n', html))
         problems += check_output(html, page)
         dest = out_dir / out_file(page['path'])
         dest.parent.mkdir(parents=True, exist_ok=True)
@@ -569,7 +612,10 @@ def build(mode, only=None, staging=False):
         urls = [p for p in pages if p['sitemap']]
         sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
         for p in urls:
-            sm.append(f"  <url><loc>{ORIGIN}{p['path']}</loc><priority>{p['sitemap']}</priority></url>")
+            changed = data['page_dates'].get(p['path'])
+            if not changed or changed > today:
+                problems.append(f"{p['path']}: needs a date in src/data/page_dates.yaml, no later than the build date")
+            sm.append(f"  <url><loc>{ORIGIN}{p['path']}</loc><lastmod>{changed}</lastmod><priority>{p['sitemap']}</priority></url>")
         sm.append('</urlset>')
         (out_dir / 'sitemap.xml').write_text('\n'.join(sm) + '\n', encoding='utf-8')
         (out_dir / 'robots.txt').write_text(f'User-agent: *\nAllow: /\n\nSitemap: {ORIGIN}/sitemap.xml\n', encoding='utf-8')

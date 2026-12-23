@@ -1,0 +1,39 @@
+# The day each page last changed in a way a visitor or a search engine would
+# notice: its words, facts, links, title, summary or business details. The sitemap
+# passes these dates to Google and Bing. When you change a page, change its
+# date here too. Leave the date alone for design work and small wording fixes,
+# because search engines stop trusting dates that move for no reason.
+/: 2026-12-23
+/services/: 2026-12-23
+/services/individual-tax-preparation/: 2026-12-23
+/services/business-tax-preparation/: 2026-12-23
+/services/tax-planning/: 2026-12-23
+/services/bookkeeping/: 2026-12-23
+/services/payroll/: 2026-12-23
+/services/irs-ftb-notice-support/: 2026-12-23
+/services/business-consulting/: 2026-12-23
+/who-we-help/: 2026-12-23
+/who-we-help/tech-employees-rsus/: 2026-12-23
+/who-we-help/self-employed/: 2026-12-23
+/who-we-help/small-business-owners/: 2026-12-23
+/who-we-help/new-businesses/: 2026-12-23
+/who-we-help/behind-on-taxes/: 2026-12-23
+/pricing/: 2026-12-23
+/about/: 2026-12-23
+/reviews/: 2026-12-14
+/consultation/: 2026-12-14
+/contact/: 2026-12-23
+/blogs/: 2026-12-23
+/blogs/startup-tax-deductions.html: 2026-12-23
+/blogs/payroll-compliance-checklist-california.html: 2026-12-23
+/blogs/top-tax-credits-california-families.html: 2026-12-23
+/blogs/llc-s-corp-c-corp-california.html: 2026-12-23
+/blogs/w4-de4-withholding-guide-california.html: 2026-12-23
+/blogs/rsus-stock-sales-explained.html: 2026-12-23
+/blogs/2025-tax-law-changes.html: 2026-12-23
+/blogs/2026-tax-documents-to-gather-before-filing-in-2027.html: 2026-12-14
+/tools/: 2026-12-14
+/tools/tax-calendar/: 2026-12-23
+/tools/document-checklist/: 2026-12-14
+/privacy/: 2026-12-14
+/terms/: 2026-05-12

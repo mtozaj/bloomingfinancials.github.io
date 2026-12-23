@@ -86,7 +86,7 @@
             <p><a href="tel:{{ site.phone_e164 }}">Call {{ site.phone_display }}</a> or email <a href="mailto:{{ site.email }}">{{ site.email }}</a>.</p>
           </div>
           <button type="submit" id="contactSubmit" class="intake-primary">Send Message</button>
-          <p class="intake-note">{{ icon('lock') }}<span>Please don't include Social Security numbers or other sensitive tax details here. We'll collect documents through our secure client portal. See our <a href="{{ url('/privacy/') }}">Privacy Policy</a>.</span></p>
+          <p class="intake-note">{{ icon('lock') }}<span>Please don’t include Social Security numbers or other sensitive tax details here. We’ll collect documents through our secure client portal. See our <a href="{{ url('/privacy/') }}">Privacy Policy</a>.</span></p>
         </form>
       </div>
       <div id="contact-thank-you" class="intake-thanks" hidden>
@@ -100,5 +100,5 @@
   </div>
 </section>
 
-{{ cta_band('Looking for help with taxes, books or payroll?', "Request a free consultation and we'll walk through your situation and next steps.") }}
+{{ cta_band('Looking for help with taxes, books or payroll?', "Request a free consultation and we’ll walk through your situation and next steps.") }}
 {% endblock %}

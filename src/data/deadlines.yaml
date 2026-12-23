@@ -81,6 +81,15 @@ rules:
     who: [individuals, self-employed]
     service: tax-planning
 
+  - id: corporate-estimate-q1
+    month: 4
+    day: 15
+    title: "First estimated tax installment for calendar-year corporations"
+    detail: "Federal and California installments for {year}, if the corporation needs to pay estimates. California’s first installment is generally at least the $800 minimum franchise tax."
+    scope: Federal and California
+    who: [businesses]
+    service: tax-planning
+
   - id: ca-llc-tax
     month: 4
     day: 15
@@ -108,6 +117,24 @@ rules:
     who: [individuals, self-employed]
     service: tax-planning
 
+  - id: corporate-estimate-q2
+    month: 6
+    day: 15
+    title: "Second estimated tax installment for calendar-year corporations"
+    detail: "Federal and California installments for {year}, if the corporation needs to pay estimates. California’s standard schedule allocates 40% of the yearly estimate to this payment."
+    scope: Federal and California
+    who: [businesses]
+    service: tax-planning
+
+  - id: ca-pte-prepayment
+    month: 6
+    day: 15
+    title: "California pass-through entity tax prepayment for {year}"
+    detail: "For partnerships and S corporations that plan to elect this tax for {year}. Pay the larger of $1,000 or half of the elective tax paid for {prior}. Current law covers tax years through 2030."
+    scope: California
+    who: [businesses]
+    service: tax-planning
+
   - id: ca-llc-fee
     month: 6
     day: 15
@@ -133,6 +160,15 @@ rules:
     detail: "For individuals paying federal estimates. California’s standard individual schedule allocates 0% to this installment."
     scope: Federal
     who: [individuals, self-employed]
+    service: tax-planning
+
+  - id: corporate-estimate-q3
+    month: 9
+    day: 15
+    title: "Third federal estimated tax installment for calendar-year corporations"
+    detail: "Federal installment for {year}, if the corporation needs to pay estimates. California’s standard schedule allocates 0% to this one."
+    scope: Federal
+    who: [businesses]
     service: tax-planning
 
   - id: passthrough-extended
@@ -214,3 +250,5 @@ sources:
   - {label: "California FTB: due dates for businesses", url: "https://www.ftb.ca.gov/file/when-to-file/due-dates-business.html"}
   - {label: "California EDD payroll tax calendar", url: "https://edd.ca.gov/en/payroll_taxes/Due_Dates_Calendar/"}
   - {label: "California FTB estimated tax payments", url: "https://www.ftb.ca.gov/pay/estimated-tax-payments.html"}
+  - {label: "California FTB estimated tax for corporations", url: "https://www.ftb.ca.gov/forms/2026/2026-100-es-instructions.html"}
+  - {label: "California FTB pass-through entity elective tax", url: "https://www.ftb.ca.gov/file/business/credits/pass-through-entity-elective-tax/index.html"}

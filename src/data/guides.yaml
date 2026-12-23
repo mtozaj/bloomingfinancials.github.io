@@ -1,32 +1,40 @@
 # Presentation extras for guides. Article text lives in src/content/guides/.
+# "updated" is the day the facts in a guide last changed. The review date in
+# imported/guides.json is separate: change it only after a tax review.
 - slug: startup-tax-deductions
-  related: [llc-s-corp-c-corp-california, payroll-compliance-checklist-california]
+  related: [llc-s-corp-c-corp-california, payroll-compliance-checklist-california, 2026-tax-documents-to-gather-before-filing-in-2027]
   search: "start-up costs organizational costs home office deduction equipment software section 179 depreciation R&D research and development credit Form 6765 health insurance self-employed"
   topic: Business tax
 - slug: payroll-compliance-checklist-california
   related: [w4-de4-withholding-guide-california, llc-s-corp-c-corp-california, startup-tax-deductions]
   search: "new hires rehired employees EDD W-2 W-3 W-9 I-9 DE 9 DE 9C 941 940 1099-NEC independent contractors payroll deposits worker classification"
   topic: Payroll
+  updated: 2026-12-23
 - slug: top-tax-credits-california-families
-  related: [2025-tax-law-changes, w4-de4-withholding-guide-california]
+  related: [2025-tax-law-changes, w4-de4-withholding-guide-california, 2026-tax-documents-to-gather-before-filing-in-2027]
   search: "CalEITC earned income tax credit EITC young child tax credit YCTC foster youth tax credit FYTC child and dependent care childcare dependent care renters credit renter credit education credits AOTC American opportunity lifetime learning credit 1098-T 1095-A CTC"
   topic: Family credits
+  updated: 2026-12-23
 - slug: llc-s-corp-c-corp-california
-  related: [startup-tax-deductions, payroll-compliance-checklist-california]
+  related: [startup-tax-deductions, payroll-compliance-checklist-california, 2026-tax-documents-to-gather-before-filing-in-2027]
   search: "business structure entity choice S corporation C corporation limited liability company S corp election salary owner pay distributions reasonable compensation franchise tax"
   topic: Entity choice
+  updated: 2026-12-23
 - slug: w4-de4-withholding-guide-california
-  related: [rsus-stock-sales-explained, top-tax-credits-california-families]
+  related: [rsus-stock-sales-explained, top-tax-credits-california-families, 2025-tax-law-changes]
   search: "Form W-4 DE 4 W-2 paycheck multiple jobs spouse IRS withholding estimator Step 2(c) extra withholding side income estimated payments"
   topic: Withholding
+  updated: 2026-12-23
 - slug: rsus-stock-sales-explained
-  related: [w4-de4-withholding-guide-california, 2025-tax-law-changes]
+  related: [w4-de4-withholding-guide-california, 2025-tax-law-changes, 2026-tax-documents-to-gather-before-filing-in-2027]
   search: "RSU restricted stock units equity compensation wash sales capital gains stock losses sell to cover same day sales vesting W-2 1099-B Form 8949 Schedule D estimated tax payments"
   topic: Stock compensation
+  updated: 2026-12-23
 - slug: 2025-tax-law-changes
-  related: [top-tax-credits-california-families, w4-de4-withholding-guide-california]
+  related: [top-tax-credits-california-families, w4-de4-withholding-guide-california, 2026-tax-documents-to-gather-before-filing-in-2027]
   search: "state and local taxes Schedule A itemized deductions child tax credit CTC qualified tips overtime pay senior deduction auto loan interest Schedule 1-A Trump Account eligibility contribution limits"
   topic: Federal tax
+  updated: 2026-12-23
 - slug: 2026-tax-documents-to-gather-before-filing-in-2027
   related: [rsus-stock-sales-explained, top-tax-credits-california-families, startup-tax-deductions]
   search: "filing season tax documents what to bring what to gather records paperwork 2027 checklist 2026 MyFTB estimated payments IP PIN W-2 tips overtime RSUs shares income stock sales Covered California 1095-A 1099-B 1099-NEC 1099-K self-employed freelancer business expenses mileage digital assets cryptocurrency crypto 1099-DA vehicle car loan interest 1098-VLI secure portal"

@@ -3,7 +3,7 @@
     "slug": "individual-tax-preparation",
     "meta": {
       "title": "Individual Tax Preparation in California | Blooming Financial",
-      "description": "California individual tax preparation: W-2s, 1099s, RSUs, stock sales, rental income, multi-state returns, Covered California Form 1095-A, prior-year and amended returns.",
+      "description": "Federal and California returns for individuals: W-2s, 1099s, RSUs, stock sales, rentals, multi-state, prior-year and amended returns.",
       "og_title": "Individual Tax Preparation in California | Blooming Financial",
       "og_description": "Federal and California individual tax returns. RSUs, stock sales, multi-state, prior-year, amended, and Covered California reconciliation.",
       "og_type": "website",
@@ -179,7 +179,7 @@
     "included_notes": [
       {
         "kind": "note",
-        "html": "<strong>RSUs and stock sales:</strong> Cost-basis on broker 1099-Bs often understates what you've already paid tax on. We reconcile the supplemental statement so you don't pay tax twice on the same dollar."
+        "html": "<strong>RSUs and stock sales:</strong> Cost-basis on broker 1099-Bs often understates what you’ve already paid tax on. We reconcile the supplemental statement so you don’t pay tax twice on the same dollar."
       }
     ],
     "steps": [
@@ -189,7 +189,7 @@
       },
       {
         "title": "Clear next steps and pricing",
-        "text": "We explain what's needed, what documents to gather, and how pricing will be determined."
+        "text": "We explain what’s needed, what documents to gather, and how pricing will be determined."
       },
       {
         "title": "Secure document collection",
@@ -251,7 +251,7 @@
       },
       {
         "href": "/blogs/top-tax-credits-california-families.html",
-        "label": "Top Tax Credits California Families Shouldn't Miss"
+        "label": "Top Tax Credits California Families Shouldn’t Miss"
       },
       {
         "href": "/blogs/w4-de4-withholding-guide-california.html",
@@ -385,7 +385,7 @@
             },
             {
               "@type": "Question",
-              "name": "I'm an S-corp owner. Do you review reasonable compensation?",
+              "name": "I’m an S-corp owner. Do you review reasonable compensation?",
               "acceptedAnswer": {
                 "@type": "Answer",
                 "text": "Yes. As part of preparing an S-corp return, we review owner W-2 compensation versus distributions, look at the work being performed, and flag if the salary appears unreasonably low for the role."
@@ -393,7 +393,7 @@
             },
             {
               "@type": "Question",
-              "name": "My bookkeeping isn't finished. Can you still help?",
+              "name": "My bookkeeping isn’t finished. Can you still help?",
               "acceptedAnswer": {
                 "@type": "Answer",
                 "text": "Yes. We can complete catch-up or clean-up bookkeeping first, then prepare the business return from a clean set of books. Many of our business clients combine both services."
@@ -461,7 +461,7 @@
       },
       {
         "title": "Clear next steps and pricing",
-        "text": "We explain what's needed, what documents to gather, and how pricing will be determined."
+        "text": "We explain what’s needed, what documents to gather, and how pricing will be determined."
       },
       {
         "title": "Secure document collection",
@@ -489,13 +489,13 @@
         ]
       },
       {
-        "q": "I'm an S-corp owner. Do you review reasonable compensation?",
+        "q": "I’m an S-corp owner. Do you review reasonable compensation?",
         "a": [
           "Yes. As part of preparing an S-corp return, we review owner W-2 compensation versus distributions, look at the work being performed, and flag if the salary appears unreasonably low for the role."
         ]
       },
       {
-        "q": "My bookkeeping isn't finished. Can you still help?",
+        "q": "My bookkeeping isn’t finished. Can you still help?",
         "a": [
           "Yes. We can complete catch-up or clean-up bookkeeping first, then prepare the business return from a clean set of books. Many of our business clients combine both services."
         ]
@@ -542,7 +542,7 @@
   {
     "slug": "tax-planning",
     "meta": {
-      "title": "Tax Planning & Estimated Taxes in California | Blooming Financial",
+      "title": "California Tax Planning & Estimated Taxes | Blooming Financial",
       "description": "Quarterly estimated tax payments, W-4 and California DE 4 withholding reviews, RSU and stock planning, self-employment tax planning, and year-end projections.",
       "og_title": "Tax Planning & Estimated Taxes in California | Blooming Financial",
       "og_description": "Quarterly estimates, withholding reviews, RSU planning, self-employment, year-end projections.",
@@ -703,11 +703,11 @@
     "steps": [
       {
         "title": "Free consultation",
-        "text": "We learn about your income, withholding, business activity, and what worried you about last year's return."
+        "text": "We learn about your income, withholding, business activity, and what worried you about last year’s return."
       },
       {
         "title": "Clear next steps and pricing",
-        "text": "We explain what's needed, what documents to gather, and how pricing will be determined."
+        "text": "We explain what’s needed, what documents to gather, and how pricing will be determined."
       },
       {
         "title": "Project and review",
@@ -770,13 +770,13 @@
       "business-tax-preparation",
       "payroll"
     ],
-    "cta_heading": "Stop Guessing at What You'll Owe"
+    "cta_heading": "Stop Guessing at What You’ll Owe"
   },
   {
     "slug": "bookkeeping",
     "meta": {
-      "title": "Bookkeeping Services for California Small Businesses | Blooming Financial",
-      "description": "Monthly bookkeeping, catch-up and clean-up, reconciliations, profit-and-loss and balance sheet reports, and year-end tax-ready books for California small businesses.",
+      "title": "Small Business Bookkeeping in California | Blooming Financial",
+      "description": "Monthly bookkeeping, catch-up and clean-up, account reconciliations, financial reports and tax-ready year-end books for California small businesses.",
       "og_title": "Bookkeeping Services for California Small Businesses | Blooming Financial",
       "og_description": "Monthly, catch-up, clean-up bookkeeping and tax-ready year-end books for small businesses across California.",
       "og_type": "website",
@@ -870,7 +870,7 @@
           "mainEntity": [
             {
               "@type": "Question",
-              "name": "I'm several months (or years) behind. Can you catch us up?",
+              "name": "I’m several months (or years) behind. Can you catch us up?",
               "acceptedAnswer": {
                 "@type": "Answer",
                 "text": "Yes. Catch-up bookkeeping is one of our most common projects. We import historical bank and credit-card data, categorize transactions, reconcile accounts, and prepare year-end statements so the business return can be filed cleanly."
@@ -878,10 +878,10 @@
             },
             {
               "@type": "Question",
-              "name": "What's the difference between catch-up and clean-up bookkeeping?",
+              "name": "What’s the difference between catch-up and clean-up bookkeeping?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Catch-up means the books haven't been kept at all and we need to build them from source documents. Clean-up means books exist but have miscategorizations, unreconciled balances, or other issues that need to be corrected before they can be relied on."
+                "text": "Catch-up means the books haven’t been kept at all and we need to build them from source documents. Clean-up means books exist but have miscategorizations, unreconciled balances, or other issues that need to be corrected before they can be relied on."
               }
             },
             {
@@ -908,7 +908,7 @@
     "h1": "Bookkeeping Services for California Small Businesses",
     "lead": "Monthly bookkeeping, catch-up and clean-up projects, and year-end tax-ready books, built to roll straight into your business return.",
     "hero_notes": [],
-    "who_intro": "Small business owners across California who need reliable books, whether they're starting from scratch, behind on prior months, or want monthly maintenance that connects directly to their tax return.",
+    "who_intro": "Small business owners across California who need reliable books, whether they’re starting from scratch, behind on prior months, or want monthly maintenance that connects directly to their tax return.",
     "who": [],
     "included": [
       "Monthly bookkeeping",
@@ -936,7 +936,7 @@
       },
       {
         "title": "Clear next steps and pricing",
-        "text": "We explain what's needed, what documents to gather, and how pricing will be determined."
+        "text": "We explain what’s needed, what documents to gather, and how pricing will be determined."
       },
       {
         "title": "Secure document collection",
@@ -957,15 +957,15 @@
     ],
     "faqs": [
       {
-        "q": "I'm several months (or years) behind. Can you catch us up?",
+        "q": "I’m several months (or years) behind. Can you catch us up?",
         "a": [
           "Yes. Catch-up bookkeeping is one of our most common projects. We import historical bank and credit-card data, categorize transactions, reconcile accounts, and prepare year-end statements so the business return can be filed cleanly."
         ]
       },
       {
-        "q": "What's the difference between catch-up and clean-up bookkeeping?",
+        "q": "What’s the difference between catch-up and clean-up bookkeeping?",
         "a": [
-          "Catch-up means the books haven't been kept at all and we need to build them from source documents. Clean-up means books exist but have miscategorizations, unreconciled balances, or other issues that need to be corrected before they can be relied on."
+          "Catch-up means the books haven’t been kept at all and we need to build them from source documents. Clean-up means books exist but have miscategorizations, unreconciled balances, or other issues that need to be corrected before they can be relied on."
         ]
       },
       {
@@ -996,13 +996,13 @@
       "payroll",
       "business-consulting"
     ],
-    "cta_heading": "Let's Get Your Books in Order"
+    "cta_heading": "Let’s Get Your Books in Order"
   },
   {
     "slug": "payroll",
     "meta": {
-      "title": "Payroll Services for California Small Businesses | Blooming Financial",
-      "description": "Payroll setup, recurring payroll support, contractor payments, payroll-tax filing coordination, and year-end W-2 and 1099 reporting for California small businesses.",
+      "title": "Small Business Payroll Services in California | Blooming Financial",
+      "description": "Payroll setup, recurring payroll support, contractor payments, payroll tax filing coordination and year-end W-2 and 1099 forms for California businesses.",
       "og_title": "Payroll Services for California Small Businesses | Blooming Financial",
       "og_description": "Payroll setup, contractor payments, payroll-tax filing, W-2 and 1099 reporting for California small businesses.",
       "og_type": "website",
@@ -1145,7 +1145,7 @@
       },
       {
         "title": "Clear next steps and pricing",
-        "text": "We explain what's needed, what documents to gather, and how pricing will be determined."
+        "text": "We explain what’s needed, what documents to gather, and how pricing will be determined."
       },
       {
         "title": "Setup or transition",
@@ -1305,7 +1305,7 @@
           "mainEntity": [
             {
               "@type": "Question",
-              "name": "I got a notice from the IRS or FTB. What's the first step?",
+              "name": "I got a notice from the IRS or FTB. What’s the first step?",
               "acceptedAnswer": {
                 "@type": "Answer",
                 "text": "Upload all pages of the notice through the secure portal, including explanation codes and response deadlines. We review what the agency is asking for and identify the next step. Contact us promptly so there is time to review any payment, response, or appeal deadline."
@@ -1324,7 +1324,7 @@
               "name": "My refund was reduced or delayed. Can you help find out why?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Yes. We review the return, the notice, and account transcripts when needed, and explain what's behind the change. If the agency's adjustment is incorrect, we help draft a response or amended return."
+                "text": "Yes. We review the return, the notice, and account transcripts when needed, and explain what’s behind the change. If the agency’s adjustment is incorrect, we help draft a response or amended return."
               }
             },
             {
@@ -1347,7 +1347,7 @@
     "who": [
       "Clients who received a balance-due notice",
       "Clients whose refund was reduced or delayed",
-      "Clients with IRS or FTB letters they don't understand",
+      "Clients with IRS or FTB letters they don’t understand",
       "Clients missing prior-year filings",
       "Clients who need help understanding account transcripts",
       "Clients who may need an amended return",
@@ -1381,7 +1381,7 @@
       },
       {
         "title": "Clear next steps and pricing",
-        "text": "We explain what's needed, what documents to gather, and how pricing will be determined."
+        "text": "We explain what’s needed, what documents to gather, and how pricing will be determined."
       },
       {
         "title": "Secure document collection",
@@ -1401,7 +1401,7 @@
     ],
     "faqs": [
       {
-        "q": "I got a notice from the IRS or FTB. What's the first step?",
+        "q": "I got a notice from the IRS or FTB. What’s the first step?",
         "a": [
           "Upload all pages of the notice through the secure portal, including explanation codes and response deadlines. We review what the agency is asking for and identify the next step. Contact us promptly so there is time to review any payment, response, or appeal deadline."
         ]
@@ -1415,7 +1415,7 @@
       {
         "q": "My refund was reduced or delayed. Can you help find out why?",
         "a": [
-          "Yes. We review the return, the notice, and account transcripts when needed, and explain what's behind the change. If the agency's adjustment is incorrect, we help draft a response or amended return."
+          "Yes. We review the return, the notice, and account transcripts when needed, and explain what’s behind the change. If the agency’s adjustment is incorrect, we help draft a response or amended return."
         ]
       },
       {
@@ -1440,13 +1440,13 @@
       "business-tax-preparation",
       "tax-planning"
     ],
-    "cta_heading": "Got a Notice? Don't Wait It Out."
+    "cta_heading": "Got a Notice? Don’t Wait It Out."
   },
   {
     "slug": "business-consulting",
     "meta": {
-      "title": "Small Business Financial Consulting in California | Blooming Financial",
-      "description": "Entity discussion, S-corp election analysis, business startup planning, systems setup, cash flow, profitability, and growth consulting for California small businesses.",
+      "title": "Small Business Consulting in California | Blooming Financial",
+      "description": "Help with entity choice, S-corp elections, startup planning, accounting systems, cash flow and profitability for California small businesses.",
       "og_title": "Small Business Financial Consulting in California | Blooming Financial",
       "og_description": "Entity choice, S-corp election, startup planning, systems setup, and profitability for California small businesses.",
       "og_type": "website",
@@ -1541,10 +1541,10 @@
             },
             {
               "@type": "Question",
-              "name": "I'm starting a business. Where do I begin?",
+              "name": "I’m starting a business. Where do I begin?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "We help you think through entity choice, bookkeeping setup, payroll versus contractor decisions, and what to expect in your first tax year so you don't get surprised."
+                "text": "We help you think through entity choice, bookkeeping setup, payroll versus contractor decisions, and what to expect in your first tax year so you don’t get surprised."
               }
             },
             {
@@ -1589,7 +1589,7 @@
       },
       {
         "title": "Clear next steps and pricing",
-        "text": "We explain what's needed, what documents to gather, and how pricing will be determined."
+        "text": "We explain what’s needed, what documents to gather, and how pricing will be determined."
       },
       {
         "title": "Analysis",
@@ -1615,9 +1615,9 @@
         ]
       },
       {
-        "q": "I'm starting a business. Where do I begin?",
+        "q": "I’m starting a business. Where do I begin?",
         "a": [
-          "We help you think through entity choice, bookkeeping setup, payroll versus contractor decisions, and what to expect in your first tax year so you don't get surprised."
+          "We help you think through entity choice, bookkeeping setup, payroll versus contractor decisions, and what to expect in your first tax year so you don’t get surprised."
         ]
       },
       {
@@ -1642,6 +1642,6 @@
       "bookkeeping",
       "payroll"
     ],
-    "cta_heading": "Let's Map Out Your Next Move"
+    "cta_heading": "Let’s Map Out Your Next Move"
   }
 ]
