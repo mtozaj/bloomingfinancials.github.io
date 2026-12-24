@@ -302,9 +302,7 @@ def business_ld(site):
         'description': site['description'],
         'telephone': site['phone_e164_dashed'], 'email': site['email'],
         'priceRange': '$$', 'foundingDate': '2024',
-        'address': {'@type': 'PostalAddress', 'addressLocality': 'Cupertino', 'addressRegion': 'CA', 'addressCountry': 'US'},
-        'areaServed': [{'@type': 'City', 'name': 'Cupertino'}, {'@type': 'Place', 'name': 'San Francisco Bay Area'},
-                       {'@type': 'State', 'name': 'California'}],
+        'areaServed': {'@type': 'State', 'name': 'California'},
         'openingHoursSpecification': [
             {'@type': 'OpeningHoursSpecification',
              'dayOfWeek': ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'], 'opens': '08:00', 'closes': '19:00'},
@@ -376,7 +374,7 @@ def build_pages(data):
 
     crumbs = [('Home', '/'), ('Who We Help', '/who-we-help/')]
     add('/who-we-help/', 'pages/who.html',
-        'Who We Help: Individuals & Businesses | Blooming Financial',
+        'Who We Help Across California | Blooming Financial',
         'Tax, bookkeeping and payroll help for California tech employees with RSUs, the self-employed, small business owners, new businesses and people behind on taxes.',
         has_intake=True, sitemap='0.8', nav='who', crumbs=crumbs, jsonld=[crumbs_ld(crumbs)])
     for a in data['audiences']:
@@ -396,8 +394,8 @@ def build_pages(data):
 
     crumbs = [('Home', '/'), ('About', '/about/')]
     add('/about/', 'pages/about.html',
-        'About Blooming Financial | Cupertino Tax & Bookkeeping Firm',
-        'Blooming Financial is a Cupertino tax preparation, bookkeeping and payroll firm founded in 2024. We work remotely with clients across California.',
+        'About Blooming Financial | California Tax & Bookkeeping Firm',
+        'Blooming Financial is a California tax preparation, bookkeeping and payroll firm founded in 2024. We work remotely with clients across the state.',
         has_intake=True, sitemap='0.7', nav='about', crumbs=crumbs, jsonld=[business_ld(site), crumbs_ld(crumbs)])
 
     crumbs = [('Home', '/'), ('Reviews', '/reviews/')]

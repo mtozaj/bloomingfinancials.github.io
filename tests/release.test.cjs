@@ -114,13 +114,16 @@ test('Tax preparation copy distinguishes C corporation filings and describes who
   assert.match(business.querySelector('meta[name="description"]').content,/C corporations/);
 });
 
-test('Search results get short titles and summaries, large previews, dated pages and a business address', t=>{
+test('Search results get short titles and summaries, large previews, dated pages and a statewide service area', t=>{
+  // The owner chose this title, a little longer than the rest: the firm serves all of California, remotely.
+  const homeTitle='California Tax Preparation, Bookkeeping & Payroll | Blooming Financial';
   const changed=new Map([...read('dist/sitemap.xml').matchAll(/<loc>([^<]+)<\/loc><lastmod>(\d{4}-\d\d-\d\d)<\/lastmod>/g)].map(m=>[m[1],m[2]]));
   const schemas=d=>[...d.querySelectorAll('script[type="application/ld+json"]')].map(n=>JSON.parse(n.textContent));
   for(const p of htmlFiles('dist').filter(x=>x!=='/404.html')){
     const d=sample(t,p).document;
     const summary=d.querySelector('meta[name=description]').content;
-    assert.ok(d.title.length<=67,p+' title is '+d.title.length+' characters');
+    if(p==='/index.html') assert.equal(d.title,homeTitle);
+    else assert.ok(d.title.length<=67,p+' title is '+d.title.length+' characters');
     assert.ok(summary.length>=100&&summary.length<=160,p+' summary is '+summary.length+' characters');
     assert.equal(d.querySelector('meta[name=robots]').content,'max-image-preview:large',p);
     assert.ok(changed.has(www+route(p)),p+' has no date in src/data/page_dates.yaml');
@@ -132,7 +135,7 @@ test('Search results get short titles and summaries, large previews, dated pages
     }
   }
   const firm=schemas(sample(t,'/index.html').document).find(x=>x['@type']==='AccountingService');
-  assert.equal(firm.address.addressLocality+', '+firm.address.addressRegion,'Cupertino, CA');
+  assert.deepEqual(firm.areaServed,{'@type':'State',name:'California'});
 });
 
 test('Form names stay on one line and copy uses typographic apostrophes', t=>{
