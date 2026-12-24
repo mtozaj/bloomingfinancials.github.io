@@ -28,7 +28,8 @@ Do not invent product names, slogans, services, locations, testimonials, claims,
 - Phone: (408) 365-4671
 - Email: info@bloomingfinancials.com
 - Hours, Pacific time: Monday to Friday 8am to 7pm, Saturday 8am to 4pm, closed Sunday
-- Area: based in Cupertino, serving clients throughout California by phone, video and secure upload
+- Area: all of California. The firm works remotely, by phone, video and secure upload
+- Home page title: "California Tax Preparation, Bookkeeping & Payroll". The owner keeps this wording
 - Client Portal: https://portal.bloomingfinancials.com
 - Profiles: Instagram, Yelp and Google
 
